@@ -2314,5 +2314,125 @@
     "root_word_id": "wd-0530",
     "word": "interdit",
     "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0387",
+    "root_word_id": "wd-0531",
+    "word": "chemise",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0388",
+    "root_word_id": "wd-0532",
+    "word": "pantalon",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0389",
+    "root_word_id": "wd-0533",
+    "word": "robe",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0390",
+    "root_word_id": "wd-0534",
+    "word": "chaussure",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0391",
+    "root_word_id": "wd-0535",
+    "word": "veste",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0392",
+    "root_word_id": "wd-0536",
+    "word": "jupe",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0393",
+    "root_word_id": "wd-0537",
+    "word": "chapeau",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0394",
+    "root_word_id": "wd-0538",
+    "word": "chaussette",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0395",
+    "root_word_id": "wd-0539",
+    "word": "rouge",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0396",
+    "root_word_id": "wd-0541",
+    "word": "bleu",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0397",
+    "root_word_id": "wd-0814",
+    "word": "bleue",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0398",
+    "root_word_id": "wd-0542",
+    "word": "vert",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0399",
+    "root_word_id": "wd-0815",
+    "word": "verte",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0400",
+    "root_word_id": "wd-0543",
+    "word": "jaune",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0401",
+    "root_word_id": "wd-0545",
+    "word": "noir",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0402",
+    "root_word_id": "wd-0546",
+    "word": "noire",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0403",
+    "root_word_id": "wd-0547",
+    "word": "joli",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0404",
+    "root_word_id": "wd-0548",
+    "word": "jolie",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0405",
+    "root_word_id": "wd-0104",
+    "word": "vieux",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0406",
+    "root_word_id": "wd-0549",
+    "word": "vieille",
+    "gender_id": "feminine"
   }
 ]

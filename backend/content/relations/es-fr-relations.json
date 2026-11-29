@@ -447,6 +447,36 @@
         "permitido": "permis",
         "prohibido": "interdit"
       }
+    },
+    "topic_3": {
+      "es": {
+        "camisa": "chemise",
+        "pantalón": "pantalon",
+        "vestido": "robe",
+        "zapato": "chaussure",
+        "chaqueta": "veste",
+        "falda": "jupe",
+        "sombrero": "chapeau",
+        "calcetín": "chaussette",
+        "rojo": "rouge",
+        "roja": "rouge",
+        "azul": [
+          "bleu",
+          "bleue"
+        ],
+        "verde": [
+          "vert",
+          "verte"
+        ],
+        "amarillo": "jaune",
+        "amarilla": "jaune",
+        "negro": "noir",
+        "negra": "noire",
+        "bonito": "joli",
+        "bonita": "jolie",
+        "viejo": "vieux",
+        "vieja": "vieille"
+      }
     }
   }
 }

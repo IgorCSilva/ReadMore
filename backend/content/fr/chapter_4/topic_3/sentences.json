@@ -1,0 +1,665 @@
+[
+  {
+    "id": "fr-sent-1144",
+    "sentence": "La chemise est rouge.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0387",
+      "fr-wd-0020",
+      "fr-wd-0395"
+    ]
+  },
+  {
+    "id": "fr-sent-1145",
+    "sentence": "Ma chemise est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0387",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1146",
+    "sentence": "La chemise de mon frère est jolie.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0387",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0039",
+      "fr-wd-0020",
+      "fr-wd-0404"
+    ]
+  },
+  {
+    "id": "fr-sent-1147",
+    "sentence": "Le pantalon est noir.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0401"
+    ]
+  },
+  {
+    "id": "fr-sent-1148",
+    "sentence": "Mon pantalon est nouveau.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0204"
+    ]
+  },
+  {
+    "id": "fr-sent-1149",
+    "sentence": "Le pantalon de mon père est vieux.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0388",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0038",
+      "fr-wd-0020",
+      "fr-wd-0405"
+    ]
+  },
+  {
+    "id": "fr-sent-1150",
+    "sentence": "La robe est bleue.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0389",
+      "fr-wd-0020",
+      "fr-wd-0397"
+    ]
+  },
+  {
+    "id": "fr-sent-1151",
+    "sentence": "Ma robe est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0389",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1152",
+    "sentence": "La robe de ma sœur est jolie.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0389",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0040",
+      "fr-wd-0020",
+      "fr-wd-0404"
+    ]
+  },
+  {
+    "id": "fr-sent-1153",
+    "sentence": "La chaussure est noire.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0390",
+      "fr-wd-0020",
+      "fr-wd-0402"
+    ]
+  },
+  {
+    "id": "fr-sent-1154",
+    "sentence": "Ma chaussure est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0390",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1155",
+    "sentence": "La chaussure de mon grand-père est vieille.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0390",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0045",
+      "fr-wd-0020",
+      "fr-wd-0406"
+    ]
+  },
+  {
+    "id": "fr-sent-1156",
+    "sentence": "La veste est bleue.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0391",
+      "fr-wd-0020",
+      "fr-wd-0397"
+    ]
+  },
+  {
+    "id": "fr-sent-1157",
+    "sentence": "Ma veste est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0391",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1158",
+    "sentence": "La veste de mon oncle est vieille.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0391",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0047",
+      "fr-wd-0020",
+      "fr-wd-0406"
+    ]
+  },
+  {
+    "id": "fr-sent-1159",
+    "sentence": "La jupe est verte.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0392",
+      "fr-wd-0020",
+      "fr-wd-0399"
+    ]
+  },
+  {
+    "id": "fr-sent-1160",
+    "sentence": "Ma jupe est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0392",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1161",
+    "sentence": "La jupe de ma cousine est jolie.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0392",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0050",
+      "fr-wd-0020",
+      "fr-wd-0404"
+    ]
+  },
+  {
+    "id": "fr-sent-1162",
+    "sentence": "Le chapeau est jaune.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0400"
+    ]
+  },
+  {
+    "id": "fr-sent-1163",
+    "sentence": "Mon chapeau est nouveau.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0204"
+    ]
+  },
+  {
+    "id": "fr-sent-1164",
+    "sentence": "Le chapeau de ma grand-mère est vieux.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0046",
+      "fr-wd-0020",
+      "fr-wd-0405"
+    ]
+  },
+  {
+    "id": "fr-sent-1165",
+    "sentence": "La chaussette est rouge.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0394",
+      "fr-wd-0020",
+      "fr-wd-0395"
+    ]
+  },
+  {
+    "id": "fr-sent-1166",
+    "sentence": "Ma chaussette est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0394",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1167",
+    "sentence": "La chaussette de mon fils est vieille.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0394",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0042",
+      "fr-wd-0020",
+      "fr-wd-0406"
+    ]
+  },
+  {
+    "id": "fr-sent-1168",
+    "sentence": "La voiture est rouge.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0272",
+      "fr-wd-0020",
+      "fr-wd-0395"
+    ]
+  },
+  {
+    "id": "fr-sent-1169",
+    "sentence": "Le chapeau de mon cousin est rouge.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0049",
+      "fr-wd-0020",
+      "fr-wd-0395"
+    ]
+  },
+  {
+    "id": "fr-sent-1170",
+    "sentence": "Le vélo est rouge.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0275",
+      "fr-wd-0020",
+      "fr-wd-0395"
+    ]
+  },
+  {
+    "id": "fr-sent-1171",
+    "sentence": "La chaussure de mon fils est jaune.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0390",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0042",
+      "fr-wd-0020",
+      "fr-wd-0400"
+    ]
+  },
+  {
+    "id": "fr-sent-1172",
+    "sentence": "Mon chapeau est jaune.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0400"
+    ]
+  },
+  {
+    "id": "fr-sent-1173",
+    "sentence": "Le pantalon est jaune.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0400"
+    ]
+  },
+  {
+    "id": "fr-sent-1174",
+    "sentence": "Le pantalon est bleu.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0396"
+    ]
+  },
+  {
+    "id": "fr-sent-1175",
+    "sentence": "Mon chapeau est bleu.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0396"
+    ]
+  },
+  {
+    "id": "fr-sent-1176",
+    "sentence": "Le vélo de mon frère est bleu.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0275",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0039",
+      "fr-wd-0020",
+      "fr-wd-0396"
+    ]
+  },
+  {
+    "id": "fr-sent-1177",
+    "sentence": "Mon pantalon est vert.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0398"
+    ]
+  },
+  {
+    "id": "fr-sent-1178",
+    "sentence": "Le chapeau est vert.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0398"
+    ]
+  },
+  {
+    "id": "fr-sent-1179",
+    "sentence": "Le vélo de mon père est vert.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0275",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0038",
+      "fr-wd-0020",
+      "fr-wd-0398"
+    ]
+  },
+  {
+    "id": "fr-sent-1180",
+    "sentence": "Le chapeau est noir.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0401"
+    ]
+  },
+  {
+    "id": "fr-sent-1181",
+    "sentence": "Mon pantalon est noir.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0401"
+    ]
+  },
+  {
+    "id": "fr-sent-1182",
+    "sentence": "Le vélo de mon oncle est noir.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0275",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0047",
+      "fr-wd-0020",
+      "fr-wd-0401"
+    ]
+  },
+  {
+    "id": "fr-sent-1183",
+    "sentence": "Le chapeau est joli.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0403"
+    ]
+  },
+  {
+    "id": "fr-sent-1184",
+    "sentence": "Mon pantalon est joli.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0403"
+    ]
+  },
+  {
+    "id": "fr-sent-1185",
+    "sentence": "Le vélo de mon cousin est joli.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0275",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0049",
+      "fr-wd-0020",
+      "fr-wd-0403"
+    ]
+  },
+  {
+    "id": "fr-sent-1186",
+    "sentence": "Le chapeau est vieux.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0393",
+      "fr-wd-0020",
+      "fr-wd-0405"
+    ]
+  },
+  {
+    "id": "fr-sent-1187",
+    "sentence": "Mon pantalon est vieux.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0388",
+      "fr-wd-0020",
+      "fr-wd-0405"
+    ]
+  },
+  {
+    "id": "fr-sent-1188",
+    "sentence": "Le vélo de mon grand-père est vieux.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0275",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0045",
+      "fr-wd-0020",
+      "fr-wd-0405"
+    ]
+  },
+  {
+    "id": "fr-sent-1189",
+    "sentence": "La voiture de mon oncle est bleue.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0272",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0047",
+      "fr-wd-0020",
+      "fr-wd-0397"
+    ]
+  },
+  {
+    "id": "fr-sent-1190",
+    "sentence": "Ma chemise est bleue.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0387",
+      "fr-wd-0020",
+      "fr-wd-0397"
+    ]
+  },
+  {
+    "id": "fr-sent-1191",
+    "sentence": "La veste de mon grand-père est bleue.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0391",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0045",
+      "fr-wd-0020",
+      "fr-wd-0397"
+    ]
+  },
+  {
+    "id": "fr-sent-1192",
+    "sentence": "La jupe de ma grand-mère est verte.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0392",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0046",
+      "fr-wd-0020",
+      "fr-wd-0399"
+    ]
+  },
+  {
+    "id": "fr-sent-1193",
+    "sentence": "Ma robe est verte.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0389",
+      "fr-wd-0020",
+      "fr-wd-0399"
+    ]
+  },
+  {
+    "id": "fr-sent-1194",
+    "sentence": "La chaussure est verte.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0390",
+      "fr-wd-0020",
+      "fr-wd-0399"
+    ]
+  },
+  {
+    "id": "fr-sent-1195",
+    "sentence": "La chaussure de mon grand-père est noire.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0390",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0045",
+      "fr-wd-0020",
+      "fr-wd-0402"
+    ]
+  },
+  {
+    "id": "fr-sent-1196",
+    "sentence": "La chemise est noire.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0387",
+      "fr-wd-0020",
+      "fr-wd-0402"
+    ]
+  },
+  {
+    "id": "fr-sent-1197",
+    "sentence": "Ma jupe est noire.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0392",
+      "fr-wd-0020",
+      "fr-wd-0402"
+    ]
+  },
+  {
+    "id": "fr-sent-1198",
+    "sentence": "La jupe est jolie.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0392",
+      "fr-wd-0020",
+      "fr-wd-0404"
+    ]
+  },
+  {
+    "id": "fr-sent-1199",
+    "sentence": "Ma chemise est jolie.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0387",
+      "fr-wd-0020",
+      "fr-wd-0404"
+    ]
+  },
+  {
+    "id": "fr-sent-1200",
+    "sentence": "La veste de ma fille est jolie.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0391",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0043",
+      "fr-wd-0020",
+      "fr-wd-0404"
+    ]
+  },
+  {
+    "id": "fr-sent-1201",
+    "sentence": "La chemise est vieille.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0387",
+      "fr-wd-0020",
+      "fr-wd-0406"
+    ]
+  },
+  {
+    "id": "fr-sent-1202",
+    "sentence": "Ma jupe est vieille.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0392",
+      "fr-wd-0020",
+      "fr-wd-0406"
+    ]
+  },
+  {
+    "id": "fr-sent-1203",
+    "sentence": "La veste de ma grand-mère est vieille.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0391",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0046",
+      "fr-wd-0020",
+      "fr-wd-0406"
+    ]
+  }
+]
