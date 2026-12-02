@@ -1,8 +1,8 @@
-# Current info
+# Current info to be considered
 
-native: es
-target: fr
+native: pt
+target: en
 
 level: A0
-chapter: 4
-topic: 2
+chapter: 1
+topic: 6
