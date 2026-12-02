@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "**the** **coffee** custa **three** **dollar**s."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**Saturday** vem **after** **Friday**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**I** **sleep** **seven** **hour**s."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**my** **mother** estuda **six** **hour**s por **week**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**I** **work** **eight** **hour**s **today**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**today** **is** **Monday**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**I** **come back** **on** **Monday**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "**my** **sister** estuda às **nine** **o'clock**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "**I** **want** **this** **bread**. **how much does it cost**?"
+  },
+  {
+    "sentence_number": 10,
+    "content": "**my** **daughter** completa **nine** anos **tomorrow**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**I** **wake up** às **six** **o'clock**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**today** **is** **Wednesday** **and** **tomorrow** **is** **Thursday**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**I** **have lunch** à **one** **o'clock**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**I** **read** **two** **hour**s **on** **Sunday**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "**there are** **five** **apple**s **on** **the** **table**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**the** **price** **is** **four** **dollar**s."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**I** **want** **water** **now**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**on** **Wednesday**, **we** **eat** **meat**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "**on** **Saturday**, **I** **sleep** **a lot**."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**we** **have** **three** **cousin**s."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**I** **rest** **on** **Wednesday**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "**tomorrow** **is** **Saturday**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**the** **price** **is** **good**!"
+  },
+  {
+    "sentence_number": 24,
+    "content": "**I** **come back** **in** **one** **week**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**today** **is** **Sunday** **and** **we** **rest**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**my** **son** conta de **zero** até **five**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**my** **son** completa **four** anos **today**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**there are** **two** **bed**s **in** **the** **bedroom**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**we** **go** **tomorrow** **in** **the** **morning**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**we** **go** **on** **Thursday**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "**we** **leave** **now**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "**Tuesday** vem **after** **Monday**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "**you** **work** **on** **Thursday**?"
+  },
+  {
+    "sentence_number": 34,
+    "content": "**there are** **six** **window**s **in** **the** **house**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "**on** **Sunday**, **we** **have lunch** **with** **my** **grandmother**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**the** **week** começa **on** **Monday**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**the** termômetro marca **zero** grau **today**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**on** **Tuesday**, **I** **read**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**now** são **nine** **o'clock**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**the** **rice** custa **nine** **dollar**s."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**we** **have lunch** às **two** **o'clock**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**on** **Monday**, **I** **wake up** às **six** **o'clock**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**there are** **three** **door**s **in** **the** **house**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**I** **do not** **work** **today**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**there are** **eight** **egg**s **in** **the** **fridge**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**I** **work** **on** **Monday**, **Tuesday** **and** **Wednesday**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**we** **rest** **on** **Saturday** **and** **on** **Sunday**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**the** **coffee** fica pronto **in** **five** **minute**s."
+  },
+  {
+    "sentence_number": 49,
+    "content": "**I** **work** **five** dias por **week**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**we** **eat** **rice** **and** **beans** **today**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**the** **television** **is** **good**. **how much does it cost**?"
+  },
+  {
+    "sentence_number": 52,
+    "content": "**I** **do not** **work** **on** **Friday**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "**I** **want** **this** **apple**. **how much does it cost**?"
+  },
+  {
+    "sentence_number": 54,
+    "content": "**I** **have** **zero** **dollar**s **now**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**Wednesday** fica **in** **the** meio da **week**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**I** **arrive** **in** **five** **minute**s."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**I** **have dinner** às **eight** **o'clock**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**the** loja abre às **eight** **o'clock**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**my** **cousin** visita **my** **family** **on** **Saturday**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "**you** **work** **tomorrow**?"
+  },
+  {
+    "sentence_number": 61,
+    "content": "**now** são **five** **o'clock** **in** **the** **afternoon**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "**this** **milk** custa **one** **dollar**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**the** loja fecha às **seven** **o'clock**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**my** **grandfather** caminha às **five** **o'clock**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "**I** **sleep** às **ten** **o'clock**."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**the** **bread** custa **two** **dollar**s."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**the** **price** da **meat** **is** **nine** **dollar**s."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**I** **come back** **tomorrow**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**I** **get up** às **seven** **o'clock**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**the** filme dura **three** **hour**s."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**I** **eat** **two** **egg**s **in** **the** **morning**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "**how much does it cost**? **the** **price** **is** **ten** **dollar**s."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**there are** sessenta **minute**s **in** **one** **hour**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**the** **price** **today** **is** **eight** **dollar**s."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**I** **drink** **six** copos de **water**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**my** **daughter** conta de **zero** até **ten**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**I** **like** **this** **chair**. **how much does it cost**?"
+  },
+  {
+    "sentence_number": 78,
+    "content": "**the** **meat** fica pronta **in** **four** **minute**s."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**the** **fruit** custa **seven** **dollar**s."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**the** **water** **here** custa **zero** **dollar**s."
+  },
+  {
+    "sentence_number": 81,
+    "content": "**the** ônibus passa **in** **ten** **minute**s."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**I** **arrive** **in** **one** **hour**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**tomorrow** **is** **Tuesday**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**how much does it cost**? **the** **price** **is** **two** **dollar**s."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**there are** **four** **chair**s **in** **the** **kitchen**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**you** **want** **coffee** **now**?"
+  },
+  {
+    "sentence_number": 87,
+    "content": "**the** viagem dura **ten** **hour**s."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**I** **go** **now**, **bye**!"
+  },
+  {
+    "sentence_number": 89,
+    "content": "**you** **work** **on** **Tuesday**?"
+  },
+  {
+    "sentence_number": 90,
+    "content": "**on** **Friday**, **I** **have dinner** **with** **my** **friend**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**I** **have** **two** **brother**s **and** **one** **sister**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**on** **Thursday**, **I** **work** **eight** **hour**s."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**the** **week** termina **on** **Sunday**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Espere **one** **minute**, por favor."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**Thursday** vem antes de **Friday**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**there are** **seven** dias **in** **a** **week**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**today** **is** **Friday** **and** **I** **do not** **work** **tomorrow**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**my** **father** viaja **in** **two** **week**s."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**I** **have** **four** **cousin**s **and** **one** **uncle**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**the** aula começa às **three** **o'clock**."
+  }
+]

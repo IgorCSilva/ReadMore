@@ -1,0 +1,105 @@
+[
+  { "id": "en-sent-0132", "sentence": "My house is small.", "word_ids": ["en-wd-0011", "en-wd-0268", "en-wd-0010"] },
+  { "id": "en-sent-0133", "sentence": "This is our house.", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0265", "en-wd-0268"] },
+  { "id": "en-sent-0134", "sentence": "Her house is big.", "word_ids": ["en-wd-0264", "en-wd-0268", "en-wd-0010"] },
+
+  { "id": "en-sent-0135", "sentence": "My room is small.", "word_ids": ["en-wd-0011", "en-wd-0220", "en-wd-0010"] },
+  { "id": "en-sent-0136", "sentence": "Her room is here.", "word_ids": ["en-wd-0264", "en-wd-0220", "en-wd-0010", "en-wd-0065"] },
+  { "id": "en-sent-0137", "sentence": "Is this your room?", "word_ids": ["en-wd-0010", "en-wd-0057", "en-wd-0012", "en-wd-0220"] },
+
+  { "id": "en-sent-0138", "sentence": "My bedroom is big.", "word_ids": ["en-wd-0011", "en-wd-0269", "en-wd-0010"] },
+  { "id": "en-sent-0139", "sentence": "The baby is in the bedroom.", "word_ids": ["en-wd-0027", "en-wd-0098", "en-wd-0010", "en-wd-0144", "en-wd-0269"] },
+  { "id": "en-sent-0140", "sentence": "Her bedroom is nice.", "word_ids": ["en-wd-0264", "en-wd-0269", "en-wd-0010"] },
+
+  { "id": "en-sent-0141", "sentence": "Where is the bathroom?", "word_ids": ["en-wd-0010", "en-wd-0027", "en-wd-0270"] },
+  { "id": "en-sent-0142", "sentence": "The bathroom is here.", "word_ids": ["en-wd-0027", "en-wd-0270", "en-wd-0010", "en-wd-0065"] },
+  { "id": "en-sent-0143", "sentence": "My brother is in the bathroom.", "word_ids": ["en-wd-0011", "en-wd-0089", "en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0270"] },
+
+  { "id": "en-sent-0144", "sentence": "My mother is in the kitchen.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+  { "id": "en-sent-0145", "sentence": "The kitchen is small.", "word_ids": ["en-wd-0027", "en-wd-0271", "en-wd-0010"] },
+  { "id": "en-sent-0146", "sentence": "We eat in the kitchen.", "word_ids": ["en-wd-0019", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+
+  { "id": "en-sent-0147", "sentence": "We are in the living room.", "word_ids": ["en-wd-0019", "en-wd-0021", "en-wd-0144", "en-wd-0027", "en-wd-0272"] },
+  { "id": "en-sent-0148", "sentence": "The television is in the living room.", "word_ids": ["en-wd-0027", "en-wd-0047", "en-wd-0010", "en-wd-0144", "en-wd-0272"] },
+  { "id": "en-sent-0149", "sentence": "Her father is in the living room.", "word_ids": ["en-wd-0264", "en-wd-0086", "en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0272"] },
+
+  { "id": "en-sent-0150", "sentence": "Open the door, please.", "word_ids": ["en-wd-0027", "en-wd-0273"] },
+  { "id": "en-sent-0151", "sentence": "The door is big.", "word_ids": ["en-wd-0027", "en-wd-0273", "en-wd-0010"] },
+  { "id": "en-sent-0152", "sentence": "Who is at the door?", "word_ids": ["en-wd-0010", "en-wd-0027", "en-wd-0273"] },
+
+  { "id": "en-sent-0153", "sentence": "The window is open.", "word_ids": ["en-wd-0027", "en-wd-0274", "en-wd-0010"] },
+  { "id": "en-sent-0154", "sentence": "Open the window, please.", "word_ids": ["en-wd-0027", "en-wd-0274"] },
+  { "id": "en-sent-0155", "sentence": "I like this window.", "word_ids": ["en-wd-0007", "en-wd-0057", "en-wd-0274"] },
+
+  { "id": "en-sent-0156", "sentence": "The table is small.", "word_ids": ["en-wd-0027", "en-wd-0183", "en-wd-0010"] },
+  { "id": "en-sent-0157", "sentence": "My mother is at the table.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0010", "en-wd-0027", "en-wd-0183"] },
+  { "id": "en-sent-0158", "sentence": "The milk is on the table.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0225", "en-wd-0183"] },
+
+  { "id": "en-sent-0159", "sentence": "This is my chair.", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0011", "en-wd-0275"] },
+  { "id": "en-sent-0160", "sentence": "Sit on the chair, please.", "word_ids": ["en-wd-0225", "en-wd-0027", "en-wd-0275"] },
+  { "id": "en-sent-0161", "sentence": "I have a chair in my room.", "word_ids": ["en-wd-0007", "en-wd-0025", "en-wd-0275", "en-wd-0144", "en-wd-0011", "en-wd-0220"] },
+
+  { "id": "en-sent-0162", "sentence": "This is an armchair.", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0026", "en-wd-0276"] },
+  { "id": "en-sent-0163", "sentence": "My grandfather is in the armchair.", "word_ids": ["en-wd-0011", "en-wd-0091", "en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0276"] },
+  { "id": "en-sent-0164", "sentence": "The armchair is big.", "word_ids": ["en-wd-0027", "en-wd-0276", "en-wd-0010"] },
+
+  { "id": "en-sent-0165", "sentence": "My bed is small.", "word_ids": ["en-wd-0011", "en-wd-0277", "en-wd-0010"] },
+  { "id": "en-sent-0166", "sentence": "The baby is on the bed.", "word_ids": ["en-wd-0027", "en-wd-0098", "en-wd-0010", "en-wd-0225", "en-wd-0277"] },
+  { "id": "en-sent-0167", "sentence": "The cat is under the bed.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0282", "en-wd-0277"] },
+
+  { "id": "en-sent-0168", "sentence": "The milk is in the fridge.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0144", "en-wd-0278"] },
+  { "id": "en-sent-0169", "sentence": "The fridge is big.", "word_ids": ["en-wd-0027", "en-wd-0278", "en-wd-0010"] },
+  { "id": "en-sent-0170", "sentence": "Is there water in the fridge?", "word_ids": ["en-wd-0010", "en-wd-0066", "en-wd-0144", "en-wd-0027", "en-wd-0278"] },
+
+  { "id": "en-sent-0171", "sentence": "The stove is hot.", "word_ids": ["en-wd-0027", "en-wd-0279", "en-wd-0010"] },
+  { "id": "en-sent-0172", "sentence": "The soup is on the stove.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0225", "en-wd-0279"] },
+  { "id": "en-sent-0173", "sentence": "My mother is at the stove.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0010", "en-wd-0027", "en-wd-0279"] },
+
+  { "id": "en-sent-0174", "sentence": "The television is on.", "word_ids": ["en-wd-0027", "en-wd-0047", "en-wd-0010", "en-wd-0225"] },
+  { "id": "en-sent-0175", "sentence": "We watch television in the living room.", "word_ids": ["en-wd-0019", "en-wd-0047", "en-wd-0144", "en-wd-0027", "en-wd-0272"] },
+  { "id": "en-sent-0176", "sentence": "Our television is big.", "word_ids": ["en-wd-0265", "en-wd-0047", "en-wd-0010"] },
+
+  { "id": "en-sent-0177", "sentence": "I am here.", "word_ids": ["en-wd-0007", "en-wd-0008", "en-wd-0065"] },
+  { "id": "en-sent-0178", "sentence": "Your friend is here.", "word_ids": ["en-wd-0012", "en-wd-0081", "en-wd-0010", "en-wd-0065"] },
+  { "id": "en-sent-0179", "sentence": "Come here, please.", "word_ids": ["en-wd-0065"] },
+
+  { "id": "en-sent-0180", "sentence": "This is a house.", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0025", "en-wd-0268"] },
+  { "id": "en-sent-0181", "sentence": "I have a sister.", "word_ids": ["en-wd-0007", "en-wd-0025", "en-wd-0088"] },
+  { "id": "en-sent-0182", "sentence": "He is a good son.", "word_ids": ["en-wd-0010", "en-wd-0025", "en-wd-0059", "en-wd-0093"] },
+
+  { "id": "en-sent-0183", "sentence": "I have an uncle.", "word_ids": ["en-wd-0007", "en-wd-0026", "en-wd-0100"] },
+  { "id": "en-sent-0184", "sentence": "This is an old house.", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0026", "en-wd-0268"] },
+  { "id": "en-sent-0185", "sentence": "My aunt is an artist.", "word_ids": ["en-wd-0011", "en-wd-0099", "en-wd-0010", "en-wd-0026"] },
+
+  { "id": "en-sent-0186", "sentence": "Your friend is there.", "word_ids": ["en-wd-0012", "en-wd-0081", "en-wd-0010", "en-wd-0066"] },
+  { "id": "en-sent-0187", "sentence": "The chair is over there.", "word_ids": ["en-wd-0027", "en-wd-0275", "en-wd-0010", "en-wd-0066"] },
+  { "id": "en-sent-0188", "sentence": "The bathroom is there.", "word_ids": ["en-wd-0027", "en-wd-0270", "en-wd-0010", "en-wd-0066"] },
+
+  { "id": "en-sent-0189", "sentence": "There is a table in the kitchen.", "word_ids": ["en-wd-0280", "en-wd-0025", "en-wd-0183", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+  { "id": "en-sent-0190", "sentence": "There is a bed in my room.", "word_ids": ["en-wd-0280", "en-wd-0025", "en-wd-0277", "en-wd-0144", "en-wd-0011", "en-wd-0220"] },
+  { "id": "en-sent-0191", "sentence": "There is a window in the bathroom.", "word_ids": ["en-wd-0280", "en-wd-0025", "en-wd-0274", "en-wd-0144", "en-wd-0027", "en-wd-0270"] },
+
+  { "id": "en-sent-0192", "sentence": "There are two chairs in the kitchen.", "word_ids": ["en-wd-0281", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+  { "id": "en-sent-0193", "sentence": "There are three beds in the room.", "word_ids": ["en-wd-0281", "en-wd-0144", "en-wd-0027", "en-wd-0220"] },
+  { "id": "en-sent-0194", "sentence": "There are many windows in the house.", "word_ids": ["en-wd-0281", "en-wd-0144", "en-wd-0027", "en-wd-0268"] },
+
+  { "id": "en-sent-0195", "sentence": "This is my house.", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0011", "en-wd-0268"] },
+  { "id": "en-sent-0196", "sentence": "This chair is small.", "word_ids": ["en-wd-0057", "en-wd-0275", "en-wd-0010"] },
+  { "id": "en-sent-0197", "sentence": "I like this room.", "word_ids": ["en-wd-0007", "en-wd-0057", "en-wd-0220"] },
+
+  { "id": "en-sent-0198", "sentence": "That is my door.", "word_ids": ["en-wd-0058", "en-wd-0010", "en-wd-0011", "en-wd-0273"] },
+  { "id": "en-sent-0199", "sentence": "That window is big.", "word_ids": ["en-wd-0058", "en-wd-0274", "en-wd-0010"] },
+  { "id": "en-sent-0200", "sentence": "Is that your bed?", "word_ids": ["en-wd-0010", "en-wd-0058", "en-wd-0012", "en-wd-0277"] },
+
+  { "id": "en-sent-0201", "sentence": "I am in the bedroom.", "word_ids": ["en-wd-0007", "en-wd-0008", "en-wd-0144", "en-wd-0027", "en-wd-0269"] },
+  { "id": "en-sent-0202", "sentence": "The cat is in the house.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0144", "en-wd-0268"] },
+  { "id": "en-sent-0203", "sentence": "Who is in the bathroom?", "word_ids": ["en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0270"] },
+
+  { "id": "en-sent-0204", "sentence": "The book is on the table.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0225", "en-wd-0183"] },
+  { "id": "en-sent-0205", "sentence": "The phone is on the bed.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0225", "en-wd-0277"] },
+  { "id": "en-sent-0206", "sentence": "My bag is on the chair.", "word_ids": ["en-wd-0011", "en-wd-0010", "en-wd-0225", "en-wd-0027", "en-wd-0275"] },
+
+  { "id": "en-sent-0207", "sentence": "The cat is under the table.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0282", "en-wd-0183"] },
+  { "id": "en-sent-0208", "sentence": "My shoes are under the bed.", "word_ids": ["en-wd-0011", "en-wd-0021", "en-wd-0282", "en-wd-0027", "en-wd-0277"] },
+  { "id": "en-sent-0209", "sentence": "The ball is under the chair.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0282", "en-wd-0275"] }
+]

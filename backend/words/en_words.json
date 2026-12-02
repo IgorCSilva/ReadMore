@@ -1570,5 +1570,377 @@
     "root_word_id": "wd-0386",
     "word": "you are welcome",
     "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0263",
+    "root_word_id": "wd-0826",
+    "word": "his",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "en-wd-0264",
+    "root_word_id": "wd-0827",
+    "word": "her",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "en-wd-0265",
+    "root_word_id": "wd-0274",
+    "word": "our",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0266",
+    "root_word_id": "wd-0277",
+    "word": "all",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0267",
+    "root_word_id": "wd-0279",
+    "word": "without",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0268",
+    "root_word_id": "wd-0280",
+    "word": "house",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0269",
+    "root_word_id": "wd-0281",
+    "word": "bedroom",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0270",
+    "root_word_id": "wd-0284",
+    "word": "bathroom",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0271",
+    "root_word_id": "wd-0283",
+    "word": "kitchen",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0272",
+    "root_word_id": "wd-0282",
+    "word": "living room",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0273",
+    "root_word_id": "wd-0285",
+    "word": "door",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0274",
+    "root_word_id": "wd-0286",
+    "word": "window",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0275",
+    "root_word_id": "wd-0287",
+    "word": "chair",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0276",
+    "root_word_id": "wd-0816",
+    "word": "armchair",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0277",
+    "root_word_id": "wd-0288",
+    "word": "bed",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0278",
+    "root_word_id": "wd-0289",
+    "word": "fridge",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0279",
+    "root_word_id": "wd-0290",
+    "word": "stove",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0280",
+    "root_word_id": "wd-0294",
+    "word": "there is",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0281",
+    "root_word_id": "wd-0817",
+    "word": "there are",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0282",
+    "root_word_id": "wd-0818",
+    "word": "under",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0283",
+    "root_word_id": "wd-0300",
+    "word": "wake up",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0284",
+    "root_word_id": "wd-0301",
+    "word": "get up",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0285",
+    "root_word_id": "wd-0302",
+    "word": "take a shower",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0286",
+    "root_word_id": "wd-0819",
+    "word": "brush",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0287",
+    "root_word_id": "wd-0820",
+    "word": "teeth",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0288",
+    "root_word_id": "wd-0304",
+    "word": "get dressed",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0289",
+    "root_word_id": "wd-0305",
+    "word": "have breakfast",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0290",
+    "root_word_id": "wd-0306",
+    "word": "leave",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0291",
+    "root_word_id": "wd-0307",
+    "word": "arrive",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0292",
+    "root_word_id": "wd-0308",
+    "word": "work",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0293",
+    "root_word_id": "wd-0309",
+    "word": "come back",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0294",
+    "root_word_id": "wd-0310",
+    "word": "have lunch",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0295",
+    "root_word_id": "wd-0311",
+    "word": "have dinner",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0296",
+    "root_word_id": "wd-0312",
+    "word": "rest",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0297",
+    "root_word_id": "wd-0313",
+    "word": "read",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0298",
+    "root_word_id": "wd-0314",
+    "word": "sleep",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0299",
+    "root_word_id": "wd-0317",
+    "word": "after",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0300",
+    "root_word_id": "wd-0821",
+    "word": "make",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0301",
+    "root_word_id": "wd-0319",
+    "word": "food",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0302",
+    "root_word_id": "wd-0322",
+    "word": "drink",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0303",
+    "root_word_id": "wd-0321",
+    "word": "beans",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0304",
+    "root_word_id": "wd-0323",
+    "word": "nothing",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0305",
+    "root_word_id": "wd-0822",
+    "word": "a lot",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0306",
+    "root_word_id": "wd-0324",
+    "word": "more",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0307",
+    "root_word_id": "wd-0325",
+    "word": "less",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0308",
+    "root_word_id": "wd-0823",
+    "word": "do not",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0309",
+    "root_word_id": "wd-0327",
+    "word": "hour",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0310",
+    "root_word_id": "wd-0825",
+    "word": "o'clock",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0311",
+    "root_word_id": "wd-0328",
+    "word": "minute",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0312",
+    "root_word_id": "wd-0329",
+    "word": "now",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0313",
+    "root_word_id": "wd-0330",
+    "word": "today",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0314",
+    "root_word_id": "wd-0331",
+    "word": "tomorrow",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0315",
+    "root_word_id": "wd-0332",
+    "word": "how much does it cost",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0316",
+    "root_word_id": "wd-0824",
+    "word": "dollar",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0317",
+    "root_word_id": "wd-0334",
+    "word": "Monday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0318",
+    "root_word_id": "wd-0335",
+    "word": "Tuesday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0319",
+    "root_word_id": "wd-0336",
+    "word": "Wednesday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0320",
+    "root_word_id": "wd-0337",
+    "word": "Thursday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0321",
+    "root_word_id": "wd-0338",
+    "word": "Friday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0322",
+    "root_word_id": "wd-0339",
+    "word": "Saturday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0323",
+    "root_word_id": "wd-0340",
+    "word": "Sunday",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "en-wd-0324",
+    "root_word_id": "wd-0341",
+    "word": "week",
+    "gender_id": "not_apply"
   }
 ]

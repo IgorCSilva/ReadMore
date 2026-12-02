@@ -6,7 +6,7 @@ Usage:
     python backend/scripts/check_word_duplicates.py <language> <chapter> <topic>
 
 Example:
-    python backend/scripts/check_word_duplicates.py pt 1 2
+    python backend/scripts/check_word_duplicates.py en 1 2
 """
 
 import argparse

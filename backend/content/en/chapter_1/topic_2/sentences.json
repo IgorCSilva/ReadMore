@@ -1,0 +1,105 @@
+[
+  { "id": "en-sent-0054", "sentence": "My family is big.", "word_ids": ["en-wd-0011", "en-wd-0084", "en-wd-0010"] },
+  { "id": "en-sent-0055", "sentence": "I love my family.", "word_ids": ["en-wd-0007", "en-wd-0011", "en-wd-0084"] },
+  { "id": "en-sent-0056", "sentence": "This is a photo of our family.", "word_ids": ["en-wd-0010", "en-wd-0265", "en-wd-0084"] },
+
+  { "id": "en-sent-0057", "sentence": "My parents are at home.", "word_ids": ["en-wd-0011", "en-wd-0087", "en-wd-0021"] },
+  { "id": "en-sent-0058", "sentence": "Her parents are teachers.", "word_ids": ["en-wd-0264", "en-wd-0087", "en-wd-0021"] },
+  { "id": "en-sent-0059", "sentence": "I live with my parents.", "word_ids": ["en-wd-0007", "en-wd-0227", "en-wd-0011", "en-wd-0087"] },
+
+  { "id": "en-sent-0060", "sentence": "My mother is a doctor.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0010"] },
+  { "id": "en-sent-0061", "sentence": "What is your mother's name?", "word_ids": ["en-wd-0006", "en-wd-0010", "en-wd-0012", "en-wd-0085", "en-wd-0009"] },
+  { "id": "en-sent-0062", "sentence": "His mother cooks very well.", "word_ids": ["en-wd-0263", "en-wd-0085"] },
+
+  { "id": "en-sent-0063", "sentence": "My father is tall.", "word_ids": ["en-wd-0011", "en-wd-0086", "en-wd-0010"] },
+  { "id": "en-sent-0064", "sentence": "Her father works in a bank.", "word_ids": ["en-wd-0264", "en-wd-0086"] },
+  { "id": "en-sent-0065", "sentence": "Good morning, father!", "word_ids": ["en-wd-0059", "en-wd-0076", "en-wd-0086"] },
+
+  { "id": "en-sent-0066", "sentence": "My brother is ten years old.", "word_ids": ["en-wd-0011", "en-wd-0089", "en-wd-0010"] },
+  { "id": "en-sent-0067", "sentence": "I play soccer with my brother.", "word_ids": ["en-wd-0007", "en-wd-0227", "en-wd-0011", "en-wd-0089"] },
+  { "id": "en-sent-0068", "sentence": "Is he your brother?", "word_ids": ["en-wd-0010", "en-wd-0012", "en-wd-0089"] },
+
+  { "id": "en-sent-0069", "sentence": "My sister is a student.", "word_ids": ["en-wd-0011", "en-wd-0088", "en-wd-0010"] },
+  { "id": "en-sent-0070", "sentence": "His sister likes music.", "word_ids": ["en-wd-0263", "en-wd-0088"] },
+  { "id": "en-sent-0071", "sentence": "How is your sister?", "word_ids": ["en-wd-0051", "en-wd-0010", "en-wd-0012", "en-wd-0088"] },
+
+  { "id": "en-sent-0072", "sentence": "Her son is three years old.", "word_ids": ["en-wd-0264", "en-wd-0093", "en-wd-0010"] },
+  { "id": "en-sent-0073", "sentence": "Our son goes to school.", "word_ids": ["en-wd-0265", "en-wd-0093"] },
+  { "id": "en-sent-0074", "sentence": "What is your son's name?", "word_ids": ["en-wd-0006", "en-wd-0010", "en-wd-0012", "en-wd-0093", "en-wd-0009"] },
+
+  { "id": "en-sent-0075", "sentence": "Our daughter is very happy.", "word_ids": ["en-wd-0265", "en-wd-0094", "en-wd-0010"] },
+  { "id": "en-sent-0076", "sentence": "His daughter has a dog.", "word_ids": ["en-wd-0263", "en-wd-0094"] },
+  { "id": "en-sent-0077", "sentence": "Good night, my daughter.", "word_ids": ["en-wd-0059", "en-wd-0079", "en-wd-0011", "en-wd-0094"] },
+
+  { "id": "en-sent-0078", "sentence": "The baby is sleeping.", "word_ids": ["en-wd-0027", "en-wd-0098", "en-wd-0010"] },
+  { "id": "en-sent-0079", "sentence": "Their baby is very small.", "word_ids": ["en-wd-0098", "en-wd-0010"] },
+  { "id": "en-sent-0080", "sentence": "She is at home with the baby.", "word_ids": ["en-wd-0010", "en-wd-0227", "en-wd-0027", "en-wd-0098"] },
+
+  { "id": "en-sent-0081", "sentence": "My grandmother makes great cakes.", "word_ids": ["en-wd-0011", "en-wd-0090"] },
+  { "id": "en-sent-0082", "sentence": "Her grandmother is eighty years old.", "word_ids": ["en-wd-0264", "en-wd-0090", "en-wd-0010"] },
+  { "id": "en-sent-0083", "sentence": "We visit our grandmother on Sundays.", "word_ids": ["en-wd-0019", "en-wd-0265", "en-wd-0090"] },
+
+  { "id": "en-sent-0084", "sentence": "My grandfather has a garden.", "word_ids": ["en-wd-0011", "en-wd-0091"] },
+  { "id": "en-sent-0085", "sentence": "His grandfather tells good stories.", "word_ids": ["en-wd-0263", "en-wd-0091", "en-wd-0059"] },
+  { "id": "en-sent-0086", "sentence": "Hello, grandfather! How are you?", "word_ids": ["en-wd-0001", "en-wd-0091", "en-wd-0261"] },
+
+  { "id": "en-sent-0087", "sentence": "My uncle lives in London.", "word_ids": ["en-wd-0011", "en-wd-0100"] },
+  { "id": "en-sent-0088", "sentence": "Her uncle is a driver.", "word_ids": ["en-wd-0264", "en-wd-0100", "en-wd-0010"] },
+  { "id": "en-sent-0089", "sentence": "I work with my uncle.", "word_ids": ["en-wd-0007", "en-wd-0227", "en-wd-0011", "en-wd-0100"] },
+
+  { "id": "en-sent-0090", "sentence": "My aunt has two cats.", "word_ids": ["en-wd-0011", "en-wd-0099"] },
+  { "id": "en-sent-0091", "sentence": "Is your aunt a teacher?", "word_ids": ["en-wd-0010", "en-wd-0012", "en-wd-0099"] },
+  { "id": "en-sent-0092", "sentence": "His aunt and his uncle live here.", "word_ids": ["en-wd-0263", "en-wd-0099", "en-wd-0063", "en-wd-0263", "en-wd-0100"] },
+
+  { "id": "en-sent-0093", "sentence": "My cousin is my friend.", "word_ids": ["en-wd-0011", "en-wd-0101", "en-wd-0010", "en-wd-0011", "en-wd-0081"] },
+  { "id": "en-sent-0094", "sentence": "Her cousin studies English.", "word_ids": ["en-wd-0264", "en-wd-0101"] },
+  { "id": "en-sent-0095", "sentence": "I am at the park with my cousin.", "word_ids": ["en-wd-0007", "en-wd-0008", "en-wd-0027", "en-wd-0227", "en-wd-0011", "en-wd-0101"] },
+
+  { "id": "en-sent-0096", "sentence": "Her husband is a chef.", "word_ids": ["en-wd-0264", "en-wd-0096", "en-wd-0010"] },
+  { "id": "en-sent-0097", "sentence": "This is my husband.", "word_ids": ["en-wd-0010", "en-wd-0011", "en-wd-0096"] },
+  { "id": "en-sent-0098", "sentence": "Is your husband at work?", "word_ids": ["en-wd-0010", "en-wd-0012", "en-wd-0096"] },
+
+  { "id": "en-sent-0099", "sentence": "His wife is a nurse.", "word_ids": ["en-wd-0263", "en-wd-0097", "en-wd-0010"] },
+  { "id": "en-sent-0100", "sentence": "My wife likes coffee.", "word_ids": ["en-wd-0011", "en-wd-0097"] },
+  { "id": "en-sent-0101", "sentence": "He travels with his wife.", "word_ids": ["en-wd-0227", "en-wd-0263", "en-wd-0097"] },
+
+  { "id": "en-sent-0102", "sentence": "Ana is my friend.", "word_ids": ["en-wd-0010", "en-wd-0011", "en-wd-0081"] },
+  { "id": "en-sent-0103", "sentence": "Your friend is very nice.", "word_ids": ["en-wd-0012", "en-wd-0081", "en-wd-0010"] },
+  { "id": "en-sent-0104", "sentence": "He plays games with a friend.", "word_ids": ["en-wd-0227", "en-wd-0081"] },
+
+  { "id": "en-sent-0105", "sentence": "The house is new.", "word_ids": ["en-wd-0027", "en-wd-0010"] },
+  { "id": "en-sent-0106", "sentence": "The dog is in the garden.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0027"] },
+  { "id": "en-sent-0107", "sentence": "What is the baby's name?", "word_ids": ["en-wd-0006", "en-wd-0010", "en-wd-0027", "en-wd-0098", "en-wd-0009"] },
+
+  { "id": "en-sent-0108", "sentence": "What is your name?", "word_ids": ["en-wd-0006", "en-wd-0010", "en-wd-0012", "en-wd-0009"] },
+  { "id": "en-sent-0109", "sentence": "Is this your house?", "word_ids": ["en-wd-0010", "en-wd-0012"] },
+  { "id": "en-sent-0110", "sentence": "How is your family?", "word_ids": ["en-wd-0051", "en-wd-0010", "en-wd-0012", "en-wd-0084"] },
+
+  { "id": "en-sent-0111", "sentence": "His name is Paul.", "word_ids": ["en-wd-0263", "en-wd-0009", "en-wd-0010"] },
+  { "id": "en-sent-0112", "sentence": "This is his car.", "word_ids": ["en-wd-0010", "en-wd-0263"] },
+  { "id": "en-sent-0113", "sentence": "Tom is with his father.", "word_ids": ["en-wd-0010", "en-wd-0227", "en-wd-0263", "en-wd-0086"] },
+
+  { "id": "en-sent-0114", "sentence": "Her name is Maria.", "word_ids": ["en-wd-0264", "en-wd-0009", "en-wd-0010"] },
+  { "id": "en-sent-0115", "sentence": "This is her bag.", "word_ids": ["en-wd-0010", "en-wd-0264"] },
+  { "id": "en-sent-0116", "sentence": "Julia is with her mother.", "word_ids": ["en-wd-0010", "en-wd-0227", "en-wd-0264", "en-wd-0085"] },
+
+  { "id": "en-sent-0117", "sentence": "Our house is small.", "word_ids": ["en-wd-0265", "en-wd-0010"] },
+  { "id": "en-sent-0118", "sentence": "This is our dog.", "word_ids": ["en-wd-0010", "en-wd-0265"] },
+  { "id": "en-sent-0119", "sentence": "Our parents are friends.", "word_ids": ["en-wd-0265", "en-wd-0087", "en-wd-0021"] },
+
+  { "id": "en-sent-0120", "sentence": "We are a family.", "word_ids": ["en-wd-0019", "en-wd-0021", "en-wd-0084"] },
+  { "id": "en-sent-0121", "sentence": "We are at home.", "word_ids": ["en-wd-0019", "en-wd-0021"] },
+  { "id": "en-sent-0122", "sentence": "We have lunch with our family.", "word_ids": ["en-wd-0019", "en-wd-0227", "en-wd-0265", "en-wd-0084"] },
+
+  { "id": "en-sent-0123", "sentence": "We are all here.", "word_ids": ["en-wd-0019", "en-wd-0021", "en-wd-0266"] },
+  { "id": "en-sent-0124", "sentence": "All my family is here.", "word_ids": ["en-wd-0266", "en-wd-0011", "en-wd-0084", "en-wd-0010"] },
+  { "id": "en-sent-0125", "sentence": "Good morning, all!", "word_ids": ["en-wd-0059", "en-wd-0076", "en-wd-0266"] },
+
+  { "id": "en-sent-0126", "sentence": "I live with my family.", "word_ids": ["en-wd-0007", "en-wd-0227", "en-wd-0011", "en-wd-0084"] },
+  { "id": "en-sent-0127", "sentence": "She is with her friend.", "word_ids": ["en-wd-0010", "en-wd-0227", "en-wd-0264", "en-wd-0081"] },
+  { "id": "en-sent-0128", "sentence": "I like coffee with milk.", "word_ids": ["en-wd-0007", "en-wd-0227"] },
+
+  { "id": "en-sent-0129", "sentence": "I like tea without sugar.", "word_ids": ["en-wd-0007", "en-wd-0267"] },
+  { "id": "en-sent-0130", "sentence": "He is at the party without his wife.", "word_ids": ["en-wd-0010", "en-wd-0027", "en-wd-0267", "en-wd-0263", "en-wd-0097"] },
+  { "id": "en-sent-0131", "sentence": "I do not travel without my family.", "word_ids": ["en-wd-0007", "en-wd-0267", "en-wd-0011", "en-wd-0084"] }
+]

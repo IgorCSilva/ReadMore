@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "**the** **vegetable** **with** **rice** **is** **good**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**I** **do not** **want** **beans** hoje."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**we** **eat** **beans** **with** **bread**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**the** **apple** **is** vermelha **and** doce."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**the** **vegetable** **is** fresco **and** barato."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**I** **want** **an** **apple**, por favor."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**you** **like** **coffee** **with** **milk**?"
+  },
+  {
+    "sentence_number": 8,
+    "content": "**you** **want** **less** **rice**?"
+  },
+  {
+    "sentence_number": 9,
+    "content": "**my** **sister** prefere **a** **drink** **without** açúcar."
+  },
+  {
+    "sentence_number": 10,
+    "content": "**I** **do not** **drink** **milk**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**we** **want** **nothing** agora."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**you** **do not** **eat** **meat**?"
+  },
+  {
+    "sentence_number": 13,
+    "content": "**the** **apple** **is** **on** **the** **table**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**I** **do not** **like** **milk**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "**you** **like** **rice** **with** **egg**?"
+  },
+  {
+    "sentence_number": 16,
+    "content": "**we** **like** **rice** **with** **beans**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**I** **do not** **like** **meat**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**there is** **nothing** **on** **the** **table**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "**you** **want** **more** **rice**?"
+  },
+  {
+    "sentence_number": 20,
+    "content": "**you** **do not** **like** **the** **vegetable**?"
+  },
+  {
+    "sentence_number": 21,
+    "content": "**my** **brother** precisa **drink** **less** **coffee**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "**I** **eat** **the** **food** **with** **my** **family**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**we** **drink** **coffee** **after** **the** almoço."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**I** **drink** **water** **with** **the** **food**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**I** **like** **fruit** **a lot**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**I** **want** **an** **egg** **with** **bread**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**I** **like** **a little** de **milk** **in** **the** **coffee**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**we** **eat** **a lot** **with** **the** **family**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**we** **drink** **water** **and** **eat** **fruit**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**I** **like** **the** **bread** **with** **egg**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "**we** **drink** **a little** de **milk** antes de **sleep**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "**my** **husband** prepara **the** **food** **on** **the** **stove**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "**my** **brother** adora **rice** **and** **beans**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**I** **do not** **want** **the** **egg**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "**my** **son** precisa **eat** **more** **fruit**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**my** **wife** prepara **bread** **in** **the** **kitchen**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**we** **want** **more** **water**, **thanks**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**I** **eat** **less** **rice** **and** **more** **beans**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**you** **eat** **an** **egg** **in** **the** **morning**?"
+  },
+  {
+    "sentence_number": 40,
+    "content": "**we** **like** **the** **egg** **with** **bread**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**we** **eat** **the** **meat** **with** **the** **vegetable**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**there is** **a little** de **bread** **in** **the** **kitchen**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**my** **grandfather** precisa **eat** **less** **meat**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**the** **food** **in** **the** **kitchen** **is** quente."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**the** **drink** quente **is** **good**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**I** **want** **an** **egg** **and** **a little** de **rice**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**there is** **an** **egg** **in** **the** **fridge**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**I** **do not** **want** **more** **food**, **thanks**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "**we** **want** **less** **meat** **in** **the** **food**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**I** **want** **nothing**, **thanks**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**the** **vegetable** **is** **in** **the** **fridge**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**we** **do not** **drink** **coffee**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "**you** **eat** **a lot** de **meat**?"
+  },
+  {
+    "sentence_number": 54,
+    "content": "**I** **eat** **nothing** **in** **the** **evening**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**I** **eat** **nothing** antes de **work**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**my** **family** adora **rice**, **beans** **and** **meat**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**we** **eat** **fruit** **after** **the** almoço."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**you** **eat** **fruit** **in** **the** **morning**?"
+  },
+  {
+    "sentence_number": 59,
+    "content": "**we** **do not** **eat** **bread** **in** **the** **evening**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "**I** **eat** **an** **apple** **after** **work**."
+  },
+  {
+    "sentence_number": 61,
+    "content": "**there is** **a** **drink** gelada **on** **the** **table**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "**you** **like** **the** **meat** **with** **the** **vegetable**?"
+  },
+  {
+    "sentence_number": 63,
+    "content": "**the** **water** **in** **the** **fridge** **is** gelada."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**we** **eat** **an** **apple** **after** **the** almoço."
+  },
+  {
+    "sentence_number": 65,
+    "content": "**the** **beans** **are** **in** **the** **fridge**."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**the** **meat** **is** **on** **the** **stove**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**there is** **a lot** de **food** **on** **the** **table**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**you** **drink** **a lot** de **coffee**?"
+  },
+  {
+    "sentence_number": 69,
+    "content": "**my** **aunt** adora **fruit** fresca."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**my** **friend** prefere **rice** **without** **beans**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**there is** **nothing** **in** **the** **fridge**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "**the** **milk** **is** **in** **the** **fridge**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**we** **eat** **less** **bread** agora."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**I** **want** **more** **bread**."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**I** **drink** **milk** **with** **coffee** **in** **the** **morning**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**I** **want** **less** **coffee** **and** **more** **water**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**the** **fruit** **is** **on** **the** **table**."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**I** **eat** **an** **apple** **and** **a little** de **bread**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**you** **want** **a little** de **fruit**?"
+  },
+  {
+    "sentence_number": 80,
+    "content": "**I** **eat** **the** **vegetable** **with** **rice**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "**my** **grandmother** prepara **beans** **with** **meat**."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**I** **do not** **drink** **coffee** **in** **the** **evening**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**my** **mother** compra **a lot** de **vegetable**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**my** **father** prepara **the** **coffee** **in** **the** **morning**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**I** **eat** **a little** de **rice** **in** **the** **evening**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**you** **want** **rice** ou **bread**?"
+  },
+  {
+    "sentence_number": 87,
+    "content": "**we** **want** **a** **drink**, **thanks**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**I** **eat** **bread** **with** **milk** **in** **the** **morning**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**I** **want** **a little** de **water**, **thanks**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**my** **daughter** precisa **drink** **more** **water**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**there is** **fruit** **on** **the** **table**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**my** **uncle** adora **coffee** forte."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**you** **drink** **more** **milk** **in** **the** **morning**?"
+  },
+  {
+    "sentence_number": 94,
+    "content": "**I** **drink** **a lot** de **water**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**we** **drink** **less** **coffee** agora."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**there is** **water** **on** **the** **table**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**we** **eat** **a little** **in** **the** **evening**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**I** **like** **the** **food** **here**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**I** **eat** **a lot** **in** **the** **afternoon**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**my** **mother** prepara **an** **egg** para **my** **father**."
+  }
+]
