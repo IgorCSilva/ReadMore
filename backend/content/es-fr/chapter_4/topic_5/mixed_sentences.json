@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "**Je** **veux** **voir** **le** **Mexique**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**Dans** **mon** **pays**, **la** **salutation** **est** **différente**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**Salut**, Marie. ¿**Ça va**?"
+  },
+  {
+    "sentence_number": 4,
+    "content": "**Ma** **cousine** da **une** **bise** **à** **son** **amie**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**Beaucoup** **de** **gens** **dans** **le** **monde** prefieren **serrer la main**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**Je** **veux** **voir** **le** **Japon** **avec** **mon** **père**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**Le** **soir**, **ma** **mère** da **une** **bise** **à** **ma** **fille**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "**Mon** **amie** da **une** **bise** **à** **ma** **mère**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "**L'****Espagne** **est** **près** **de** Francia."
+  },
+  {
+    "sentence_number": 10,
+    "content": "**Salut**. ¿**Quoi de neuf** **aujourd'hui**?"
+  },
+  {
+    "sentence_number": 11,
+    "content": "**Dans** **ma** **famille**, **tout** **le** **monde** da **une** **bise**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**Tout** **le** **monde** **est** **ici**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**Je** **veux** **connaître** **l'****Espagne** **avec** **ma** **famille**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**Dans** **le** **monde**, **il y a** **beaucoup** **de** **pays**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "**L'****accolade** **est** **ma** **salutation** **préférée**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**Elle** da **une** **bise** **à** **son** **père**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**La** **salutation** **de** **mon** **oncle** **est** **différente**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**Bonjour**, ¿**ça va**?"
+  },
+  {
+    "sentence_number": 19,
+    "content": "**Mon** **père** da **une** **accolade** **à** **son** **fils**."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**L'****Espagne** **est** **un** **grand** **pays**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**Mon** **grand-père** prefiere **une** **révérence**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "**Il** quiere **voyager** **dans** **le** **monde**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**Ma** **fille** da **une** **accolade** **à** **son** **amie**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**Ma** **sœur** **est** muy **différente**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**Il y a** **beaucoup** **de** **gens** **à** **la** **fête**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**Mon** **amie** prefiere **la** **bise** **à** **l'****accolade**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**Il y a** **peu** **de** **gens** **dans** **le** **parc** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**Une** **accolade** **est** **une** **bonne** **salutation**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**Beaucoup** **de** **gens** prefieren **serrer la main**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "¿**Ça va**, Paul?"
+  },
+  {
+    "sentence_number": 31,
+    "content": "**Mon** **pays** **est** **petit**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "**Le** **Mexique** **est** **près** **de** **mon** **pays**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "**Dans** **mon** **pays**, **beaucoup** **de** **gens** dan **une** **bise**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Le** **Mexique** **a** **une** **salutation** **différente**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "**Ma** **voisine** viene **d'****Espagne** **avec** **son** **fils**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**Salut**, **mon** **frère**. ¿**Ça va**?"
+  },
+  {
+    "sentence_number": 37,
+    "content": "**L'****Espagne** **a** **une** **salutation** **différente**: **la** **bise**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**Dans** **ma** **famille**, **la** **salutation** **est** **une** **accolade**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**Le** **Japon** **a** **une** **salutation** **différente**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**Mon** **voisin** **a** **une** **salutation** **différente**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**Ma** **mère** pregunta **à** **ma** **grand-mère**: ¿**ça va**?"
+  },
+  {
+    "sentence_number": 42,
+    "content": "**Il y a** **beaucoup** **de** **gens** **dans** **la** **rue**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**Nous** preferimos **serrer la main**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**Mon** **oncle** quiere **serrer la main** **à** **mon** **père**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**Mon** **ami** **est** **nouveau** **dans** **le** **pays**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**Le** **pays** **de** **mon** **ami** **est** **le** **Mexique**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**Le** **Japon** **est** **un** **pays** **différent**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**Le** **monde** **est** **différent** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "**Le** **Japon** **a** **une** **tradition**: **la** **révérence**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**Mon** **fils** quiere **voir** **le** **Mexique**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**Le** **Mexique** **est** **aussi** **un** **grand** **pays**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**Mon** **oncle** **travaille** **dans** **un** **pays** **différent**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "**Ma** **femme** viene **d'****Espagne**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**Mon** **amie** **est** **nouvelle** **dans** **le** **pays**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**Je** **veux** **saluer** **mon** **voisin** **avec** **une** **révérence**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**L'****Espagne** **a** **beaucoup** **de** **gens**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**Salut**, **mon** **ami**. ¿**Quoi de neuf**?"
+  },
+  {
+    "sentence_number": 58,
+    "content": "**Mon** **frère** pregunta **à** **mon** **père**: ¿**quoi de neuf**?"
+  },
+  {
+    "sentence_number": 59,
+    "content": "**La** **révérence** **est** **une** **salutation** **différente**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "¿**Quoi de neuf**, **mon** **cousin**?"
+  },
+  {
+    "sentence_number": 61,
+    "content": "**Mon** **ami** hace **une** **révérence** **avant** **de** **sortir**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "**Le** **monde** **a** **beaucoup** **de** **pays**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**Le** **Mexique** **a** **une** **tradition** **différente**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**Le** **matin**, **mon** **père** pregunta: ¿**ça va**?"
+  },
+  {
+    "sentence_number": 65,
+    "content": "**La** **bise** **est** **une** **salutation** muy común."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**Le** **gâteau** **de** **ma** **tante** **est** **différent**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**Je** **veux** **connaître** **le** **Japon**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "«**Quoi de neuf**» **est** **aussi** **une** **salutation**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**Il** prefiere **serrer la main** **à** **son** **voisin**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**Ma** **maison** **est** **différente**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**Je** **veux** **saluer** **ma** **tante** **avec** **une** **bise**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "**Mon** **pays** **est** **loin** **de** **l'****Espagne**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "«**Ça va**» **est** **une** **salutation**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**Ma** **grand-mère** da **une** **accolade** **à** **mon** **frère**."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**Le** **Mexique** **est** **loin** **de** **l'****Espagne**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**Mon** **ami** hace **une** **révérence** **à** **sa** **grand-mère**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**Mon** **cousin** siempre dice: «**quoi de neuf**»."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**Le** **pays** **de** **mon** **voisin** **est** **le** **Japon**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**Mon** **frère** **est** muy **différent** **de** **mon** **père**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**Mon** **ami** viene **d'****Espagne**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "**Bonjour**, **mon** **ami**. ¿**Ça va** **bien**?"
+  },
+  {
+    "sentence_number": 82,
+    "content": "**Ma** **tante** siempre pregunta: ¿**ça va**?"
+  },
+  {
+    "sentence_number": 83,
+    "content": "**Bonjour**, **ma** **voisine**. ¿**Quoi de neuf**?"
+  },
+  {
+    "sentence_number": 84,
+    "content": "**Le** **monde** **est** **grand** **et** **différent**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**Tout** **le** **monde** dice: «**bonjour**»."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**Mon** **cousin** hace **une** **révérence** **à** **son** **oncle**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "**Je** **veux** **saluer** **mon** **ami** **avec** **une** **accolade**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**Mon** **chien** **est** **différent**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**Le** **Japon** **a** **beaucoup** **de** **gens**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**Mon** **père** prefiere **serrer la main**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**Le** **monde** **est** **grand**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**Ma** **famille** visita **le** **Japon** **avec** **mon** **oncle**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**Ma** **maison** **est** **différente** **de** **la** **maison** **de** **mon** **ami**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "**Dans** **mon** **pays**, **la** **salutation** **est** **une** **bise**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**Ma** **sœur** quiere **connaître** **le** **Mexique**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**Dans** **mon** **pays**, **beaucoup** **de** **gens** dicen: «**ça va**»."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**Le** **pays** **de** **ma** **cousine** **est** **l'****Espagne**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**Peu** **de** **gens** **dans** **mon** **pays** hacen **une** **révérence**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**Le** **Japon** **est** **loin** **de** **mon** **pays**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**Elle** hace **une** **révérence** **à** **la** **famille**."
+  }
+]

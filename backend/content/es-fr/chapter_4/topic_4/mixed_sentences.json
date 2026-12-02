@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "**Le** **passe-temps** **de** **mon** **grand-père** **est** **peindre**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**Mon** **cousin** practica **le** **football** **avec** **son** **ami**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**Elle** **va** **nager** **avec** **sa** **sœur**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**L'****instrument** **de** **ma** **fille** **est** **petit**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**Le** **piano** **est** **dans** **le** **salon**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**Elle** prefiere **peindre** **avec** **sa** **fille**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Aprende **une** **nouvelle** **chanson**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "**Elle** prefiere **écouter** **le** **piano** **avant** **de** **dormir**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "**Avec** **le** **temps libre**, **ma** **mère** prefiere **peindre**."
+  },
+  {
+    "sentence_number": 10,
+    "content": "**Le** **piano** **de** **la** **maison** **est** **noir**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**La** **guitare** **de** **mon** **oncle** **est** **vieille**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**Le** **piano** **est** **son** **instrument** **préféré**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**Mon** **père** sabe **jouer de** **la** **guitare** **et** **chanter**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**Mon** **ami** compra **un** **nouveau** **piano**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "**Mon** **instrument** **préféré** **est** **la** **guitare**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**Elle** sabe **jouer de** **la** **musique** **et** **chanter**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**Ma** **mère** quiere **dessiner** **le** **chien**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**Elle** quiere **jouer de** **la** **guitare** **à** **la** **fête**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "**Ma** **sœur** quiere **un** **petit** **instrument**."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**Le** **passe-temps** **de** **ma** **mère** **est** **dessiner**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**Ils** quieren **jouer de** **la** **musique** juntos."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Mira **le** **football** **avec** **son** **père** **le** **dimanche**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**Je** **veux** **nager** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**L'****instrument** **de** **ma** **tante** **est** **le** **piano**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**La** **chanson** **de** **mon** **frère** **est** **jolie**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**Je** **veux** **dessiner** **une** **maison**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**Je** **veux** **jouer de** **la** **guitare** **demain**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "Intenta **écouter** **la** **musique** **sans** hablar."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**La** **musique** **est** **mon** **passe-temps** **préféré**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**Le** **sport** **préféré** **de** **ma** **sœur** **est** **nager**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "**Son** **amie** **préférée** sabe **nager**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "**Il** quiere **jouer de** **la** **guitare** **avec** **sa** **sœur**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Durante **son** **temps libre**, **mon** **fils** prefiere **dessiner**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Le** **football** **est** **son** **sport** **préféré**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "**Le** **sport** **de** **ma** **fille** **est** **nager**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Pone **la** **musique** **le soir**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**Je** **veux** **peindre** **la** **porte**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**Sa** **chanson** **préférée** **est** **jolie**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**Le** **samedi**, **mon** **fils** practica **le** **football**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**Mon** **frère** mira **le** **football** **le soir**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Siempre lleva **sa** **guitare** **à** **la** **fête**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**Le** **football** **est** **le** **sport** **préféré** **de** **mon** **frère**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**Notre** **chanson** **préférée** suena otra vez."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**Il** sabe **peindre** **et** **dessiner**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Siempre quiere **écouter** **la** **chanson** otra vez."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**Le** **dimanche**, **mon** **grand-père** prefiere **peindre**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**Ma** **fille** aprende **une** **chanson** **avec** **son** **père**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**Ma** **sœur** usa **son** **temps libre** para **lire**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "**Notre** **sport** **préféré** **est** **le** **football**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "Cada **samedi**, **ils** practican **le** **football** **dans** **le** **parc**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**Mon** **frère** escribe **une** **chanson** para **sa** **sœur**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**Mon** **oncle** vende **un** **vieux** **piano**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "Durante **notre** **temps libre**, **nous** queremos **nager**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**Nous** queremos **nager** **et** **danser**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**Le** **temps libre** **de** **mon** **père** **est** **le** **samedi**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**Le** **piano** **de** **ma** **grand-mère** **est** **vieux**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**La** **guitare** **est** **mon** **instrument** **préféré**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**Il** quiere **dessiner** **la** **guitare** **de** **son** **frère**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**Mon** **ami** prefiere **nager** **le matin**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "**La** **musique** **préférée** **de** **mon** **père** **est** **vieille**."
+  },
+  {
+    "sentence_number": 61,
+    "content": "**La** **musique** **de** **notre** **voisin** suena **le soir**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Usa **son** **temps libre** para **peindre**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**Sa** **musique** **préférée** suena **dans** **la** **cuisine**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**Mon** **sport** **préféré** **est** **nager**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "**Il** prefiere **écouter** **la** **musique** **dans** **sa** **chambre**."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**Le** **piano** **est** **un** **grand** **instrument**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**Nous** queremos **dessiner** **un** **chat**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**La** **musique** **de** **la** **fête** **est** **bonne**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "Disfruta **le** **temps libre** **avec** **sa** **famille**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**Ma** **chanson** **préférée** **est** **vieille**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**Elle** suele **nager** **le matin** **avant** **de** **travailler**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "**Nous** queremos **nager** **demain**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**Je** **veux** **écouter** **une** **chanson**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**Ma** **sœur** practica **le** **piano** **le soir**."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**La** **guitare** **est** **un** **joli** **instrument**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**Ma** **chanson** **préférée** **est** **nouvelle**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**Il** quiere **jouer de** **l'****instrument** **de** **son** **père**."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**Son** **passe-temps** **préféré** **est** **nager**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**Mon** **passe-temps** **est** **dessiner**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**Je** **veux** **écouter** **la** **musique** **maintenant**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "**Notre** **passe-temps** **préféré** **est** **chanter**."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**Elle** sabe **dessiner** muy **bien**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "Siempre quiere **écouter** **sa** **chanson** **préférée**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**Le** **sport** **est** **un** **bon** **passe-temps**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**Ma** **fille** suele **dessiner** **avec** **son** **amie**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**Ma** **cousine** prefiere **peindre** **le matin**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "**Le** **passe-temps** **de** **mon** **ami** **est** **le** **football**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**Mon** **temps libre** **est** **le** **dimanche**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**Mon** **frère** sabe **jouer de** **la** **guitare**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**Notre** **voisin** sabe **jouer de** **la** **guitare**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**Mon** **fils** usa **son** **temps libre** para **jouer**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**La** **fête** **sans** **musique** **est** aburrida."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Quiere **écouter** **le** **piano** **de** **son** **frère**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "**Mon** **frère** quiere **nager** **avec** **son** **chien**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "Escribió **une** **chanson** para **sa** **mère**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**Mon** **père** quiere **peindre** **la** **maison**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**Le** **football** **est** **un** **grand** **sport**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**Sa** **guitare** **préférée** **est** **rouge**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**La** **guitare** **de** **ma** **fille** **est** **bleue**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**Ma** **mère** sabe **peindre** muy **bien**."
+  }
+]
