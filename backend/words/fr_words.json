@@ -2434,5 +2434,191 @@
     "root_word_id": "wd-0549",
     "word": "vieille",
     "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0407",
+    "root_word_id": "wd-0550",
+    "word": "musique",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0408",
+    "root_word_id": "wd-0551",
+    "word": "chanson",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0409",
+    "root_word_id": "wd-0552",
+    "word": "instrument",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0410",
+    "root_word_id": "wd-0553",
+    "word": "guitare",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0411",
+    "root_word_id": "wd-0554",
+    "word": "piano",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0412",
+    "root_word_id": "wd-0555",
+    "word": "jouer de",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0413",
+    "root_word_id": "wd-0556",
+    "word": "écouter",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0414",
+    "root_word_id": "wd-0557",
+    "word": "peindre",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0415",
+    "root_word_id": "wd-0558",
+    "word": "dessiner",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0416",
+    "root_word_id": "wd-0559",
+    "word": "nager",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0417",
+    "root_word_id": "wd-0560",
+    "word": "sport",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0418",
+    "root_word_id": "wd-0561",
+    "word": "football",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0419",
+    "root_word_id": "wd-0562",
+    "word": "passe-temps",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0420",
+    "root_word_id": "wd-0563",
+    "word": "préféré",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0421",
+    "root_word_id": "wd-0564",
+    "word": "préférée",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0422",
+    "root_word_id": "wd-0565",
+    "word": "temps libre",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0423",
+    "root_word_id": "wd-0123",
+    "word": "monde",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0424",
+    "root_word_id": "wd-0121",
+    "word": "pays",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0425",
+    "root_word_id": "wd-0566",
+    "word": "Espagne",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0426",
+    "root_word_id": "wd-0567",
+    "word": "Mexique",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0427",
+    "root_word_id": "wd-0568",
+    "word": "Japon",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0428",
+    "root_word_id": "wd-0569",
+    "word": "gens",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0429",
+    "root_word_id": "wd-0570",
+    "word": "différent",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0430",
+    "root_word_id": "wd-0828",
+    "word": "différente",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0431",
+    "root_word_id": "wd-0571",
+    "word": "salutation",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0432",
+    "root_word_id": "wd-0572",
+    "word": "accolade",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0433",
+    "root_word_id": "wd-0573",
+    "word": "bise",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0434",
+    "root_word_id": "wd-0574",
+    "word": "serrer la main",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0435",
+    "root_word_id": "wd-0575",
+    "word": "révérence",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0436",
+    "root_word_id": "wd-0576",
+    "word": "ça va",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0437",
+    "root_word_id": "wd-0577",
+    "word": "quoi de neuf",
+    "gender_id": "not_apply"
   }
 ]

@@ -5,8 +5,6 @@ Run the prompts in files below, one after another, in sequence:
 - ./introduce_content/2_add_relations.md
 - ./introduce_content/3_fill_other_files.md
 
-After executing the files above, run the /compact command, then execute the prompts in the files below:
-
 - ./introduce_content/4_add_mixed_sentences.md
 - ./introduce_content/5_add_auxiliar_sentences.md
 - ./introduce_content/6_add_target_idiom_sentences.md
