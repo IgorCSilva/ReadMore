@@ -477,6 +477,66 @@
         "viejo": "vieux",
         "vieja": "vieille"
       }
+    },
+    "topic_4": {
+      "es": {
+        "música": "musique",
+        "canción": "chanson",
+        "instrumento": "instrument",
+        "guitarra": "guitare",
+        "piano": "piano",
+        "tocar": "jouer de",
+        "escuchar": "écouter",
+        "pintar": "peindre",
+        "dibujar": "dessiner",
+        "nadar": "nager",
+        "deporte": "sport",
+        "fútbol": "football",
+        "pasatiempo": "passe-temps",
+        "favorito": "préféré",
+        "favorita": "préférée",
+        "tiempo libre": "temps libre"
+      }
+    },
+    "topic_5": {
+      "es": {
+        "mundo": "monde",
+        "país": "pays",
+        "España": "Espagne",
+        "México": "Mexique",
+        "Japón": "Japon",
+        "gente": "gens",
+        "diferente": ["différent", "différente"],
+        "saludo": "salutation",
+        "abrazo": "accolade",
+        "beso": "bise",
+        "dar la mano": "serrer la main",
+        "reverencia": "révérence",
+        "qué tal": "ça va",
+        "qué onda": "quoi de neuf"
+      }
+    }
+  },
+  "chapter_5": {
+    "topic_1": {
+      "es": {
+        "teléfono": "téléphone",
+        "pantalla": "écran",
+        "batería": "batterie",
+        "cargador": "chargeur",
+        "cámara": "appareil photo",
+        "botón": "bouton",
+        "cargar": "charger",
+        "funciona": "fonctionne",
+        "roto": "cassé",
+        "rota": "cassée",
+        "cargado": "chargé",
+        "cargada": "chargée",
+        "llamar": "appeler",
+        "contestar": "décrocher",
+        "contacto": "contact",
+        "volumen": "volume"
+      }
     }
   }
 }

@@ -1,0 +1,85 @@
+[
+  { "id": "en-sent-0210", "sentence": "I wake up at seven every morning.", "word_ids": ["en-wd-0007", "en-wd-0283", "en-wd-0076"] },
+  { "id": "en-sent-0211", "sentence": "We wake up early on Saturday.", "word_ids": ["en-wd-0019", "en-wd-0283", "en-wd-0225"] },
+  { "id": "en-sent-0212", "sentence": "Do you wake up early?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0283"] },
+
+  { "id": "en-sent-0213", "sentence": "I get up and open the window.", "word_ids": ["en-wd-0007", "en-wd-0284", "en-wd-0063", "en-wd-0027", "en-wd-0274"] },
+  { "id": "en-sent-0214", "sentence": "We get up at six.", "word_ids": ["en-wd-0019", "en-wd-0284"] },
+  { "id": "en-sent-0215", "sentence": "My children get up late.", "word_ids": ["en-wd-0011", "en-wd-0284"] },
+
+  { "id": "en-sent-0216", "sentence": "I take a shower in the morning.", "word_ids": ["en-wd-0007", "en-wd-0285", "en-wd-0144", "en-wd-0027", "en-wd-0076"] },
+  { "id": "en-sent-0217", "sentence": "Do you take a shower at night?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0285", "en-wd-0079"] },
+  { "id": "en-sent-0218", "sentence": "We take a shower after work.", "word_ids": ["en-wd-0019", "en-wd-0285", "en-wd-0299", "en-wd-0292"] },
+
+  { "id": "en-sent-0219", "sentence": "I brush my teeth after breakfast.", "word_ids": ["en-wd-0007", "en-wd-0286", "en-wd-0011", "en-wd-0287", "en-wd-0299"] },
+  { "id": "en-sent-0220", "sentence": "I brush my hair in the bathroom.", "word_ids": ["en-wd-0007", "en-wd-0286", "en-wd-0011", "en-wd-0144", "en-wd-0027", "en-wd-0270"] },
+  { "id": "en-sent-0221", "sentence": "You brush the dog every week.", "word_ids": ["en-wd-0013", "en-wd-0286", "en-wd-0027"] },
+
+  { "id": "en-sent-0222", "sentence": "My teeth are white.", "word_ids": ["en-wd-0011", "en-wd-0287", "en-wd-0021"] },
+  { "id": "en-sent-0223", "sentence": "I brush my teeth before bed.", "word_ids": ["en-wd-0007", "en-wd-0286", "en-wd-0011", "en-wd-0287", "en-wd-0277"] },
+  { "id": "en-sent-0224", "sentence": "The baby has two teeth.", "word_ids": ["en-wd-0027", "en-wd-0098", "en-wd-0287"] },
+
+  { "id": "en-sent-0225", "sentence": "I get dressed in my bedroom.", "word_ids": ["en-wd-0007", "en-wd-0288", "en-wd-0144", "en-wd-0011", "en-wd-0269"] },
+  { "id": "en-sent-0226", "sentence": "We get dressed after we take a shower.", "word_ids": ["en-wd-0019", "en-wd-0288", "en-wd-0299", "en-wd-0285"] },
+  { "id": "en-sent-0227", "sentence": "You get dressed very fast.", "word_ids": ["en-wd-0013", "en-wd-0288"] },
+
+  { "id": "en-sent-0228", "sentence": "We have breakfast in the kitchen.", "word_ids": ["en-wd-0019", "en-wd-0289", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+  { "id": "en-sent-0229", "sentence": "I have breakfast with my family.", "word_ids": ["en-wd-0007", "en-wd-0289", "en-wd-0227", "en-wd-0011", "en-wd-0084"] },
+  { "id": "en-sent-0230", "sentence": "Do you have breakfast at home?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0289"] },
+
+  { "id": "en-sent-0231", "sentence": "I go to work by bus.", "word_ids": ["en-wd-0007", "en-wd-0056", "en-wd-0292"] },
+  { "id": "en-sent-0232", "sentence": "We go to the park on Sunday.", "word_ids": ["en-wd-0019", "en-wd-0056", "en-wd-0027", "en-wd-0225"] },
+  { "id": "en-sent-0233", "sentence": "Where do you go after work?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0056", "en-wd-0299", "en-wd-0292"] },
+
+  { "id": "en-sent-0234", "sentence": "I leave the house at eight.", "word_ids": ["en-wd-0007", "en-wd-0290", "en-wd-0027", "en-wd-0268"] },
+  { "id": "en-sent-0235", "sentence": "We leave work at five.", "word_ids": ["en-wd-0019", "en-wd-0290", "en-wd-0292"] },
+  { "id": "en-sent-0236", "sentence": "You leave early today.", "word_ids": ["en-wd-0013", "en-wd-0290"] },
+
+  { "id": "en-sent-0237", "sentence": "I arrive at work at nine.", "word_ids": ["en-wd-0007", "en-wd-0291", "en-wd-0292"] },
+  { "id": "en-sent-0238", "sentence": "We arrive home at six.", "word_ids": ["en-wd-0019", "en-wd-0291"] },
+  { "id": "en-sent-0239", "sentence": "You arrive late every day.", "word_ids": ["en-wd-0013", "en-wd-0291"] },
+
+  { "id": "en-sent-0240", "sentence": "I work in an office.", "word_ids": ["en-wd-0007", "en-wd-0292", "en-wd-0144", "en-wd-0026"] },
+  { "id": "en-sent-0241", "sentence": "My mother and father work at a hospital.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0063", "en-wd-0086", "en-wd-0292", "en-wd-0025"] },
+  { "id": "en-sent-0242", "sentence": "We work from Monday to Friday.", "word_ids": ["en-wd-0019", "en-wd-0292"] },
+
+  { "id": "en-sent-0243", "sentence": "I come back home at seven.", "word_ids": ["en-wd-0007", "en-wd-0293"] },
+  { "id": "en-sent-0244", "sentence": "We come back from work together.", "word_ids": ["en-wd-0019", "en-wd-0293", "en-wd-0292"] },
+  { "id": "en-sent-0245", "sentence": "When do you come back?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0293"] },
+
+  { "id": "en-sent-0246", "sentence": "We have lunch at noon.", "word_ids": ["en-wd-0019", "en-wd-0294"] },
+  { "id": "en-sent-0247", "sentence": "I have lunch with my friend.", "word_ids": ["en-wd-0007", "en-wd-0294", "en-wd-0227", "en-wd-0011", "en-wd-0081"] },
+  { "id": "en-sent-0248", "sentence": "Where do you have lunch?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0294"] },
+
+  { "id": "en-sent-0249", "sentence": "We have dinner at eight.", "word_ids": ["en-wd-0019", "en-wd-0295"] },
+  { "id": "en-sent-0250", "sentence": "I have dinner with my wife.", "word_ids": ["en-wd-0007", "en-wd-0295", "en-wd-0227", "en-wd-0011", "en-wd-0097"] },
+  { "id": "en-sent-0251", "sentence": "My family and I have dinner together.", "word_ids": ["en-wd-0011", "en-wd-0084", "en-wd-0063", "en-wd-0007", "en-wd-0295"] },
+
+  { "id": "en-sent-0252", "sentence": "I rest on the sofa after work.", "word_ids": ["en-wd-0007", "en-wd-0296", "en-wd-0225", "en-wd-0027", "en-wd-0299", "en-wd-0292"] },
+  { "id": "en-sent-0253", "sentence": "We rest on Sunday.", "word_ids": ["en-wd-0019", "en-wd-0296", "en-wd-0225"] },
+  { "id": "en-sent-0254", "sentence": "You need to rest.", "word_ids": ["en-wd-0013", "en-wd-0296"] },
+
+  { "id": "en-sent-0255", "sentence": "I read a book every night.", "word_ids": ["en-wd-0007", "en-wd-0297", "en-wd-0025", "en-wd-0079"] },
+  { "id": "en-sent-0256", "sentence": "We read the newspaper in the morning.", "word_ids": ["en-wd-0019", "en-wd-0297", "en-wd-0027", "en-wd-0144", "en-wd-0076"] },
+  { "id": "en-sent-0257", "sentence": "My son and I read together.", "word_ids": ["en-wd-0011", "en-wd-0093", "en-wd-0063", "en-wd-0007", "en-wd-0297"] },
+
+  { "id": "en-sent-0258", "sentence": "I sleep eight hours.", "word_ids": ["en-wd-0007", "en-wd-0298"] },
+  { "id": "en-sent-0259", "sentence": "We sleep in the bedroom.", "word_ids": ["en-wd-0019", "en-wd-0298", "en-wd-0144", "en-wd-0027", "en-wd-0269"] },
+  { "id": "en-sent-0260", "sentence": "Do you sleep well?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0298"] },
+
+  { "id": "en-sent-0261", "sentence": "I read after dinner.", "word_ids": ["en-wd-0007", "en-wd-0297", "en-wd-0299"] },
+  { "id": "en-sent-0262", "sentence": "We rest after lunch.", "word_ids": ["en-wd-0019", "en-wd-0296", "en-wd-0299"] },
+  { "id": "en-sent-0263", "sentence": "After work, I go home.", "word_ids": ["en-wd-0299", "en-wd-0292", "en-wd-0007", "en-wd-0056"] },
+
+  { "id": "en-sent-0264", "sentence": "I have a brother and a sister.", "word_ids": ["en-wd-0007", "en-wd-0053", "en-wd-0025", "en-wd-0089", "en-wd-0063", "en-wd-0088"] },
+  { "id": "en-sent-0265", "sentence": "We have a big kitchen.", "word_ids": ["en-wd-0019", "en-wd-0053", "en-wd-0025", "en-wd-0271"] },
+  { "id": "en-sent-0266", "sentence": "Do you have a cat?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0053", "en-wd-0025"] },
+
+  { "id": "en-sent-0267", "sentence": "I do my homework in the evening.", "word_ids": ["en-wd-0007", "en-wd-0187", "en-wd-0011", "en-wd-0144", "en-wd-0027", "en-wd-0078"] },
+  { "id": "en-sent-0268", "sentence": "What do you do after work?", "word_ids": ["en-wd-0006", "en-wd-0187", "en-wd-0013", "en-wd-0299", "en-wd-0292"] },
+  { "id": "en-sent-0269", "sentence": "We do the dishes after dinner.", "word_ids": ["en-wd-0019", "en-wd-0187", "en-wd-0027", "en-wd-0299"] },
+
+  { "id": "en-sent-0270", "sentence": "I make coffee in the morning.", "word_ids": ["en-wd-0007", "en-wd-0300", "en-wd-0144", "en-wd-0027", "en-wd-0076"] },
+  { "id": "en-sent-0271", "sentence": "My grandmother and I make a cake.", "word_ids": ["en-wd-0011", "en-wd-0090", "en-wd-0063", "en-wd-0007", "en-wd-0300", "en-wd-0025"] },
+  { "id": "en-sent-0272", "sentence": "I make my bed every day.", "word_ids": ["en-wd-0007", "en-wd-0300", "en-wd-0011", "en-wd-0277"] }
+]

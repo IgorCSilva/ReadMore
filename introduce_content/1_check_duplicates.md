@@ -1,0 +1,1 @@
+Use the script in backend/scripts/check_word_duplicates.py to check and eliminate the duplicates.

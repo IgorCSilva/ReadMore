@@ -1,0 +1,89 @@
+[
+  { "id": "en-sent-0273", "sentence": "I like the food here.", "word_ids": ["en-wd-0007", "en-wd-0054", "en-wd-0027", "en-wd-0301", "en-wd-0065"] },
+  { "id": "en-sent-0274", "sentence": "There is a lot of food on the table.", "word_ids": ["en-wd-0280", "en-wd-0305", "en-wd-0301", "en-wd-0225", "en-wd-0027", "en-wd-0183"] },
+  { "id": "en-sent-0275", "sentence": "We eat good food with our family.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0059", "en-wd-0301", "en-wd-0227", "en-wd-0265", "en-wd-0084"] },
+
+  { "id": "en-sent-0276", "sentence": "I drink water in the morning.", "word_ids": ["en-wd-0007", "en-wd-0302", "en-wd-0171", "en-wd-0144", "en-wd-0027", "en-wd-0076"] },
+  { "id": "en-sent-0277", "sentence": "Do you want a drink?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0055", "en-wd-0025", "en-wd-0302"] },
+  { "id": "en-sent-0278", "sentence": "We drink coffee after lunch.", "word_ids": ["en-wd-0019", "en-wd-0302", "en-wd-0172", "en-wd-0299"] },
+
+  { "id": "en-sent-0279", "sentence": "I want a little water, please.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0256", "en-wd-0171"] },
+  { "id": "en-sent-0280", "sentence": "There is water in the fridge.", "word_ids": ["en-wd-0280", "en-wd-0171", "en-wd-0144", "en-wd-0027", "en-wd-0278"] },
+  { "id": "en-sent-0281", "sentence": "We drink a lot of water.", "word_ids": ["en-wd-0019", "en-wd-0302", "en-wd-0305", "en-wd-0171"] },
+
+  { "id": "en-sent-0282", "sentence": "I drink coffee with milk.", "word_ids": ["en-wd-0007", "en-wd-0302", "en-wd-0172", "en-wd-0227", "en-wd-0180"] },
+  { "id": "en-sent-0283", "sentence": "Do you like coffee?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0054", "en-wd-0172"] },
+  { "id": "en-sent-0284", "sentence": "My parents drink coffee in the afternoon.", "word_ids": ["en-wd-0011", "en-wd-0087", "en-wd-0302", "en-wd-0172", "en-wd-0144", "en-wd-0027", "en-wd-0077"] },
+
+  { "id": "en-sent-0285", "sentence": "The milk is in the fridge.", "word_ids": ["en-wd-0027", "en-wd-0180", "en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0278"] },
+  { "id": "en-sent-0286", "sentence": "I do not drink milk.", "word_ids": ["en-wd-0007", "en-wd-0308", "en-wd-0302", "en-wd-0180"] },
+  { "id": "en-sent-0287", "sentence": "We want more milk for the baby.", "word_ids": ["en-wd-0019", "en-wd-0055", "en-wd-0306", "en-wd-0180", "en-wd-0027", "en-wd-0098"] },
+
+  { "id": "en-sent-0288", "sentence": "I eat bread with cheese in the morning.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0174", "en-wd-0227", "en-wd-0144", "en-wd-0027", "en-wd-0076"] },
+  { "id": "en-sent-0289", "sentence": "There is bread on the table.", "word_ids": ["en-wd-0280", "en-wd-0174", "en-wd-0225", "en-wd-0027", "en-wd-0183"] },
+  { "id": "en-sent-0290", "sentence": "We want less bread and more fruit.", "word_ids": ["en-wd-0019", "en-wd-0055", "en-wd-0307", "en-wd-0174", "en-wd-0063", "en-wd-0306", "en-wd-0181"] },
+
+  { "id": "en-sent-0291", "sentence": "We eat rice and beans for lunch.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0175", "en-wd-0063", "en-wd-0303"] },
+  { "id": "en-sent-0292", "sentence": "I like rice with chicken.", "word_ids": ["en-wd-0007", "en-wd-0054", "en-wd-0175", "en-wd-0227"] },
+  { "id": "en-sent-0293", "sentence": "Do you want more rice?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0055", "en-wd-0306", "en-wd-0175"] },
+
+  { "id": "en-sent-0294", "sentence": "My mother makes beans on Sunday.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0303", "en-wd-0225"] },
+  { "id": "en-sent-0295", "sentence": "I do not like beans.", "word_ids": ["en-wd-0007", "en-wd-0308", "en-wd-0054", "en-wd-0303"] },
+  { "id": "en-sent-0296", "sentence": "Beans are good food.", "word_ids": ["en-wd-0303", "en-wd-0021", "en-wd-0059", "en-wd-0301"] },
+
+  { "id": "en-sent-0297", "sentence": "I do not eat meat.", "word_ids": ["en-wd-0007", "en-wd-0308", "en-wd-0223", "en-wd-0176"] },
+  { "id": "en-sent-0298", "sentence": "We have meat and rice for dinner.", "word_ids": ["en-wd-0019", "en-wd-0053", "en-wd-0176", "en-wd-0063", "en-wd-0175"] },
+  { "id": "en-sent-0299", "sentence": "The meat is on the stove.", "word_ids": ["en-wd-0027", "en-wd-0176", "en-wd-0010", "en-wd-0225", "en-wd-0027", "en-wd-0279"] },
+
+  { "id": "en-sent-0300", "sentence": "I eat an egg in the morning.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0026", "en-wd-0178", "en-wd-0144", "en-wd-0027", "en-wd-0076"] },
+  { "id": "en-sent-0301", "sentence": "There is an egg in the fridge.", "word_ids": ["en-wd-0280", "en-wd-0026", "en-wd-0178", "en-wd-0144", "en-wd-0027", "en-wd-0278"] },
+  { "id": "en-sent-0302", "sentence": "Do you want an egg with your bread?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0055", "en-wd-0026", "en-wd-0178", "en-wd-0227", "en-wd-0012", "en-wd-0174"] },
+
+  { "id": "en-sent-0303", "sentence": "I eat fruit after lunch.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0181", "en-wd-0299"] },
+  { "id": "en-sent-0304", "sentence": "Fruit is good for you.", "word_ids": ["en-wd-0181", "en-wd-0010", "en-wd-0059", "en-wd-0013"] },
+  { "id": "en-sent-0305", "sentence": "The fruit is on the table.", "word_ids": ["en-wd-0027", "en-wd-0181", "en-wd-0010", "en-wd-0225", "en-wd-0027", "en-wd-0183"] },
+
+  { "id": "en-sent-0306", "sentence": "I want an apple, please.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0026", "en-wd-0242"] },
+  { "id": "en-sent-0307", "sentence": "The apple is red and sweet.", "word_ids": ["en-wd-0027", "en-wd-0242", "en-wd-0010", "en-wd-0063"] },
+  { "id": "en-sent-0308", "sentence": "My son eats an apple every day.", "word_ids": ["en-wd-0011", "en-wd-0093", "en-wd-0026", "en-wd-0242"] },
+
+  { "id": "en-sent-0309", "sentence": "This vegetable is very good.", "word_ids": ["en-wd-0057", "en-wd-0182", "en-wd-0010", "en-wd-0059"] },
+  { "id": "en-sent-0310", "sentence": "Do you like this vegetable?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0054", "en-wd-0057", "en-wd-0182"] },
+  { "id": "en-sent-0311", "sentence": "Carrot is my favorite vegetable.", "word_ids": ["en-wd-0010", "en-wd-0011", "en-wd-0182"] },
+
+  { "id": "en-sent-0312", "sentence": "I like coffee with milk.", "word_ids": ["en-wd-0007", "en-wd-0054", "en-wd-0172", "en-wd-0227", "en-wd-0180"] },
+  { "id": "en-sent-0313", "sentence": "We like rice a lot.", "word_ids": ["en-wd-0019", "en-wd-0054", "en-wd-0175", "en-wd-0305"] },
+  { "id": "en-sent-0314", "sentence": "Do you like fish?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0054"] },
+
+  { "id": "en-sent-0315", "sentence": "We eat together in the kitchen.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+  { "id": "en-sent-0316", "sentence": "I eat a little in the evening.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0256", "en-wd-0144", "en-wd-0027", "en-wd-0078"] },
+  { "id": "en-sent-0317", "sentence": "Do you eat meat?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0223", "en-wd-0176"] },
+
+  { "id": "en-sent-0318", "sentence": "I want more water.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0306", "en-wd-0171"] },
+  { "id": "en-sent-0319", "sentence": "Do you want coffee or tea?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0055", "en-wd-0172"] },
+  { "id": "en-sent-0320", "sentence": "We want bread and milk.", "word_ids": ["en-wd-0019", "en-wd-0055", "en-wd-0174", "en-wd-0063", "en-wd-0180"] },
+
+  { "id": "en-sent-0321", "sentence": "There is nothing in the fridge.", "word_ids": ["en-wd-0280", "en-wd-0304", "en-wd-0144", "en-wd-0027", "en-wd-0278"] },
+  { "id": "en-sent-0322", "sentence": "I eat nothing before work.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0304", "en-wd-0292"] },
+  { "id": "en-sent-0323", "sentence": "I want nothing, thanks.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0304", "en-wd-0260"] },
+
+  { "id": "en-sent-0324", "sentence": "I eat a lot at lunch.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0305"] },
+  { "id": "en-sent-0325", "sentence": "My brother drinks a lot of water.", "word_ids": ["en-wd-0011", "en-wd-0089", "en-wd-0305", "en-wd-0171"] },
+  { "id": "en-sent-0326", "sentence": "We like fruit a lot.", "word_ids": ["en-wd-0019", "en-wd-0054", "en-wd-0181", "en-wd-0305"] },
+
+  { "id": "en-sent-0327", "sentence": "I want a little milk in my coffee.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0256", "en-wd-0180", "en-wd-0144", "en-wd-0011", "en-wd-0172"] },
+  { "id": "en-sent-0328", "sentence": "We eat a little in the evening.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0256", "en-wd-0144", "en-wd-0027", "en-wd-0078"] },
+  { "id": "en-sent-0329", "sentence": "Do you want a little rice?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0055", "en-wd-0256", "en-wd-0175"] },
+
+  { "id": "en-sent-0330", "sentence": "I want more bread, please.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0306", "en-wd-0174"] },
+  { "id": "en-sent-0331", "sentence": "We need more water.", "word_ids": ["en-wd-0019", "en-wd-0306", "en-wd-0171"] },
+  { "id": "en-sent-0332", "sentence": "Do you want more coffee?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0055", "en-wd-0306", "en-wd-0172"] },
+
+  { "id": "en-sent-0333", "sentence": "I eat less meat now.", "word_ids": ["en-wd-0007", "en-wd-0223", "en-wd-0307", "en-wd-0176"] },
+  { "id": "en-sent-0334", "sentence": "We drink less coffee in the evening.", "word_ids": ["en-wd-0019", "en-wd-0302", "en-wd-0307", "en-wd-0172", "en-wd-0144", "en-wd-0027", "en-wd-0078"] },
+  { "id": "en-sent-0335", "sentence": "My father wants less sugar in his coffee.", "word_ids": ["en-wd-0011", "en-wd-0086", "en-wd-0307", "en-wd-0144", "en-wd-0263", "en-wd-0172"] },
+
+  { "id": "en-sent-0336", "sentence": "I do not like milk.", "word_ids": ["en-wd-0007", "en-wd-0308", "en-wd-0054", "en-wd-0180"] },
+  { "id": "en-sent-0337", "sentence": "We do not eat meat.", "word_ids": ["en-wd-0019", "en-wd-0308", "en-wd-0223", "en-wd-0176"] },
+  { "id": "en-sent-0338", "sentence": "They do not want rice.", "word_ids": ["en-wd-0308", "en-wd-0055", "en-wd-0175"] }
+]

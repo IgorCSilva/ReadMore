@@ -1,0 +1,113 @@
+[
+  { "id": "en-sent-0339", "sentence": "It is zero degrees today.", "word_ids": ["en-wd-0010", "en-wd-0028", "en-wd-0313"] },
+  { "id": "en-sent-0340", "sentence": "My son counts from zero to ten.", "word_ids": ["en-wd-0011", "en-wd-0093", "en-wd-0028", "en-wd-0038"] },
+  { "id": "en-sent-0341", "sentence": "The score is zero to zero.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0028", "en-wd-0028"] },
+
+  { "id": "en-sent-0342", "sentence": "I have one brother.", "word_ids": ["en-wd-0007", "en-wd-0053", "en-wd-0029", "en-wd-0089"] },
+  { "id": "en-sent-0343", "sentence": "We have one car.", "word_ids": ["en-wd-0019", "en-wd-0053", "en-wd-0029"] },
+  { "id": "en-sent-0344", "sentence": "I want one apple, please.", "word_ids": ["en-wd-0007", "en-wd-0055", "en-wd-0029", "en-wd-0242"] },
+
+  { "id": "en-sent-0345", "sentence": "I have two sisters.", "word_ids": ["en-wd-0007", "en-wd-0053", "en-wd-0030"] },
+  { "id": "en-sent-0346", "sentence": "There are two beds in the room.", "word_ids": ["en-wd-0281", "en-wd-0030", "en-wd-0144", "en-wd-0027", "en-wd-0220"] },
+  { "id": "en-sent-0347", "sentence": "We eat two eggs in the morning.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0030", "en-wd-0144", "en-wd-0027", "en-wd-0076"] },
+
+  { "id": "en-sent-0348", "sentence": "My son is three years old.", "word_ids": ["en-wd-0011", "en-wd-0093", "en-wd-0010", "en-wd-0031"] },
+  { "id": "en-sent-0349", "sentence": "There are three chairs in the kitchen.", "word_ids": ["en-wd-0281", "en-wd-0031", "en-wd-0144", "en-wd-0027", "en-wd-0271"] },
+  { "id": "en-sent-0350", "sentence": "I drink three glasses of water.", "word_ids": ["en-wd-0007", "en-wd-0302", "en-wd-0031", "en-wd-0171"] },
+
+  { "id": "en-sent-0351", "sentence": "There are four people in my family.", "word_ids": ["en-wd-0281", "en-wd-0032", "en-wd-0144", "en-wd-0011", "en-wd-0084"] },
+  { "id": "en-sent-0352", "sentence": "The bread costs four dollars.", "word_ids": ["en-wd-0027", "en-wd-0174", "en-wd-0032"] },
+  { "id": "en-sent-0353", "sentence": "I work four days this week.", "word_ids": ["en-wd-0007", "en-wd-0292", "en-wd-0032", "en-wd-0057", "en-wd-0324"] },
+
+  { "id": "en-sent-0354", "sentence": "I get up at five o'clock.", "word_ids": ["en-wd-0007", "en-wd-0284", "en-wd-0033", "en-wd-0310"] },
+  { "id": "en-sent-0355", "sentence": "My daughter is five years old.", "word_ids": ["en-wd-0011", "en-wd-0094", "en-wd-0010", "en-wd-0033"] },
+  { "id": "en-sent-0356", "sentence": "There are five apples on the table.", "word_ids": ["en-wd-0281", "en-wd-0033", "en-wd-0225", "en-wd-0027", "en-wd-0183"] },
+
+  { "id": "en-sent-0357", "sentence": "I have six cousins.", "word_ids": ["en-wd-0007", "en-wd-0053", "en-wd-0034"] },
+  { "id": "en-sent-0358", "sentence": "The baby sleeps six hours.", "word_ids": ["en-wd-0027", "en-wd-0098", "en-wd-0034"] },
+  { "id": "en-sent-0359", "sentence": "We have dinner at six o'clock.", "word_ids": ["en-wd-0019", "en-wd-0295", "en-wd-0034", "en-wd-0310"] },
+
+  { "id": "en-sent-0360", "sentence": "I wake up at seven o'clock.", "word_ids": ["en-wd-0007", "en-wd-0283", "en-wd-0035", "en-wd-0310"] },
+  { "id": "en-sent-0361", "sentence": "My brother is seven years old.", "word_ids": ["en-wd-0011", "en-wd-0089", "en-wd-0010", "en-wd-0035"] },
+  { "id": "en-sent-0362", "sentence": "The house has seven windows.", "word_ids": ["en-wd-0027", "en-wd-0268", "en-wd-0035"] },
+
+  { "id": "en-sent-0363", "sentence": "I work eight hours every day.", "word_ids": ["en-wd-0007", "en-wd-0292", "en-wd-0036"] },
+  { "id": "en-sent-0364", "sentence": "There are eight eggs in the fridge.", "word_ids": ["en-wd-0281", "en-wd-0036", "en-wd-0144", "en-wd-0027", "en-wd-0278"] },
+  { "id": "en-sent-0365", "sentence": "My class starts at eight o'clock.", "word_ids": ["en-wd-0011", "en-wd-0036", "en-wd-0310"] },
+
+  { "id": "en-sent-0366", "sentence": "The store opens at nine o'clock.", "word_ids": ["en-wd-0027", "en-wd-0037", "en-wd-0310"] },
+  { "id": "en-sent-0367", "sentence": "My sister is nine years old.", "word_ids": ["en-wd-0011", "en-wd-0088", "en-wd-0010", "en-wd-0037"] },
+  { "id": "en-sent-0368", "sentence": "There are nine apples in the bag.", "word_ids": ["en-wd-0281", "en-wd-0037", "en-wd-0144", "en-wd-0027"] },
+
+  { "id": "en-sent-0369", "sentence": "I count from one to ten.", "word_ids": ["en-wd-0007", "en-wd-0029", "en-wd-0038"] },
+  { "id": "en-sent-0370", "sentence": "The bus comes in ten minutes.", "word_ids": ["en-wd-0027", "en-wd-0144", "en-wd-0038"] },
+  { "id": "en-sent-0371", "sentence": "I go to bed at ten o'clock.", "word_ids": ["en-wd-0007", "en-wd-0056", "en-wd-0277", "en-wd-0038", "en-wd-0310"] },
+
+  { "id": "en-sent-0372", "sentence": "I read for an hour every night.", "word_ids": ["en-wd-0007", "en-wd-0297", "en-wd-0026", "en-wd-0309", "en-wd-0079"] },
+  { "id": "en-sent-0373", "sentence": "The meeting is one hour long.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0029", "en-wd-0309"] },
+  { "id": "en-sent-0374", "sentence": "We have lunch in an hour.", "word_ids": ["en-wd-0019", "en-wd-0294", "en-wd-0144", "en-wd-0026", "en-wd-0309"] },
+
+  { "id": "en-sent-0375", "sentence": "I wake up at six o'clock.", "word_ids": ["en-wd-0007", "en-wd-0283", "en-wd-0034", "en-wd-0310"] },
+  { "id": "en-sent-0376", "sentence": "We have lunch at one o'clock.", "word_ids": ["en-wd-0019", "en-wd-0294", "en-wd-0029", "en-wd-0310"] },
+  { "id": "en-sent-0377", "sentence": "My father comes back at ten o'clock.", "word_ids": ["en-wd-0011", "en-wd-0086", "en-wd-0038", "en-wd-0310"] },
+
+  { "id": "en-sent-0378", "sentence": "I am ready in a minute.", "word_ids": ["en-wd-0007", "en-wd-0008", "en-wd-0144", "en-wd-0025", "en-wd-0311"] },
+  { "id": "en-sent-0379", "sentence": "The coffee is ready in one minute.", "word_ids": ["en-wd-0027", "en-wd-0172", "en-wd-0010", "en-wd-0144", "en-wd-0029", "en-wd-0311"] },
+  { "id": "en-sent-0380", "sentence": "Do you have a minute?", "word_ids": ["en-wd-0187", "en-wd-0013", "en-wd-0053", "en-wd-0025", "en-wd-0311"] },
+
+  { "id": "en-sent-0381", "sentence": "I am at home now.", "word_ids": ["en-wd-0007", "en-wd-0008", "en-wd-0312"] },
+  { "id": "en-sent-0382", "sentence": "We eat now.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0312"] },
+  { "id": "en-sent-0383", "sentence": "Where are you now?", "word_ids": ["en-wd-0021", "en-wd-0013", "en-wd-0312"] },
+
+  { "id": "en-sent-0384", "sentence": "Today is Friday.", "word_ids": ["en-wd-0313", "en-wd-0010", "en-wd-0321"] },
+  { "id": "en-sent-0385", "sentence": "I do not work today.", "word_ids": ["en-wd-0007", "en-wd-0308", "en-wd-0292", "en-wd-0313"] },
+  { "id": "en-sent-0386", "sentence": "It is cold today.", "word_ids": ["en-wd-0010", "en-wd-0313"] },
+
+  { "id": "en-sent-0387", "sentence": "I work tomorrow.", "word_ids": ["en-wd-0007", "en-wd-0292", "en-wd-0314"] },
+  { "id": "en-sent-0388", "sentence": "We go to the beach tomorrow.", "word_ids": ["en-wd-0019", "en-wd-0056", "en-wd-0027", "en-wd-0314"] },
+  { "id": "en-sent-0389", "sentence": "Tomorrow is Sunday.", "word_ids": ["en-wd-0314", "en-wd-0010", "en-wd-0323"] },
+
+  { "id": "en-sent-0390", "sentence": "This shirt is nice. How much does it cost?", "word_ids": ["en-wd-0057", "en-wd-0010", "en-wd-0315"] },
+  { "id": "en-sent-0391", "sentence": "I like this chair. How much does it cost?", "word_ids": ["en-wd-0007", "en-wd-0054", "en-wd-0057", "en-wd-0275", "en-wd-0315"] },
+  { "id": "en-sent-0392", "sentence": "How much does it cost? It is ten dollars.", "word_ids": ["en-wd-0315", "en-wd-0010", "en-wd-0038"] },
+
+  { "id": "en-sent-0393", "sentence": "The price is good.", "word_ids": ["en-wd-0027", "en-wd-0202", "en-wd-0010", "en-wd-0059"] },
+  { "id": "en-sent-0394", "sentence": "The price of bread is two dollars.", "word_ids": ["en-wd-0027", "en-wd-0202", "en-wd-0174", "en-wd-0010", "en-wd-0030"] },
+  { "id": "en-sent-0395", "sentence": "I do not like the price.", "word_ids": ["en-wd-0007", "en-wd-0308", "en-wd-0054", "en-wd-0027", "en-wd-0202"] },
+
+  { "id": "en-sent-0396", "sentence": "The apple costs one dollar.", "word_ids": ["en-wd-0027", "en-wd-0242", "en-wd-0029", "en-wd-0316"] },
+  { "id": "en-sent-0397", "sentence": "I have one dollar in my pocket.", "word_ids": ["en-wd-0007", "en-wd-0053", "en-wd-0029", "en-wd-0316", "en-wd-0144", "en-wd-0011"] },
+  { "id": "en-sent-0398", "sentence": "Water costs a dollar here.", "word_ids": ["en-wd-0171", "en-wd-0025", "en-wd-0316", "en-wd-0065"] },
+
+  { "id": "en-sent-0399", "sentence": "I work on Monday.", "word_ids": ["en-wd-0007", "en-wd-0292", "en-wd-0225", "en-wd-0317"] },
+  { "id": "en-sent-0400", "sentence": "Monday is a busy day.", "word_ids": ["en-wd-0317", "en-wd-0010", "en-wd-0025"] },
+  { "id": "en-sent-0401", "sentence": "We have English class on Monday.", "word_ids": ["en-wd-0019", "en-wd-0053", "en-wd-0225", "en-wd-0317"] },
+
+  { "id": "en-sent-0402", "sentence": "Today is Tuesday.", "word_ids": ["en-wd-0313", "en-wd-0010", "en-wd-0318"] },
+  { "id": "en-sent-0403", "sentence": "I go to the gym on Tuesday.", "word_ids": ["en-wd-0007", "en-wd-0056", "en-wd-0027", "en-wd-0225", "en-wd-0318"] },
+  { "id": "en-sent-0404", "sentence": "My mother visits us on Tuesday.", "word_ids": ["en-wd-0011", "en-wd-0085", "en-wd-0225", "en-wd-0318"] },
+
+  { "id": "en-sent-0405", "sentence": "Wednesday is in the middle of the week.", "word_ids": ["en-wd-0319", "en-wd-0010", "en-wd-0144", "en-wd-0027", "en-wd-0027", "en-wd-0324"] },
+  { "id": "en-sent-0406", "sentence": "We eat fish on Wednesday.", "word_ids": ["en-wd-0019", "en-wd-0223", "en-wd-0225", "en-wd-0319"] },
+  { "id": "en-sent-0407", "sentence": "I have a meeting on Wednesday.", "word_ids": ["en-wd-0007", "en-wd-0053", "en-wd-0025", "en-wd-0225", "en-wd-0319"] },
+
+  { "id": "en-sent-0408", "sentence": "Thursday comes before Friday.", "word_ids": ["en-wd-0320", "en-wd-0321"] },
+  { "id": "en-sent-0409", "sentence": "I play football on Thursday.", "word_ids": ["en-wd-0007", "en-wd-0225", "en-wd-0320"] },
+  { "id": "en-sent-0410", "sentence": "My class is on Thursday.", "word_ids": ["en-wd-0011", "en-wd-0010", "en-wd-0225", "en-wd-0320"] },
+
+  { "id": "en-sent-0411", "sentence": "Friday is my favorite day.", "word_ids": ["en-wd-0321", "en-wd-0010", "en-wd-0011"] },
+  { "id": "en-sent-0412", "sentence": "We have dinner with friends on Friday.", "word_ids": ["en-wd-0019", "en-wd-0295", "en-wd-0227", "en-wd-0225", "en-wd-0321"] },
+  { "id": "en-sent-0413", "sentence": "On Friday, I leave work at five o'clock.", "word_ids": ["en-wd-0225", "en-wd-0321", "en-wd-0007", "en-wd-0290", "en-wd-0292", "en-wd-0033", "en-wd-0310"] },
+
+  { "id": "en-sent-0414", "sentence": "On Saturday, I sleep late.", "word_ids": ["en-wd-0225", "en-wd-0322", "en-wd-0007", "en-wd-0298"] },
+  { "id": "en-sent-0415", "sentence": "We clean the house on Saturday.", "word_ids": ["en-wd-0019", "en-wd-0027", "en-wd-0268", "en-wd-0225", "en-wd-0322"] },
+  { "id": "en-sent-0416", "sentence": "My cousin comes on Saturday.", "word_ids": ["en-wd-0011", "en-wd-0101", "en-wd-0225", "en-wd-0322"] },
+
+  { "id": "en-sent-0417", "sentence": "On Sunday, we have lunch with my family.", "word_ids": ["en-wd-0225", "en-wd-0323", "en-wd-0019", "en-wd-0294", "en-wd-0227", "en-wd-0011", "en-wd-0084"] },
+  { "id": "en-sent-0418", "sentence": "The store is closed on Sunday.", "word_ids": ["en-wd-0027", "en-wd-0010", "en-wd-0225", "en-wd-0323"] },
+  { "id": "en-sent-0419", "sentence": "I rest on Sunday.", "word_ids": ["en-wd-0007", "en-wd-0296", "en-wd-0225", "en-wd-0323"] },
+
+  { "id": "en-sent-0420", "sentence": "There are seven days in a week.", "word_ids": ["en-wd-0281", "en-wd-0035", "en-wd-0144", "en-wd-0025", "en-wd-0324"] },
+  { "id": "en-sent-0421", "sentence": "I work five days a week.", "word_ids": ["en-wd-0007", "en-wd-0292", "en-wd-0033", "en-wd-0025", "en-wd-0324"] },
+  { "id": "en-sent-0422", "sentence": "My grandmother visits us every week.", "word_ids": ["en-wd-0011", "en-wd-0090", "en-wd-0324"] }
+]

@@ -1,4 +1,4 @@
-# Current info
+# Current info to be considered
 
 native: es
 target: fr
