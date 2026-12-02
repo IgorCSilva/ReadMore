@@ -54,7 +54,7 @@ Each level reuses the same 7 chapters, deepened at the next level.
 
 Topic counts follow a shared word-budget rule: at **~15–20 new words/topic**, ~34 topics per level puts each level's total new vocabulary at roughly 510–680 words — within the commonly cited ~500–1,000 word target for the A0→A1 transition (comparable across languages, since the underlying CEFR vocabulary consensus figures don't vary much by language). Exact word counts are finalized per-topic by Phase 04, not fixed here.
 
-### A0-EL — Everyday Life & Routines (6 topics)
+### Chapter 1: A0-EL — Everyday Life & Routines (6 topics)
 
 1. **A0-EL-1 — Greetings & Introducing Yourself.** Names, basic greetings, "I am / My name is" statements. Builds: reading a name tag or short self-introduction.
 2. **A0-EL-2 — Family & People Around Me.** Family words, simple possessives ("my mother," "his brother"). Builds: reading a short family description.
@@ -63,14 +63,14 @@ Topic counts follow a shared word-budget rule: at **~15–20 new words/topic**, 
 5. **A0-EL-5 — Food & Meals.** Basic food/drink words, simple likes/dislikes. Builds: reading a short note about what someone eats.
 6. **A0-EL-6 — Numbers, Time & Simple Prices.** Cardinal numbers, telling time, simple prices. Builds: reading incidental numeric information (ages, clock times, costs) embedded in everyday sentences.
 
-### A0-SS — Short Stories & Simple Narratives (4 topics)
+### Chapter 2: A0-SS — Short Stories & Simple Narratives (4 topics)
 
 1. **A0-SS-1 — A Short Day in the Life.** A tiny third-person retelling reusing A0-EL vocabulary. *Soft dependency: A0-EL-4.*
 2. **A0-SS-2 — A Simple Surprise.** A 2–3 sentence "twist" mini-story. Builds: reading simple sequencing with "then."
 3. **A0-SS-3 — Meeting Someone New.** A tiny narrative dramatizing a first-time introduction. *Soft dependency: A0-EL-1.*
 4. **A0-SS-4 — A Simple Animal Story.** A short story about a pet doing something simple. Builds: third-person action sentences outside daily-life context.
 
-### A0-TR — Getting Around & Travel Basics (5 topics)
+### Chapter 3: A0-TR — Getting Around & Travel Basics (5 topics)
 
 1. **A0-TR-1 — Asking for Directions.** Direction words (left, right, straight), simple questions. Builds: reading a short direction-giving exchange.
 2. **A0-TR-2 — Transportation Basics.** Vehicle words, simple travel verbs (go, arrive). Builds: reading a simple transit announcement/ticket.
@@ -78,7 +78,7 @@ Topic counts follow a shared word-budget rule: at **~15–20 new words/topic**, 
 4. **A0-TR-4 — Booking a Simple Trip.** Basic reservation vocabulary (date, ticket). Builds: reading a short confirmation message.
 5. **A0-TR-5 — Asking for Help While Traveling.** Polite requests, simple problem statements ("I am lost"). Builds: reading a short help-request exchange.
 
-### A0-CT — Culture & Traditions (5 topics)
+### Chapter 4: A0-CT — Culture & Traditions (5 topics)
 
 1. **A0-CT-1 — Holidays & Celebrations.** Common holiday names, simple celebratory verbs. Builds: reading a one-line holiday description.
 2. **A0-CT-2 — Simple Table Manners & Customs.** Basic etiquette vocabulary. Builds: reading a short "do/don't" customs note.
@@ -86,7 +86,7 @@ Topic counts follow a shared word-budget rule: at **~15–20 new words/topic**, 
 4. **A0-CT-4 — Music & Simple Hobbies.** Basic hobby/activity words. Builds: reading a short "what someone likes to do" statement.
 5. **A0-CT-5 — Greetings Around the World.** Light contrastive statements ("In [place], people say..."). Builds: reading simple comparative sentences. *Per-pair customization option: if the target language has meaningfully distinct regional varieties (e.g., Spanish: Spain vs. Latin America), a language pair may rename its local copy to something like "Greetings Around the [Language]-Speaking World" and lean into that regional contrast — record that as a local delta, don't change the title here.*
 
-### A0-TG — Technology & Gadgets (5 topics)
+### Chapter 5: A0-TG — Technology & Gadgets (5 topics)
 
 1. **A0-TG-1 — My Phone.** Phone vocabulary, simple ownership statements. Builds: reading a short device description.
 2. **A0-TG-2 — Using a Computer.** Basic computer parts/actions (turn on, click). Builds: reading a very short instruction list.
@@ -94,7 +94,7 @@ Topic counts follow a shared word-budget rule: at **~15–20 new words/topic**, 
 4. **A0-TG-4 — Photos & Simple Apps.** Everyday app-use vocabulary. Builds: reading a short description of a digital activity.
 5. **A0-TG-5 — Simple Machines at Home.** Household appliance vocabulary. Builds: reading a short appliance description/instruction.
 
-### A0-NS — Nature & Simple Science (5 topics)
+### Chapter 6: A0-NS — Nature & Simple Science (5 topics)
 
 1. **A0-NS-1 — Weather Basics.** Weather words, simple present-tense statements. Builds: reading a one-line weather report.
 2. **A0-NS-2 — Animals Around Us.** Common animal names, simple habitat statements. Builds: reading a short animal-fact sentence.
@@ -102,7 +102,7 @@ Topic counts follow a shared word-budget rule: at **~15–20 new words/topic**, 
 4. **A0-NS-4 — Plants & Simple Nature Facts.** Plant vocabulary, simple factual statements. Builds: reading a one-line nature fact.
 5. **A0-NS-5 — Day & Night, Sun & Moon.** Basic astronomy-adjacent vocabulary. Builds: reading a very short descriptive fact.
 
-### A0-NA — Simple News & Announcements (4 topics)
+### Chapter 7: A0-NA — Simple News & Announcements (4 topics)
 
 1. **A0-NA-1 — A Simple Weather Announcement.** Headline-style single-sentence weather notices. Builds: reading a single declarative headline.
 2. **A0-NA-2 — A Simple Event Announcement.** Single-sentence notices about an event. Builds: reading a short public announcement.

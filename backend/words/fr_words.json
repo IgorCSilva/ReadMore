@@ -2436,97 +2436,97 @@
     "gender_id": "feminine"
   },
   {
-    "word_id": "fr-wd-0407",
+    "word_id": "fr-wd-0438",
     "root_word_id": "wd-0649",
     "word": "téléphone",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0408",
+    "word_id": "fr-wd-0439",
     "root_word_id": "wd-0578",
     "word": "écran",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0409",
+    "word_id": "fr-wd-0440",
     "root_word_id": "wd-0579",
     "word": "batterie",
     "gender_id": "feminine"
   },
   {
-    "word_id": "fr-wd-0410",
+    "word_id": "fr-wd-0441",
     "root_word_id": "wd-0580",
     "word": "chargeur",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0411",
+    "word_id": "fr-wd-0442",
     "root_word_id": "wd-0581",
     "word": "appareil photo",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0412",
+    "word_id": "fr-wd-0443",
     "root_word_id": "wd-0582",
     "word": "bouton",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0413",
+    "word_id": "fr-wd-0444",
     "root_word_id": "wd-0583",
     "word": "charger",
     "gender_id": "not_apply"
   },
   {
-    "word_id": "fr-wd-0414",
+    "word_id": "fr-wd-0445",
     "root_word_id": "wd-0584",
     "word": "fonctionne",
     "gender_id": "not_apply"
   },
   {
-    "word_id": "fr-wd-0415",
+    "word_id": "fr-wd-0446",
     "root_word_id": "wd-0585",
     "word": "cassé",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0416",
+    "word_id": "fr-wd-0447",
     "root_word_id": "wd-0586",
     "word": "cassée",
     "gender_id": "feminine"
   },
   {
-    "word_id": "fr-wd-0417",
+    "word_id": "fr-wd-0448",
     "root_word_id": "wd-0587",
     "word": "chargé",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0418",
+    "word_id": "fr-wd-0449",
     "root_word_id": "wd-0588",
     "word": "chargée",
     "gender_id": "feminine"
   },
   {
-    "word_id": "fr-wd-0419",
+    "word_id": "fr-wd-0450",
     "root_word_id": "wd-0589",
     "word": "appeler",
     "gender_id": "not_apply"
   },
   {
-    "word_id": "fr-wd-0420",
+    "word_id": "fr-wd-0451",
     "root_word_id": "wd-0590",
     "word": "décrocher",
     "gender_id": "not_apply"
   },
   {
-    "word_id": "fr-wd-0421",
+    "word_id": "fr-wd-0452",
     "root_word_id": "wd-0591",
     "word": "contact",
     "gender_id": "masculine"
   },
   {
-    "word_id": "fr-wd-0422",
+    "word_id": "fr-wd-0453",
     "root_word_id": "wd-0592",
     "word": "volume",
     "gender_id": "masculine"

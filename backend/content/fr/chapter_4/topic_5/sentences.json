@@ -1,0 +1,227 @@
+[
+  {
+    "id": "fr-sent-1252",
+    "sentence": "Le monde est très grand.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0423", "fr-wd-0020", "fr-wd-0234"]
+  },
+  {
+    "id": "fr-sent-1253",
+    "sentence": "Je veux voir le monde.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0187", "fr-wd-0030", "fr-wd-0423"]
+  },
+  {
+    "id": "fr-sent-1254",
+    "sentence": "Tout le monde est là !",
+    "word_ids": ["fr-wd-0013", "fr-wd-0030", "fr-wd-0423", "fr-wd-0020", "fr-wd-0082"]
+  },
+  {
+    "id": "fr-sent-1255",
+    "sentence": "La France est un beau pays.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0020", "fr-wd-0075", "fr-wd-0424"]
+  },
+  {
+    "id": "fr-sent-1256",
+    "sentence": "Il y a beaucoup de pays en Europe.",
+    "word_ids": ["fr-wd-0077", "fr-wd-0132", "fr-wd-0025", "fr-wd-0424"]
+  },
+  {
+    "id": "fr-sent-1257",
+    "sentence": "Mon ami habite dans un autre pays.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0206", "fr-wd-0080", "fr-wd-0075", "fr-wd-0424"]
+  },
+  {
+    "id": "fr-sent-1258",
+    "sentence": "J'habite en Espagne.",
+    "word_ids": ["fr-wd-0425"]
+  },
+  {
+    "id": "fr-sent-1259",
+    "sentence": "L'Espagne est un beau pays.",
+    "word_ids": ["fr-wd-0425", "fr-wd-0020", "fr-wd-0075", "fr-wd-0424"]
+  },
+  {
+    "id": "fr-sent-1260",
+    "sentence": "Ma sœur habite en Espagne avec sa famille.",
+    "word_ids": ["fr-wd-0032", "fr-wd-0040", "fr-wd-0425", "fr-wd-0058", "fr-wd-0035", "fr-wd-0036"]
+  },
+  {
+    "id": "fr-sent-1261",
+    "sentence": "Le Mexique est un grand pays.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0426", "fr-wd-0020", "fr-wd-0075", "fr-wd-0234", "fr-wd-0424"]
+  },
+  {
+    "id": "fr-sent-1262",
+    "sentence": "Tu connais le Mexique ?",
+    "word_ids": ["fr-wd-0015", "fr-wd-0030", "fr-wd-0426"]
+  },
+  {
+    "id": "fr-sent-1263",
+    "sentence": "Mon père veut voir le Mexique.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0038", "fr-wd-0187", "fr-wd-0030", "fr-wd-0426"]
+  },
+  {
+    "id": "fr-sent-1264",
+    "sentence": "Le Japon est loin d'ici.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0427", "fr-wd-0020", "fr-wd-0247", "fr-wd-0081"]
+  },
+  {
+    "id": "fr-sent-1265",
+    "sentence": "Je veux voir le Japon avec ma sœur.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0187", "fr-wd-0030", "fr-wd-0427", "fr-wd-0058", "fr-wd-0032", "fr-wd-0040"]
+  },
+  {
+    "id": "fr-sent-1266",
+    "sentence": "Le Japon est un pays très joli.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0427", "fr-wd-0020", "fr-wd-0075", "fr-wd-0424", "fr-wd-0403"]
+  },
+  {
+    "id": "fr-sent-1267",
+    "sentence": "Il y a beaucoup de gens dans la rue.",
+    "word_ids": ["fr-wd-0077", "fr-wd-0132", "fr-wd-0025", "fr-wd-0428", "fr-wd-0080", "fr-wd-0031", "fr-wd-0251"]
+  },
+  {
+    "id": "fr-sent-1268",
+    "sentence": "Les gens sont gentils ici.",
+    "word_ids": ["fr-wd-0428", "fr-wd-0081"]
+  },
+  {
+    "id": "fr-sent-1269",
+    "sentence": "Peu de gens sont là aujourd'hui.",
+    "word_ids": ["fr-wd-0133", "fr-wd-0025", "fr-wd-0428", "fr-wd-0082", "fr-wd-0151"]
+  },
+  {
+    "id": "fr-sent-1270",
+    "sentence": "Mon frère est très différent.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0039", "fr-wd-0020", "fr-wd-0429"]
+  },
+  {
+    "id": "fr-sent-1271",
+    "sentence": "Ce pays est différent.",
+    "word_ids": ["fr-wd-0424", "fr-wd-0020", "fr-wd-0429"]
+  },
+  {
+    "id": "fr-sent-1272",
+    "sentence": "Le monde est différent aujourd'hui.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0423", "fr-wd-0020", "fr-wd-0429", "fr-wd-0151"]
+  },
+  {
+    "id": "fr-sent-1273",
+    "sentence": "Ma sœur est très différente.",
+    "word_ids": ["fr-wd-0032", "fr-wd-0040", "fr-wd-0020", "fr-wd-0430"]
+  },
+  {
+    "id": "fr-sent-1274",
+    "sentence": "Ici, la salutation est différente.",
+    "word_ids": ["fr-wd-0081", "fr-wd-0031", "fr-wd-0431", "fr-wd-0020", "fr-wd-0430"]
+  },
+  {
+    "id": "fr-sent-1275",
+    "sentence": "Ta maison est différente.",
+    "word_ids": ["fr-wd-0060", "fr-wd-0020", "fr-wd-0430"]
+  },
+  {
+    "id": "fr-sent-1276",
+    "sentence": "« Bonjour » est une salutation.",
+    "word_ids": ["fr-wd-0001", "fr-wd-0020", "fr-wd-0076", "fr-wd-0431"]
+  },
+  {
+    "id": "fr-sent-1277",
+    "sentence": "La bise est une salutation.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0433", "fr-wd-0020", "fr-wd-0076", "fr-wd-0431"]
+  },
+  {
+    "id": "fr-sent-1278",
+    "sentence": "Quelle est ta salutation préférée ?",
+    "word_ids": ["fr-wd-0020", "fr-wd-0431", "fr-wd-0421"]
+  },
+  {
+    "id": "fr-sent-1279",
+    "sentence": "Mon père me fait une accolade.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0038", "fr-wd-0023", "fr-wd-0076", "fr-wd-0432"]
+  },
+  {
+    "id": "fr-sent-1280",
+    "sentence": "Elle fait une accolade à son frère.",
+    "word_ids": ["fr-wd-0165", "fr-wd-0076", "fr-wd-0432", "fr-wd-0258", "fr-wd-0034", "fr-wd-0039"]
+  },
+  {
+    "id": "fr-sent-1281",
+    "sentence": "L'accolade est une salutation.",
+    "word_ids": ["fr-wd-0432", "fr-wd-0020", "fr-wd-0076", "fr-wd-0431"]
+  },
+  {
+    "id": "fr-sent-1282",
+    "sentence": "En France, on fait la bise.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0433"]
+  },
+  {
+    "id": "fr-sent-1283",
+    "sentence": "Je fais la bise à ma grand-mère.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0031", "fr-wd-0433", "fr-wd-0258", "fr-wd-0032", "fr-wd-0046"]
+  },
+  {
+    "id": "fr-sent-1284",
+    "sentence": "Tu fais la bise à ta tante ?",
+    "word_ids": ["fr-wd-0015", "fr-wd-0031", "fr-wd-0433", "fr-wd-0258", "fr-wd-0048"]
+  },
+  {
+    "id": "fr-sent-1285",
+    "sentence": "Je veux serrer la main de ton père.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0434", "fr-wd-0025", "fr-wd-0038"]
+  },
+  {
+    "id": "fr-sent-1286",
+    "sentence": "Il est poli de serrer la main.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0020", "fr-wd-0376", "fr-wd-0025", "fr-wd-0434"]
+  },
+  {
+    "id": "fr-sent-1287",
+    "sentence": "Mon grand-père aime serrer la main.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0045", "fr-wd-0434"]
+  },
+  {
+    "id": "fr-sent-1288",
+    "sentence": "Mon ami fait une révérence.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0206", "fr-wd-0076", "fr-wd-0435"]
+  },
+  {
+    "id": "fr-sent-1289",
+    "sentence": "Les gens font une révérence pour saluer.",
+    "word_ids": ["fr-wd-0428", "fr-wd-0076", "fr-wd-0435", "fr-wd-0222"]
+  },
+  {
+    "id": "fr-sent-1290",
+    "sentence": "Elle fait une petite révérence.",
+    "word_ids": ["fr-wd-0165", "fr-wd-0076", "fr-wd-0233", "fr-wd-0435"]
+  },
+  {
+    "id": "fr-sent-1291",
+    "sentence": "Salut ! Ça va ?",
+    "word_ids": ["fr-wd-0002", "fr-wd-0436"]
+  },
+  {
+    "id": "fr-sent-1292",
+    "sentence": "Ça va bien, merci.",
+    "word_ids": ["fr-wd-0436", "fr-wd-0012", "fr-wd-0028"]
+  },
+  {
+    "id": "fr-sent-1293",
+    "sentence": "Bonjour, maman ! Ça va ?",
+    "word_ids": ["fr-wd-0001", "fr-wd-0436"]
+  },
+  {
+    "id": "fr-sent-1294",
+    "sentence": "Salut ! Quoi de neuf ?",
+    "word_ids": ["fr-wd-0002", "fr-wd-0437"]
+  },
+  {
+    "id": "fr-sent-1295",
+    "sentence": "Quoi de neuf aujourd'hui ?",
+    "word_ids": ["fr-wd-0437", "fr-wd-0151"]
+  },
+  {
+    "id": "fr-sent-1296",
+    "sentence": "Quoi de neuf, mon ami ?",
+    "word_ids": ["fr-wd-0437", "fr-wd-0022", "fr-wd-0206"]
+  }
+]
