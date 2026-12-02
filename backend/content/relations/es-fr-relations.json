@@ -478,5 +478,27 @@
         "vieja": "vieille"
       }
     }
+  },
+  "chapter_5": {
+    "topic_1": {
+      "es": {
+        "teléfono": "téléphone",
+        "pantalla": "écran",
+        "batería": "batterie",
+        "cargador": "chargeur",
+        "cámara": "appareil photo",
+        "botón": "bouton",
+        "cargar": "charger",
+        "funciona": "fonctionne",
+        "roto": "cassé",
+        "rota": "cassée",
+        "cargado": "chargé",
+        "cargada": "chargée",
+        "llamar": "appeler",
+        "contestar": "décrocher",
+        "contacto": "contact",
+        "volumen": "volume"
+      }
+    }
   }
 }

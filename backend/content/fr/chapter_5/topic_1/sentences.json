@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fr-sent-1204",
+    "sentence": "Mon téléphone est nouveau.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0407", "fr-wd-0020", "fr-wd-0204"]
+  },
+  {
+    "id": "fr-sent-1205",
+    "sentence": "Le téléphone est ici.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0407", "fr-wd-0020", "fr-wd-0081"]
+  },
+  {
+    "id": "fr-sent-1206",
+    "sentence": "Il a un vieux téléphone.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0075", "fr-wd-0405", "fr-wd-0407"]
+  },
+  {
+    "id": "fr-sent-1207",
+    "sentence": "Mon écran est grand.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0408", "fr-wd-0020", "fr-wd-0234"]
+  },
+  {
+    "id": "fr-sent-1208",
+    "sentence": "Mon écran est cassé.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0408", "fr-wd-0020", "fr-wd-0415"]
+  },
+  {
+    "id": "fr-sent-1209",
+    "sentence": "Il a un petit écran.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0075", "fr-wd-0232", "fr-wd-0408"]
+  },
+  {
+    "id": "fr-sent-1210",
+    "sentence": "La batterie est nouvelle.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0409", "fr-wd-0020", "fr-wd-0205"]
+  },
+  {
+    "id": "fr-sent-1211",
+    "sentence": "Ma batterie ne fonctionne pas.",
+    "word_ids": ["fr-wd-0032", "fr-wd-0409", "fr-wd-0129", "fr-wd-0414", "fr-wd-0130"]
+  },
+  {
+    "id": "fr-sent-1212",
+    "sentence": "Il a une vieille batterie.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0076", "fr-wd-0406", "fr-wd-0409"]
+  },
+  {
+    "id": "fr-sent-1213",
+    "sentence": "Le chargeur est nouveau.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0410", "fr-wd-0020", "fr-wd-0204"]
+  },
+  {
+    "id": "fr-sent-1214",
+    "sentence": "Mon chargeur ne fonctionne pas.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0410", "fr-wd-0129", "fr-wd-0414", "fr-wd-0130"]
+  },
+  {
+    "id": "fr-sent-1215",
+    "sentence": "Il a un vieux chargeur.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0075", "fr-wd-0405", "fr-wd-0410"]
+  },
+  {
+    "id": "fr-sent-1216",
+    "sentence": "Mon appareil photo est bon.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0411", "fr-wd-0020", "fr-wd-0005"]
+  },
+  {
+    "id": "fr-sent-1217",
+    "sentence": "Mon appareil photo est vieux.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0411", "fr-wd-0020", "fr-wd-0405"]
+  },
+  {
+    "id": "fr-sent-1218",
+    "sentence": "Il a un appareil photo cassé.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0075", "fr-wd-0411", "fr-wd-0415"]
+  },
+  {
+    "id": "fr-sent-1219",
+    "sentence": "Le bouton est petit.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0412", "fr-wd-0020", "fr-wd-0232"]
+  },
+  {
+    "id": "fr-sent-1220",
+    "sentence": "Mon bouton ne fonctionne pas.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0412", "fr-wd-0129", "fr-wd-0414", "fr-wd-0130"]
+  },
+  {
+    "id": "fr-sent-1221",
+    "sentence": "Il a un nouveau bouton.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0075", "fr-wd-0204", "fr-wd-0412"]
+  },
+  {
+    "id": "fr-sent-1222",
+    "sentence": "Je veux charger mon téléphone.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0413", "fr-wd-0022", "fr-wd-0407"]
+  },
+  {
+    "id": "fr-sent-1223",
+    "sentence": "Je veux charger ma batterie.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0413", "fr-wd-0032", "fr-wd-0409"]
+  },
+  {
+    "id": "fr-sent-1224",
+    "sentence": "Je veux charger mon appareil photo.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0413", "fr-wd-0022", "fr-wd-0411"]
+  },
+  {
+    "id": "fr-sent-1225",
+    "sentence": "Le téléphone ne fonctionne pas.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0407", "fr-wd-0129", "fr-wd-0414", "fr-wd-0130"]
+  },
+  {
+    "id": "fr-sent-1226",
+    "sentence": "Mon appareil photo fonctionne bien.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0411", "fr-wd-0414", "fr-wd-0012"]
+  },
+  {
+    "id": "fr-sent-1227",
+    "sentence": "Le chargeur fonctionne bien.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0410", "fr-wd-0414", "fr-wd-0012"]
+  },
+  {
+    "id": "fr-sent-1228",
+    "sentence": "Le téléphone est cassé.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0407", "fr-wd-0020", "fr-wd-0415"]
+  },
+  {
+    "id": "fr-sent-1229",
+    "sentence": "Le chargeur est cassé.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0410", "fr-wd-0020", "fr-wd-0415"]
+  },
+  {
+    "id": "fr-sent-1230",
+    "sentence": "Mon bouton est cassé.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0412", "fr-wd-0020", "fr-wd-0415"]
+  },
+  {
+    "id": "fr-sent-1231",
+    "sentence": "La batterie est cassée.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0409", "fr-wd-0020", "fr-wd-0416"]
+  },
+  {
+    "id": "fr-sent-1232",
+    "sentence": "La fenêtre est cassée.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0066", "fr-wd-0020", "fr-wd-0416"]
+  },
+  {
+    "id": "fr-sent-1233",
+    "sentence": "La chaise est cassée.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0068", "fr-wd-0020", "fr-wd-0416"]
+  },
+  {
+    "id": "fr-sent-1234",
+    "sentence": "Le téléphone est chargé.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0407", "fr-wd-0020", "fr-wd-0417"]
+  },
+  {
+    "id": "fr-sent-1235",
+    "sentence": "Mon appareil photo est chargé.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0411", "fr-wd-0020", "fr-wd-0417"]
+  },
+  {
+    "id": "fr-sent-1236",
+    "sentence": "Son téléphone est chargé.",
+    "word_ids": ["fr-wd-0034", "fr-wd-0407", "fr-wd-0020", "fr-wd-0417"]
+  },
+  {
+    "id": "fr-sent-1237",
+    "sentence": "La batterie est chargée.",
+    "word_ids": ["fr-wd-0031", "fr-wd-0409", "fr-wd-0020", "fr-wd-0418"]
+  },
+  {
+    "id": "fr-sent-1238",
+    "sentence": "Ma batterie est chargée.",
+    "word_ids": ["fr-wd-0032", "fr-wd-0409", "fr-wd-0020", "fr-wd-0418"]
+  },
+  {
+    "id": "fr-sent-1239",
+    "sentence": "Sa batterie est chargée.",
+    "word_ids": ["fr-wd-0035", "fr-wd-0409", "fr-wd-0020", "fr-wd-0418"]
+  },
+  {
+    "id": "fr-sent-1240",
+    "sentence": "Je veux appeler mon ami.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0419", "fr-wd-0022", "fr-wd-0206"]
+  },
+  {
+    "id": "fr-sent-1241",
+    "sentence": "Je veux appeler mon frère.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0419", "fr-wd-0022", "fr-wd-0039"]
+  },
+  {
+    "id": "fr-sent-1242",
+    "sentence": "Je veux appeler maintenant.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0419", "fr-wd-0150"]
+  },
+  {
+    "id": "fr-sent-1243",
+    "sentence": "Je veux décrocher.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0420"]
+  },
+  {
+    "id": "fr-sent-1244",
+    "sentence": "Je veux décrocher maintenant.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0420", "fr-wd-0150"]
+  },
+  {
+    "id": "fr-sent-1245",
+    "sentence": "Je veux décrocher ici.",
+    "word_ids": ["fr-wd-0018", "fr-wd-0128", "fr-wd-0420", "fr-wd-0081"]
+  },
+  {
+    "id": "fr-sent-1246",
+    "sentence": "Le contact est nouveau.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0421", "fr-wd-0020", "fr-wd-0204"]
+  },
+  {
+    "id": "fr-sent-1247",
+    "sentence": "Mon contact est un ami.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0421", "fr-wd-0020", "fr-wd-0075", "fr-wd-0206"]
+  },
+  {
+    "id": "fr-sent-1248",
+    "sentence": "Il a un nouveau contact.",
+    "word_ids": ["fr-wd-0164", "fr-wd-0079", "fr-wd-0075", "fr-wd-0204", "fr-wd-0421"]
+  },
+  {
+    "id": "fr-sent-1249",
+    "sentence": "Le volume est bon.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0422", "fr-wd-0020", "fr-wd-0005"]
+  },
+  {
+    "id": "fr-sent-1250",
+    "sentence": "Le volume ne fonctionne pas.",
+    "word_ids": ["fr-wd-0030", "fr-wd-0422", "fr-wd-0129", "fr-wd-0414", "fr-wd-0130"]
+  },
+  {
+    "id": "fr-sent-1251",
+    "sentence": "Mon volume est petit.",
+    "word_ids": ["fr-wd-0022", "fr-wd-0422", "fr-wd-0020", "fr-wd-0232"]
+  }
+]
