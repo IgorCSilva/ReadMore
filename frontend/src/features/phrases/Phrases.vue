@@ -14,7 +14,9 @@
 
       <div class="phrase-audio-area">
         <button type="button" class="phrase-audio-btn" id="phrase-audio-btn" title="Play sentence" aria-label="Play sentence">🔊</button>
+        <div class="phrase-images-row" id="phrase-images-row" style="display:none"></div>
         <div class="phrase-sentence-display" id="phrase-sentence-display" style="display:none"></div>
+        <button type="button" class="phrase-mode-btn" id="phrase-mode-btn" title="Switch mode" aria-label="Switch mode">🖼️</button>
         <button type="button" class="phrase-toggle-btn" id="phrase-toggle-btn" title="Switch view" aria-label="Switch view">👁</button>
       </div>
 
@@ -28,6 +30,7 @@
 <script setup>
 import { onMounted } from 'vue'
 import { ttsUrl } from '../../shared/api'
+import { getGender } from '../../shared/genders'
 import { speechLocaleFor } from '../../shared/languages'
 import { escapeHtml } from '../../shared/text'
 import { loadFreshUserWords, loadUserWords } from '../../shared/userWords'
@@ -55,6 +58,27 @@ import { loadFreshUserWords, loadUserWords } from '../../shared/userWords'
 // out reshuffles the next round's options and immediately plays its audio.
 
 const OPTION_COUNT = 8;
+const EXT_FALLBACKS = ["png", "jpg", "jpeg", "webp", "gif", "jfif"];
+// Images mode (see VIEW_CYCLES below): candidate image URLs for a
+// correctWords entry, same filename-splitting + gendered-variant fallback
+// as Quiz.vue's toEntry/imageCandidates — a word like "they_feminine" with
+// no dedicated picture reuses its base word's image ("they").
+//
+// Absolute path — unlike Quiz.vue's own relative "images/..." (safe there
+// since it only ever renders at shallow routes like "/" or "/library"), this
+// component also mounts at "/listen/:topicId": a relative path would
+// resolve against that deeper URL (e.g. "/listen/t1/images/...") and 404
+// every candidate — see PartFlowPage.vue's own imageUrl for the same fix.
+function wordImageCandidates(word) {
+  if (!word.filename) return [];
+  const dot = word.filename.lastIndexOf(".");
+  const base = dot >= 0 ? word.filename.slice(0, dot) : word.filename;
+  const ext = dot >= 0 ? word.filename.slice(dot + 1) : "png";
+  const fallbackBase = base.replace(/_(?:feminine|masculine)$/, "");
+  const bases = fallbackBase !== base ? [base, fallbackBase] : [base];
+  const exts = [...new Set([ext, ...EXT_FALLBACKS])];
+  return bases.flatMap((b) => exts.map((e) => `/images/${b}.${e}`));
+}
 // \p{L}\p{M} (Unicode letters + combining marks) covers every script's
 // letters, including Hangul — a bare Latin \w range would treat accented
 // letters (e.g. "día") as boundaries and multi-word vocabulary entries
@@ -139,14 +163,23 @@ onMounted(() => {
   const stageEl = document.getElementById("phrases-stage");
   const counterEl = document.getElementById("phrases-counter");
   const audioBtn = document.getElementById("phrase-audio-btn");
+  const imagesRowEl = document.getElementById("phrase-images-row");
   const sentenceDisplayEl = document.getElementById("phrase-sentence-display");
+  const modeBtn = document.getElementById("phrase-mode-btn");
   const toggleBtn = document.getElementById("phrase-toggle-btn");
   const optionsEl = document.getElementById("phrase-options");
   const proceedBtn = document.getElementById("phrase-proceed-btn");
 
   let currentAudio = null;
   let advanceTimer = null;
-  let viewState = "audio"; // "audio" | "blanks" | "filled"
+  // displayMode picks which state the per-round view cycle (the eye/
+  // toggleBtn below) starts from: "listen" opens on the audio button (old
+  // behavior), "images" opens on the per-word image squares instead. Either
+  // way, a wrong tap or a manual eye-tap still cycles on into "blanks"/
+  // "filled" exactly as before.
+  let displayMode = "listen"; // "listen" | "images"
+  const VIEW_CYCLES = { listen: ["audio", "blanks", "filled"], images: ["images", "blanks", "filled"] };
+  let viewState = VIEW_CYCLES[displayMode][0]; // "audio" | "images" | "blanks" | "filled"
   let roundState = null; // { correctWords, nextExpectedIndex, failed, completed, options }
   // Optional hook so a caller (e.g. ListenIdentifyPage's own progress bar,
   // which has no other way to see the round index) can observe playback
@@ -221,6 +254,7 @@ onMounted(() => {
           wordId: w.word_id,
           word: w.original,
           genderId: w.gender_id || "not_apply",
+          filename: w.filename || "",
           isReinforcement: reinforcementSet.has(w.word_id),
         }));
       if (correctWords.length === 0) return;
@@ -299,20 +333,82 @@ onMounted(() => {
     return html;
   }
 
-  function renderAudioArea() {
-    const round = ROUNDS[index];
-    if (viewState === "audio") {
-      audioBtn.style.display = "flex";
-      sentenceDisplayEl.style.display = "none";
-    } else {
-      audioBtn.style.display = "none";
-      sentenceDisplayEl.style.display = "block";
-      sentenceDisplayEl.innerHTML = renderSentenceHtml(round, viewState);
+  // A square for every correctWords entry, left-to-right in sentence order
+  // (round.correctWords is already in that order — see its own comment
+  // above) — never skipped, so the row always lines up one-to-one with the
+  // sentence's learned words. A word with no filename, or whose every
+  // candidate extension/fallback-base 404s (common for function words like
+  // "is"/"est"/"es" — see catalog.json's wd-0010 — that have no illustrated
+  // picture at all), falls back to showing its own text instead of an image.
+  function showTextFallback(square, word) {
+    square.innerHTML = "";
+    square.classList.add("phrase-image-square-fallback");
+    const label = document.createElement("span");
+    label.className = "phrase-image-fallback-label";
+    label.textContent = word.word;
+    square.appendChild(label);
+  }
+
+  function renderImagesRow(round) {
+    imagesRowEl.innerHTML = "";
+    for (const word of round.correctWords) {
+      const square = document.createElement("div");
+      square.className = "phrase-image-square";
+      const genderColor = getGender(word.genderId).color;
+      if (genderColor) square.style.borderColor = genderColor;
+      imagesRowEl.appendChild(square);
+
+      const candidates = wordImageCandidates(word);
+      if (candidates.length === 0) {
+        showTextFallback(square, word);
+        continue;
+      }
+
+      const img = document.createElement("img");
+      img.alt = word.word;
+      square.appendChild(img);
+      let i = 0;
+      function tryNext() {
+        if (i >= candidates.length) {
+          showTextFallback(square, word);
+          return;
+        }
+        img.src = candidates[i];
+        i++;
+      }
+      img.onerror = tryNext;
+      tryNext();
     }
   }
 
+  function renderAudioArea() {
+    const round = ROUNDS[index];
+    audioBtn.style.display = viewState === "audio" ? "flex" : "none";
+    imagesRowEl.style.display = viewState === "images" ? "flex" : "none";
+    sentenceDisplayEl.style.display = viewState === "blanks" || viewState === "filled" ? "block" : "none";
+    if (viewState === "images") renderImagesRow(round);
+    else if (viewState === "blanks" || viewState === "filled") sentenceDisplayEl.innerHTML = renderSentenceHtml(round, viewState);
+
+    // Shows the mode a click switches TO, not the current one — same
+    // "icon previews the destination" idiom as a play/pause button.
+    modeBtn.textContent = displayMode === "listen" ? "🖼️" : "🔊";
+    modeBtn.title = displayMode === "listen" ? "Switch to images mode" : "Switch to listen mode";
+    modeBtn.setAttribute("aria-label", modeBtn.title);
+  }
+
   function cycleView() {
-    viewState = viewState === "audio" ? "blanks" : viewState === "blanks" ? "filled" : "audio";
+    const seq = VIEW_CYCLES[displayMode];
+    viewState = seq[(seq.indexOf(viewState) + 1) % seq.length];
+    renderAudioArea();
+  }
+
+  // Separate from cycleView's eye button: this picks which state the cycle
+  // ABOVE starts a round from (audio-icon vs image squares), per round.
+  // Switching mode mid-round jumps straight back to that first state,
+  // discarding wherever the eye-cycle currently was.
+  function cycleMode() {
+    displayMode = displayMode === "listen" ? "images" : "listen";
+    viewState = VIEW_CYCLES[displayMode][0];
     renderAudioArea();
   }
 
@@ -386,12 +482,16 @@ onMounted(() => {
     const round = ROUNDS[index];
     counterEl.textContent = `${index + 1} / ${ROUNDS.length}`;
     onProgress?.(index + 1, ROUNDS.length);
-    viewState = "audio";
+    viewState = VIEW_CYCLES[displayMode][0];
     roundState = { correctWords: round.correctWords, nextExpectedIndex: 0, failed: false, completed: false, options: [] };
     renderAudioArea();
     renderOptions(round);
     proceedBtn.style.display = "none";
-    playAudio(round.sentence);
+    // Images mode is silent by design — only listen mode auto-plays a new
+    // round's audio. The manual #phrase-audio-btn is listen-mode-only too
+    // (hidden whenever viewState !== "audio"), so there's no other path
+    // that would unexpectedly play sound while images mode is active.
+    if (displayMode === "listen") playAudio(round.sentence);
   }
 
   function advance() {
@@ -402,6 +502,7 @@ onMounted(() => {
 
   audioBtn.addEventListener("click", () => playAudio(ROUNDS[index]?.sentence));
   toggleBtn.addEventListener("click", cycleView);
+  modeBtn.addEventListener("click", cycleMode);
   proceedBtn.addEventListener("click", advance);
 
   function renderStage() {

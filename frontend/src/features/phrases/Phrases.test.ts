@@ -312,6 +312,142 @@ describe('Phrases', () => {
     }
   })
 
+  it('the mode button switches to images mode, showing gender-bordered squares for words with pictures', async () => {
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words: ALL_WORDS })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-es', TOPIC)
+
+      expect(wrapper.find<HTMLElement>('#phrase-audio-btn').element.style.display).toBe('flex')
+      expect(wrapper.find<HTMLElement>('#phrase-images-row').element.style.display).toBe('none')
+      // in listen mode, the icon previews the mode a click switches TO
+      expect(wrapper.find('#phrase-mode-btn').text()).toBe('🖼️')
+
+      await wrapper.find('#phrase-mode-btn').trigger('click')
+
+      expect(wrapper.find<HTMLElement>('#phrase-audio-btn').element.style.display).toBe('none')
+      expect(wrapper.find<HTMLElement>('#phrase-images-row').element.style.display).toBe('flex')
+      expect(wrapper.find('#phrase-mode-btn').text()).toBe('🔊')
+
+      const squares = wrapper.findAll<HTMLElement>('.phrase-image-square')
+      expect(squares).toHaveLength(2) // padre, madre — both have a filename
+
+      const [padreSquare, madreSquare] = squares
+      expect(padreSquare.find('img').attributes('src')).toBe('/images/padre.webp')
+      expect(padreSquare.element.style.borderColor).toBe('rgb(79, 140, 255)') // masculine
+      expect(madreSquare.find('img').attributes('src')).toBe('/images/madre.webp')
+      expect(madreSquare.element.style.borderColor).toBe('rgb(255, 94, 139)') // feminine
+
+      // the eye button still cycles on into blanks/filled from images mode
+      await wrapper.find('#phrase-toggle-btn').trigger('click')
+      expect(wrapper.find<HTMLElement>('#phrase-images-row').element.style.display).toBe('none')
+      expect(wrapper.find<HTMLElement>('#phrase-sentence-display').element.style.display).toBe('block')
+
+      // switching back to listen mode jumps straight to the audio button,
+      // discarding wherever the eye-cycle currently was
+      await wrapper.find('#phrase-mode-btn').trigger('click')
+      expect(wrapper.find<HTMLElement>('#phrase-audio-btn').element.style.display).toBe('flex')
+      expect(wrapper.find<HTMLElement>('#phrase-sentence-display').element.style.display).toBe('none')
+      expect(wrapper.find('#phrase-mode-btn').text()).toBe('🖼️')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('a neuter word gets a gray border, a not_apply word gets no border, and a word with no filename falls back to a text tile instead of being skipped', async () => {
+    const NINO = word('wd-0101', 'niño', 'neuter')
+    const PERRO = word('wd-0102', 'perro', 'not_apply')
+    const RAPIDO = { ...word('wd-0103', 'rápido'), filename: '' }
+    const words = [NINO, PERRO, RAPIDO]
+    const topic = {
+      word_ids: ['wd-0101', 'wd-0102', 'wd-0103'],
+      phrases: [
+        { id: 'sent-3', sentence: 'El niño y el perro corren rápido.', word_ids: ['wd-0101', 'wd-0102', 'wd-0103'] },
+      ],
+    }
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-es', topic)
+      await wrapper.find('#phrase-mode-btn').trigger('click')
+
+      const squares = wrapper.findAll<HTMLElement>('.phrase-image-square')
+      expect(squares).toHaveLength(3) // every correctWords entry gets a square, image or not
+
+      expect(squares[0].find('img').attributes('src')).toBe('/images/niño.webp')
+      expect(squares[0].element.style.borderColor).toBe('rgb(139, 145, 160)')
+
+      expect(squares[1].find('img').attributes('src')).toBe('/images/perro.webp')
+      expect(squares[1].element.style.borderColor).toBe('')
+
+      // "rápido" has no filename -> no img, just its own text as a fallback
+      expect(squares[2].find('img').exists()).toBe(false)
+      expect(squares[2].find('.phrase-image-fallback-label').text()).toBe('rápido')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('falls back to the word\'s text when every image candidate 404s (e.g. a function word with no illustrated picture)', async () => {
+    const EST = word('wd-0201', 'est')
+    const topic = {
+      word_ids: ['wd-0201'],
+      phrases: [{ id: 'sent-4', sentence: 'Ma jupe est nouvelle.', word_ids: ['wd-0201'] }],
+    }
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-fr', words: [EST] })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-fr', topic)
+      await wrapper.find('#phrase-mode-btn').trigger('click')
+
+      const square = wrapper.find<HTMLElement>('.phrase-image-square')
+      const img = square.find('img')
+      expect(img.exists()).toBe(true)
+
+      // simulate every extension candidate 404ing, one after another
+      for (let i = 0; i < 6; i++) await img.trigger('error')
+
+      expect(wrapper.find('.phrase-image-square img').exists()).toBe(false)
+      expect(wrapper.find('.phrase-image-fallback-label').text()).toBe('est')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it("listen mode auto-plays each round's audio; images mode stays silent", async () => {
+    vi.useFakeTimers()
+    const playSpy = vi.spyOn(window.HTMLMediaElement.prototype, 'play').mockResolvedValue(undefined)
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words: ALL_WORDS })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-es', TOPIC, undefined, undefined, ALL_CHAPTERS, ['wd-0009'])
+      expect(playSpy).toHaveBeenCalledTimes(1) // round 1 auto-plays in listen mode (the default)
+
+      await wrapper.find('#phrase-mode-btn').trigger('click') // -> images mode
+      playSpy.mockClear()
+
+      await findOptionByText(wrapper, 'padre').trigger('click')
+      await findOptionByText(wrapper, 'madre').trigger('click')
+      await vi.advanceTimersByTimeAsync(1000) // advances into round 2 (reinforcement)
+
+      expect(wrapper.find('#phrases-counter').text()).toBe('2 / 2')
+      expect(playSpy).not.toHaveBeenCalled() // images mode: no auto-play on the new round
+
+      await wrapper.find('#phrase-mode-btn').trigger('click') // back to listen mode
+      await findOptionByText(wrapper, 'tío').trigger('click')
+      await vi.advanceTimersByTimeAsync(1000) // advances back to round 1
+
+      expect(wrapper.find('#phrases-counter').text()).toBe('1 / 2')
+      expect(playSpy).toHaveBeenCalledTimes(1) // listen mode again: auto-plays the new round
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
   it('marks a reinforcement word option with the 💪 badge', async () => {
     vi.useFakeTimers()
     vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words: ALL_WORDS })
