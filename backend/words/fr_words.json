@@ -2716,5 +2716,251 @@
     "root_word_id": "wd-0592",
     "word": "volume",
     "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0454",
+    "root_word_id": "wd-0048",
+    "word": "ordinateur",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0455",
+    "root_word_id": "wd-0593",
+    "word": "clavier",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0456",
+    "root_word_id": "wd-0594",
+    "word": "touche",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0457",
+    "root_word_id": "wd-0595",
+    "word": "souris",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0458",
+    "root_word_id": "wd-0596",
+    "word": "utiliser",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0459",
+    "root_word_id": "wd-0597",
+    "word": "allumer",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0460",
+    "root_word_id": "wd-0598",
+    "word": "éteindre",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0461",
+    "root_word_id": "wd-0599",
+    "word": "clic",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0462",
+    "root_word_id": "wd-0600",
+    "word": "programme",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0463",
+    "root_word_id": "wd-0601",
+    "word": "écrire",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0464",
+    "root_word_id": "wd-0602",
+    "word": "enregistrer",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0465",
+    "root_word_id": "wd-0603",
+    "word": "fichier",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0466",
+    "root_word_id": "wd-0604",
+    "word": "lent",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0467",
+    "root_word_id": "wd-0605",
+    "word": "lente",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0468",
+    "root_word_id": "wd-0039",
+    "word": "internet",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0469",
+    "root_word_id": "wd-0606",
+    "word": "wifi",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0470",
+    "root_word_id": "wd-0607",
+    "word": "connexion",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0471",
+    "root_word_id": "wd-0608",
+    "word": "signal",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0472",
+    "root_word_id": "wd-0609",
+    "word": "réseau",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0473",
+    "root_word_id": "wd-0610",
+    "word": "e-mail",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0474",
+    "root_word_id": "wd-0611",
+    "word": "tchat",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0475",
+    "root_word_id": "wd-0612",
+    "word": "envoyer",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0476",
+    "root_word_id": "wd-0614",
+    "word": "appel",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0477",
+    "root_word_id": "wd-0615",
+    "word": "connecté",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0478",
+    "root_word_id": "wd-0616",
+    "word": "connectée",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0479",
+    "root_word_id": "wd-0617",
+    "word": "déconnecté",
+    "gender_id": "masculine"
+  },
+  {
+    "word_id": "fr-wd-0480",
+    "root_word_id": "wd-0618",
+    "word": "déconnectée",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0481",
+    "root_word_id": "wd-0619",
+    "word": "photo",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0482",
+    "root_word_id": "wd-0620",
+    "word": "application",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0483",
+    "root_word_id": "wd-0621",
+    "word": "vidéo",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0484",
+    "root_word_id": "wd-0622",
+    "word": "galerie",
+    "gender_id": "feminine"
+  },
+  {
+    "word_id": "fr-wd-0485",
+    "root_word_id": "wd-0623",
+    "word": "photographier",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0486",
+    "root_word_id": "wd-0624",
+    "word": "partager",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0487",
+    "root_word_id": "wd-0625",
+    "word": "télécharger",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0488",
+    "root_word_id": "wd-0626",
+    "word": "installer",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0489",
+    "root_word_id": "wd-0627",
+    "word": "publier",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0490",
+    "root_word_id": "wd-0628",
+    "word": "filmer",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0491",
+    "root_word_id": "wd-0629",
+    "word": "modifier",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0492",
+    "root_word_id": "wd-0630",
+    "word": "supprimer",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0493",
+    "root_word_id": "wd-0631",
+    "word": "mettre à jour",
+    "gender_id": "not_apply"
+  },
+  {
+    "word_id": "fr-wd-0494",
+    "root_word_id": "wd-0632",
+    "word": "chercher",
+    "gender_id": "not_apply"
   }
 ]

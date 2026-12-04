@@ -506,7 +506,10 @@
         "México": "Mexique",
         "Japón": "Japon",
         "gente": "gens",
-        "diferente": ["différent", "différente"],
+        "diferente": [
+          "différent",
+          "différente"
+        ],
         "saludo": "salutation",
         "abrazo": "accolade",
         "beso": "bise",
@@ -536,6 +539,60 @@
         "contestar": "décrocher",
         "contacto": "contact",
         "volumen": "volume"
+      }
+    },
+    "topic_2": {
+      "es": {
+        "computadora": "ordinateur",
+        "teclado": "clavier",
+        "tecla": "touche",
+        "ratón": "souris",
+        "usar": "utiliser",
+        "encender": "allumer",
+        "apagar": "éteindre",
+        "clic": "clic",
+        "programa": "programme",
+        "escribir": "écrire",
+        "guardar": "enregistrer",
+        "archivo": "fichier",
+        "lento": "lent",
+        "lenta": "lente"
+      }
+    },
+    "topic_3": {
+      "es": {
+        "internet": "internet",
+        "wifi": "wifi",
+        "conexión": "connexion",
+        "señal": "signal",
+        "red": "réseau",
+        "correo electrónico": "e-mail",
+        "chat": "tchat",
+        "enviar": "envoyer",
+        "recibir": "recevoir",
+        "llamada": "appel",
+        "conectado": "connecté",
+        "conectada": "connectée",
+        "desconectado": "déconnecté",
+        "desconectada": "déconnectée"
+      }
+    },
+    "topic_4": {
+      "es": {
+        "foto": "photo",
+        "aplicación": "application",
+        "video": "vidéo",
+        "galería": "galerie",
+        "tomar": "photographier",
+        "compartir": "partager",
+        "descargar": "télécharger",
+        "instalar": "installer",
+        "subir": "publier",
+        "grabar": "filmer",
+        "editar": "modifier",
+        "borrar": "supprimer",
+        "actualizar": "mettre à jour",
+        "buscar": "chercher"
       }
     }
   }
