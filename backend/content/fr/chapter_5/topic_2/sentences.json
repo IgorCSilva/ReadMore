@@ -1,0 +1,437 @@
+[
+  {
+    "id": "fr-sent-1345",
+    "sentence": "Mon ordinateur est nouveau.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0454",
+      "fr-wd-0020",
+      "fr-wd-0204"
+    ]
+  },
+  {
+    "id": "fr-sent-1346",
+    "sentence": "L'ordinateur est sur la table.",
+    "word_ids": [
+      "fr-wd-0454",
+      "fr-wd-0020",
+      "fr-wd-0031",
+      "fr-wd-0067"
+    ]
+  },
+  {
+    "id": "fr-sent-1347",
+    "sentence": "Son ordinateur est petit.",
+    "word_ids": [
+      "fr-wd-0034",
+      "fr-wd-0454",
+      "fr-wd-0020",
+      "fr-wd-0232"
+    ]
+  },
+  {
+    "id": "fr-sent-1348",
+    "sentence": "Mon clavier est nouveau.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0455",
+      "fr-wd-0020",
+      "fr-wd-0204"
+    ]
+  },
+  {
+    "id": "fr-sent-1349",
+    "sentence": "Le clavier est sur la table.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0455",
+      "fr-wd-0020",
+      "fr-wd-0031",
+      "fr-wd-0067"
+    ]
+  },
+  {
+    "id": "fr-sent-1350",
+    "sentence": "Il a un petit clavier.",
+    "word_ids": [
+      "fr-wd-0164",
+      "fr-wd-0079",
+      "fr-wd-0075",
+      "fr-wd-0232",
+      "fr-wd-0455"
+    ]
+  },
+  {
+    "id": "fr-sent-1351",
+    "sentence": "Cette touche est petite.",
+    "word_ids": [
+      "fr-wd-0456",
+      "fr-wd-0020",
+      "fr-wd-0233"
+    ]
+  },
+  {
+    "id": "fr-sent-1352",
+    "sentence": "La touche ne fonctionne pas.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0456",
+      "fr-wd-0129",
+      "fr-wd-0445",
+      "fr-wd-0130"
+    ]
+  },
+  {
+    "id": "fr-sent-1353",
+    "sentence": "Ma touche est cassée.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0456",
+      "fr-wd-0020",
+      "fr-wd-0447"
+    ]
+  },
+  {
+    "id": "fr-sent-1354",
+    "sentence": "Ma souris est nouvelle.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0205"
+    ]
+  },
+  {
+    "id": "fr-sent-1355",
+    "sentence": "La souris est sur la table.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0067"
+    ]
+  },
+  {
+    "id": "fr-sent-1356",
+    "sentence": "Ma souris est petite.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0233"
+    ]
+  },
+  {
+    "id": "fr-sent-1357",
+    "sentence": "Je veux utiliser l'ordinateur.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0454"
+    ]
+  },
+  {
+    "id": "fr-sent-1358",
+    "sentence": "Je veux utiliser le clavier.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0030",
+      "fr-wd-0455"
+    ]
+  },
+  {
+    "id": "fr-sent-1359",
+    "sentence": "Je veux utiliser ce programme.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0462"
+    ]
+  },
+  {
+    "id": "fr-sent-1360",
+    "sentence": "Je veux allumer mon ordinateur.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0459",
+      "fr-wd-0022",
+      "fr-wd-0454"
+    ]
+  },
+  {
+    "id": "fr-sent-1361",
+    "sentence": "Je veux allumer l'ordinateur maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0459",
+      "fr-wd-0454",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1362",
+    "sentence": "Je veux allumer l'ordinateur ce soir.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0459",
+      "fr-wd-0454",
+      "fr-wd-0090"
+    ]
+  },
+  {
+    "id": "fr-sent-1363",
+    "sentence": "Je veux éteindre l'ordinateur.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0460",
+      "fr-wd-0454"
+    ]
+  },
+  {
+    "id": "fr-sent-1364",
+    "sentence": "Je veux éteindre mon ordinateur ce soir.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0460",
+      "fr-wd-0022",
+      "fr-wd-0454",
+      "fr-wd-0090"
+    ]
+  },
+  {
+    "id": "fr-sent-1365",
+    "sentence": "Je veux éteindre le programme maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0460",
+      "fr-wd-0030",
+      "fr-wd-0462",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1366",
+    "sentence": "Un clic ouvre le programme.",
+    "word_ids": [
+      "fr-wd-0075",
+      "fr-wd-0461",
+      "fr-wd-0030",
+      "fr-wd-0462"
+    ]
+  },
+  {
+    "id": "fr-sent-1367",
+    "sentence": "Le clic est très rapide.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0461",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1368",
+    "sentence": "Mon clic est lent.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0461",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1369",
+    "sentence": "Ce programme est nouveau.",
+    "word_ids": [
+      "fr-wd-0462",
+      "fr-wd-0020",
+      "fr-wd-0204"
+    ]
+  },
+  {
+    "id": "fr-sent-1370",
+    "sentence": "Le programme est très lent.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0462",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1371",
+    "sentence": "Mon programme ne fonctionne pas.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0462",
+      "fr-wd-0129",
+      "fr-wd-0445",
+      "fr-wd-0130"
+    ]
+  },
+  {
+    "id": "fr-sent-1372",
+    "sentence": "Je veux écrire avec le clavier.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0463",
+      "fr-wd-0058",
+      "fr-wd-0030",
+      "fr-wd-0455"
+    ]
+  },
+  {
+    "id": "fr-sent-1373",
+    "sentence": "Je veux écrire dans le fichier.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0463",
+      "fr-wd-0080",
+      "fr-wd-0030",
+      "fr-wd-0465"
+    ]
+  },
+  {
+    "id": "fr-sent-1374",
+    "sentence": "Je veux écrire maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0463",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1375",
+    "sentence": "Je veux enregistrer le fichier.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0464",
+      "fr-wd-0030",
+      "fr-wd-0465"
+    ]
+  },
+  {
+    "id": "fr-sent-1376",
+    "sentence": "Je veux enregistrer mon fichier maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0464",
+      "fr-wd-0022",
+      "fr-wd-0465",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1377",
+    "sentence": "Je veux enregistrer ce programme.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0464",
+      "fr-wd-0462"
+    ]
+  },
+  {
+    "id": "fr-sent-1378",
+    "sentence": "Le fichier est grand.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0465",
+      "fr-wd-0020",
+      "fr-wd-0234"
+    ]
+  },
+  {
+    "id": "fr-sent-1379",
+    "sentence": "Mon fichier est nouveau.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0465",
+      "fr-wd-0020",
+      "fr-wd-0204"
+    ]
+  },
+  {
+    "id": "fr-sent-1380",
+    "sentence": "Ce fichier est très lent.",
+    "word_ids": [
+      "fr-wd-0465",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1381",
+    "sentence": "Mon ordinateur est lent.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0454",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1382",
+    "sentence": "Le programme est lent.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0462",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1383",
+    "sentence": "Ce clavier est lent.",
+    "word_ids": [
+      "fr-wd-0455",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1384",
+    "sentence": "Ma souris est lente.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0467"
+    ]
+  },
+  {
+    "id": "fr-sent-1385",
+    "sentence": "La touche est lente.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0456",
+      "fr-wd-0020",
+      "fr-wd-0467"
+    ]
+  },
+  {
+    "id": "fr-sent-1386",
+    "sentence": "Ma vieille souris est lente.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0406",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0467"
+    ]
+  }
+]
