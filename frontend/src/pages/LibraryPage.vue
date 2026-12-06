@@ -1725,6 +1725,49 @@ onMounted(() => {
     cursor: pointer;
   }
   .phrase-toggle-btn:hover { border-color: var(--accent); }
+  .phrase-mode-btn {
+    position: absolute;
+    left: 0; bottom: -8px;
+    width: 36px; height: 36px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .phrase-mode-btn:hover { border-color: var(--accent); }
+  .phrase-images-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+  }
+  .phrase-image-square {
+    width: 72px; height: 72px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background: var(--card);
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .phrase-image-square img {
+    max-width: 100%; max-height: 100%; object-fit: contain;
+    display: block;
+  }
+  .phrase-image-square-fallback {
+    padding: 4px;
+  }
+  .phrase-image-fallback-label {
+    font-size: 13px; font-weight: 600;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
   .phrase-options {
     display: flex;
     flex-wrap: wrap;

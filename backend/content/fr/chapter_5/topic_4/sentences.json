@@ -1,0 +1,517 @@
+[
+  {
+    "id": "fr-sent-1426",
+    "sentence": "J'ai une photo de ma famille.",
+    "word_ids": [
+      "fr-wd-0076",
+      "fr-wd-0481",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0036"
+    ]
+  },
+  {
+    "id": "fr-sent-1427",
+    "sentence": "Ma photo est très petite.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0481",
+      "fr-wd-0020",
+      "fr-wd-0233"
+    ]
+  },
+  {
+    "id": "fr-sent-1428",
+    "sentence": "Je veux une photo de mon chat.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0076",
+      "fr-wd-0481",
+      "fr-wd-0025",
+      "fr-wd-0022",
+      "fr-wd-0225"
+    ]
+  },
+  {
+    "id": "fr-sent-1429",
+    "sentence": "Mon téléphone a une application de musique.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0438",
+      "fr-wd-0079",
+      "fr-wd-0076",
+      "fr-wd-0482",
+      "fr-wd-0025",
+      "fr-wd-0407"
+    ]
+  },
+  {
+    "id": "fr-sent-1430",
+    "sentence": "Mon application est très simple.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0482",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1431",
+    "sentence": "Je veux une application pour ma galerie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0076",
+      "fr-wd-0482",
+      "fr-wd-0032",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1432",
+    "sentence": "Je veux voir une vidéo avec mon frère.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0187",
+      "fr-wd-0076",
+      "fr-wd-0483",
+      "fr-wd-0058",
+      "fr-wd-0022",
+      "fr-wd-0039"
+    ]
+  },
+  {
+    "id": "fr-sent-1433",
+    "sentence": "Ma vidéo est très courte.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0483",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1434",
+    "sentence": "Ma vidéo est dans ma galerie.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0483",
+      "fr-wd-0020",
+      "fr-wd-0080",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1435",
+    "sentence": "Ma galerie a une photo de ma maison.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0484",
+      "fr-wd-0079",
+      "fr-wd-0076",
+      "fr-wd-0481",
+      "fr-wd-0025",
+      "fr-wd-0060"
+    ]
+  },
+  {
+    "id": "fr-sent-1436",
+    "sentence": "Ma galerie est très grande.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0484",
+      "fr-wd-0020",
+      "fr-wd-0235"
+    ]
+  },
+  {
+    "id": "fr-sent-1437",
+    "sentence": "Je veux voir ma galerie maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0187",
+      "fr-wd-0032",
+      "fr-wd-0484",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1438",
+    "sentence": "Je veux photographier ma maison.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0485",
+      "fr-wd-0032",
+      "fr-wd-0060"
+    ]
+  },
+  {
+    "id": "fr-sent-1439",
+    "sentence": "Tu veux photographier le chat.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0485",
+      "fr-wd-0030",
+      "fr-wd-0225"
+    ]
+  },
+  {
+    "id": "fr-sent-1440",
+    "sentence": "Je ne veux pas photographier le jardin.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0485",
+      "fr-wd-0030",
+      "fr-wd-0074"
+    ]
+  },
+  {
+    "id": "fr-sent-1441",
+    "sentence": "Je veux partager une photo avec mon ami.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0486",
+      "fr-wd-0076",
+      "fr-wd-0481",
+      "fr-wd-0058",
+      "fr-wd-0022",
+      "fr-wd-0206"
+    ]
+  },
+  {
+    "id": "fr-sent-1442",
+    "sentence": "Tu veux partager une vidéo avec un ami.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0486",
+      "fr-wd-0076",
+      "fr-wd-0483",
+      "fr-wd-0058",
+      "fr-wd-0075",
+      "fr-wd-0206"
+    ]
+  },
+  {
+    "id": "fr-sent-1443",
+    "sentence": "Je ne veux pas partager ma galerie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0486",
+      "fr-wd-0032",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1444",
+    "sentence": "Je veux télécharger une application.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0487",
+      "fr-wd-0076",
+      "fr-wd-0482"
+    ]
+  },
+  {
+    "id": "fr-sent-1445",
+    "sentence": "Tu veux télécharger une vidéo maintenant.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0487",
+      "fr-wd-0076",
+      "fr-wd-0483",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1446",
+    "sentence": "Je ne veux pas télécharger une photo.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0487",
+      "fr-wd-0076",
+      "fr-wd-0481"
+    ]
+  },
+  {
+    "id": "fr-sent-1447",
+    "sentence": "Je veux installer une application de musique.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0488",
+      "fr-wd-0076",
+      "fr-wd-0482",
+      "fr-wd-0025",
+      "fr-wd-0407"
+    ]
+  },
+  {
+    "id": "fr-sent-1448",
+    "sentence": "Tu veux installer une nouvelle application.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0488",
+      "fr-wd-0076",
+      "fr-wd-0205",
+      "fr-wd-0482"
+    ]
+  },
+  {
+    "id": "fr-sent-1449",
+    "sentence": "Je ne veux pas installer une application dans mon téléphone.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0488",
+      "fr-wd-0076",
+      "fr-wd-0482",
+      "fr-wd-0080",
+      "fr-wd-0022",
+      "fr-wd-0438"
+    ]
+  },
+  {
+    "id": "fr-sent-1450",
+    "sentence": "Je veux publier une photo de ma maison.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0489",
+      "fr-wd-0076",
+      "fr-wd-0481",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0060"
+    ]
+  },
+  {
+    "id": "fr-sent-1451",
+    "sentence": "Tu veux publier une vidéo très courte.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0489",
+      "fr-wd-0076",
+      "fr-wd-0483"
+    ]
+  },
+  {
+    "id": "fr-sent-1452",
+    "sentence": "Je ne veux pas publier ma photo.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0489",
+      "fr-wd-0032",
+      "fr-wd-0481"
+    ]
+  },
+  {
+    "id": "fr-sent-1453",
+    "sentence": "Je veux filmer mon chat dans le jardin.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0490",
+      "fr-wd-0022",
+      "fr-wd-0225",
+      "fr-wd-0080",
+      "fr-wd-0030",
+      "fr-wd-0074"
+    ]
+  },
+  {
+    "id": "fr-sent-1454",
+    "sentence": "Tu veux filmer la maison.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0490",
+      "fr-wd-0031",
+      "fr-wd-0060"
+    ]
+  },
+  {
+    "id": "fr-sent-1455",
+    "sentence": "Je ne veux pas filmer une vidéo longue.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0490",
+      "fr-wd-0076",
+      "fr-wd-0483"
+    ]
+  },
+  {
+    "id": "fr-sent-1456",
+    "sentence": "Je veux modifier ma photo.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0491",
+      "fr-wd-0032",
+      "fr-wd-0481"
+    ]
+  },
+  {
+    "id": "fr-sent-1457",
+    "sentence": "Tu veux modifier une vidéo avec une application.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0491",
+      "fr-wd-0076",
+      "fr-wd-0483",
+      "fr-wd-0058",
+      "fr-wd-0482"
+    ]
+  },
+  {
+    "id": "fr-sent-1458",
+    "sentence": "Je ne veux pas modifier ma galerie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0491",
+      "fr-wd-0032",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1459",
+    "sentence": "Je veux supprimer une vidéo de ma galerie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0492",
+      "fr-wd-0076",
+      "fr-wd-0483",
+      "fr-wd-0025",
+      "fr-wd-0032",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1460",
+    "sentence": "Tu veux supprimer une photo.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0492",
+      "fr-wd-0076",
+      "fr-wd-0481"
+    ]
+  },
+  {
+    "id": "fr-sent-1461",
+    "sentence": "Je ne veux pas supprimer mon application.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0492",
+      "fr-wd-0022",
+      "fr-wd-0482"
+    ]
+  },
+  {
+    "id": "fr-sent-1462",
+    "sentence": "Je veux mettre à jour mon application.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0493",
+      "fr-wd-0022",
+      "fr-wd-0482"
+    ]
+  },
+  {
+    "id": "fr-sent-1463",
+    "sentence": "Tu veux mettre à jour le téléphone.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0493",
+      "fr-wd-0030",
+      "fr-wd-0438"
+    ]
+  },
+  {
+    "id": "fr-sent-1464",
+    "sentence": "Je ne veux pas mettre à jour ma galerie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0493",
+      "fr-wd-0032",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1465",
+    "sentence": "Je veux chercher une photo dans ma galerie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0494",
+      "fr-wd-0076",
+      "fr-wd-0481",
+      "fr-wd-0080",
+      "fr-wd-0032",
+      "fr-wd-0484"
+    ]
+  },
+  {
+    "id": "fr-sent-1466",
+    "sentence": "Tu veux chercher une vidéo maintenant.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0128",
+      "fr-wd-0494",
+      "fr-wd-0076",
+      "fr-wd-0483",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1467",
+    "sentence": "Je ne veux pas chercher une application.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0129",
+      "fr-wd-0128",
+      "fr-wd-0130",
+      "fr-wd-0494",
+      "fr-wd-0076",
+      "fr-wd-0482"
+    ]
+  }
+]

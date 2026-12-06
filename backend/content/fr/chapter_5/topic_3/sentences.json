@@ -1,0 +1,409 @@
+[
+  {
+    "id": "fr-sent-1387",
+    "sentence": "Ma maison a internet.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0060",
+      "fr-wd-0079",
+      "fr-wd-0468"
+    ]
+  },
+  {
+    "id": "fr-sent-1388",
+    "sentence": "Internet est très lent.",
+    "word_ids": [
+      "fr-wd-0468",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1389",
+    "sentence": "Je veux utiliser internet.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0468"
+    ]
+  },
+  {
+    "id": "fr-sent-1390",
+    "sentence": "Le wifi est très lent.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0469",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1391",
+    "sentence": "Mon wifi ne fonctionne pas.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0469",
+      "fr-wd-0129",
+      "fr-wd-0445",
+      "fr-wd-0130"
+    ]
+  },
+  {
+    "id": "fr-sent-1392",
+    "sentence": "Je veux utiliser le wifi.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0030",
+      "fr-wd-0469"
+    ]
+  },
+  {
+    "id": "fr-sent-1393",
+    "sentence": "Ma connexion est lente.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0470",
+      "fr-wd-0020",
+      "fr-wd-0467"
+    ]
+  },
+  {
+    "id": "fr-sent-1394",
+    "sentence": "La connexion ne fonctionne pas.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0470",
+      "fr-wd-0129",
+      "fr-wd-0445",
+      "fr-wd-0130"
+    ]
+  },
+  {
+    "id": "fr-sent-1395",
+    "sentence": "Ma connexion est bonne.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0470",
+      "fr-wd-0020",
+      "fr-wd-0006"
+    ]
+  },
+  {
+    "id": "fr-sent-1396",
+    "sentence": "Le signal est bon ici.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0471",
+      "fr-wd-0020",
+      "fr-wd-0005",
+      "fr-wd-0081"
+    ]
+  },
+  {
+    "id": "fr-sent-1397",
+    "sentence": "Le signal est faible.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0471",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1398",
+    "sentence": "Mon téléphone a un bon signal.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0438",
+      "fr-wd-0079",
+      "fr-wd-0075",
+      "fr-wd-0005",
+      "fr-wd-0471"
+    ]
+  },
+  {
+    "id": "fr-sent-1399",
+    "sentence": "Le réseau est très lent.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0472",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1400",
+    "sentence": "Mon réseau ne fonctionne pas.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0472",
+      "fr-wd-0129",
+      "fr-wd-0445",
+      "fr-wd-0130"
+    ]
+  },
+  {
+    "id": "fr-sent-1401",
+    "sentence": "Je veux utiliser ce réseau.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0472"
+    ]
+  },
+  {
+    "id": "fr-sent-1402",
+    "sentence": "Je veux envoyer un e-mail.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0475",
+      "fr-wd-0075",
+      "fr-wd-0473"
+    ]
+  },
+  {
+    "id": "fr-sent-1403",
+    "sentence": "Mon e-mail est court.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0473",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1404",
+    "sentence": "Je veux écrire un e-mail à mon ami.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0463",
+      "fr-wd-0075",
+      "fr-wd-0473",
+      "fr-wd-0258",
+      "fr-wd-0022",
+      "fr-wd-0206"
+    ]
+  },
+  {
+    "id": "fr-sent-1405",
+    "sentence": "Je parle avec mon frère sur le tchat.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0058",
+      "fr-wd-0022",
+      "fr-wd-0039",
+      "fr-wd-0030",
+      "fr-wd-0474"
+    ]
+  },
+  {
+    "id": "fr-sent-1406",
+    "sentence": "Le tchat est très lent.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0474",
+      "fr-wd-0020",
+      "fr-wd-0466"
+    ]
+  },
+  {
+    "id": "fr-sent-1407",
+    "sentence": "Je veux utiliser le tchat maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0458",
+      "fr-wd-0030",
+      "fr-wd-0474",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1408",
+    "sentence": "Je veux envoyer un message.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0475",
+      "fr-wd-0075",
+      "fr-wd-0329"
+    ]
+  },
+  {
+    "id": "fr-sent-1409",
+    "sentence": "Je veux envoyer un e-mail maintenant.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0475",
+      "fr-wd-0075",
+      "fr-wd-0473",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1410",
+    "sentence": "Je veux envoyer une photo à mon ami.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0475",
+      "fr-wd-0076",
+      "fr-wd-0258",
+      "fr-wd-0022",
+      "fr-wd-0206"
+    ]
+  },
+  {
+    "id": "fr-sent-1411",
+    "sentence": "J'attends un appel.",
+    "word_ids": [
+      "fr-wd-0075",
+      "fr-wd-0476"
+    ]
+  },
+  {
+    "id": "fr-sent-1412",
+    "sentence": "Mon appel est important.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0476",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1413",
+    "sentence": "Je veux recevoir un appel.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0128",
+      "fr-wd-0330",
+      "fr-wd-0075",
+      "fr-wd-0476"
+    ]
+  },
+  {
+    "id": "fr-sent-1414",
+    "sentence": "Mon ordinateur est connecté.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0454",
+      "fr-wd-0020",
+      "fr-wd-0477"
+    ]
+  },
+  {
+    "id": "fr-sent-1415",
+    "sentence": "Mon téléphone est connecté à internet.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0438",
+      "fr-wd-0020",
+      "fr-wd-0477",
+      "fr-wd-0258",
+      "fr-wd-0468"
+    ]
+  },
+  {
+    "id": "fr-sent-1416",
+    "sentence": "Il est connecté maintenant.",
+    "word_ids": [
+      "fr-wd-0164",
+      "fr-wd-0020",
+      "fr-wd-0477",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1417",
+    "sentence": "Ma tablette est connectée.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0020",
+      "fr-wd-0478"
+    ]
+  },
+  {
+    "id": "fr-sent-1418",
+    "sentence": "Ma souris est connectée.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0478"
+    ]
+  },
+  {
+    "id": "fr-sent-1419",
+    "sentence": "Elle est connectée maintenant.",
+    "word_ids": [
+      "fr-wd-0165",
+      "fr-wd-0020",
+      "fr-wd-0478",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1420",
+    "sentence": "Mon ordinateur est déconnecté.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0454",
+      "fr-wd-0020",
+      "fr-wd-0479"
+    ]
+  },
+  {
+    "id": "fr-sent-1421",
+    "sentence": "Le réseau est déconnecté.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0472",
+      "fr-wd-0020",
+      "fr-wd-0479"
+    ]
+  },
+  {
+    "id": "fr-sent-1422",
+    "sentence": "Il est déconnecté maintenant.",
+    "word_ids": [
+      "fr-wd-0164",
+      "fr-wd-0020",
+      "fr-wd-0479",
+      "fr-wd-0150"
+    ]
+  },
+  {
+    "id": "fr-sent-1423",
+    "sentence": "Ma tablette est déconnectée.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0020",
+      "fr-wd-0480"
+    ]
+  },
+  {
+    "id": "fr-sent-1424",
+    "sentence": "Ma souris est déconnectée.",
+    "word_ids": [
+      "fr-wd-0032",
+      "fr-wd-0457",
+      "fr-wd-0020",
+      "fr-wd-0480"
+    ]
+  },
+  {
+    "id": "fr-sent-1425",
+    "sentence": "Elle est déconnectée maintenant.",
+    "word_ids": [
+      "fr-wd-0165",
+      "fr-wd-0020",
+      "fr-wd-0480",
+      "fr-wd-0150"
+    ]
+  }
+]
