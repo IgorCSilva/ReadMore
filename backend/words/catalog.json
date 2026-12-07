@@ -3311,6 +3311,78 @@
     {
       "word_id": "wd-0828",
       "filename": "different_feminine"
+    },
+    {
+      "word_id": "wd-0829",
+      "filename": "older_brother_of_a_man"
+    },
+    {
+      "word_id": "wd-0830",
+      "filename": "older_brother_of_a_woman"
+    },
+    {
+      "word_id": "wd-0831",
+      "filename": "older_sister_of_a_man"
+    },
+    {
+      "word_id": "wd-0832",
+      "filename": "older_sister_of_a_woman"
+    },
+    {
+      "word_id": "wd-0833",
+      "filename": "younger_brother"
+    },
+    {
+      "word_id": "wd-0834",
+      "filename": "younger_sister"
+    },
+    {
+      "word_id": "wd-0835",
+      "filename": "location_particle"
+    },
+    {
+      "word_id": "wd-0836",
+      "filename": "subject_particle_consonant"
+    },
+    {
+      "word_id": "wd-0837",
+      "filename": "subject_particle"
+    },
+    {
+      "word_id": "wd-0838",
+      "filename": "get_up_polite"
+    },
+    {
+      "word_id": "wd-0839",
+      "filename": "won"
+    },
+    {
+      "word_id": "wd-0840",
+      "filename": "strong_feminine"
+    },
+    {
+      "word_id": "wd-0841",
+      "filename": "mild_feminine"
+    },
+    {
+      "word_id": "wd-0842",
+      "filename": "free_feminine"
+    },
+    {
+      "word_id": "wd-0843",
+      "filename": "central_feminine"
+    },
+    {
+      "word_id": "wd-0844",
+      "filename": "opening_hours"
+    },
+    {
+      "word_id": "wd-0845",
+      "filename": "important_feminine"
+    },
+    {
+      "word_id": "wd-0846",
+      "filename": "global_feminine"
     }
   ]
 }

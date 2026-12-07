@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Cierto **temps** **nuageux** cubre ese valle."
+  },
+  {
+    "sentence_number": 2,
+    "content": "Ese cielo **dégagé** deja **voir** muchas estrellas."
+  },
+  {
+    "sentence_number": 3,
+    "content": "Si **il fait** **chaud**, buscamos sombra."
+  },
+  {
+    "sentence_number": 4,
+    "content": "Ese mar sigue **froid**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "Durante diciembre **il neige** bastante."
+  },
+  {
+    "sentence_number": 6,
+    "content": "Los niños juegan bajo **la** **neige**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Ese **temps** **nuageux** preocupa."
+  },
+  {
+    "sentence_number": 8,
+    "content": "Durante marzo **il pleut** bastante."
+  },
+  {
+    "sentence_number": 9,
+    "content": "Ese **temps** **ensoleillé** alegra cualquier paseo."
+  },
+  {
+    "sentence_number": 10,
+    "content": "Afuera marca **dix** **degrés**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**Quand** **il neige**, cierro **bien** cada persiana."
+  },
+  {
+    "sentence_number": 12,
+    "content": "Ese **temps** cambia rápido durante abril."
+  },
+  {
+    "sentence_number": 13,
+    "content": "Ese **jour** **nuageux** parece triste."
+  },
+  {
+    "sentence_number": 14,
+    "content": "Ese **temps** **pluvieux** cancela muchos paseos."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Cierta **neige** fresca cayó anoche."
+  },
+  {
+    "sentence_number": 16,
+    "content": "Arriba, sobre ese pico, **il neige** siempre."
+  },
+  {
+    "sentence_number": 17,
+    "content": "Ese **soleil** calienta bastante."
+  },
+  {
+    "sentence_number": 18,
+    "content": "Ese otoño fue muy **pluvieux**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "Esa **pluie** intensa duró horas."
+  },
+  {
+    "sentence_number": 20,
+    "content": "Cada **nuage** pasa rápido."
+  },
+  {
+    "sentence_number": 21,
+    "content": "Ese **dimanche** fue **ensoleillé**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Cierto **jour** **ensoleillé**, fuimos al río."
+  },
+  {
+    "sentence_number": 23,
+    "content": "Ese **nuage** gris anuncia **pluie**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "Cierto **jour** **venteux** voló **mon** **chapeau**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "Siempre miro **la** **météo** temprano."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Cierto **vent** **froid** sopla desde ayer."
+  },
+  {
+    "sentence_number": 27,
+    "content": "Ese cielo **dégagé** promete buen paseo."
+  },
+  {
+    "sentence_number": 28,
+    "content": "Ese lago parece **froid**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "Ese horno sigue **chaud**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "Ese **nuage** oscuro trae **la** **pluie**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "Ese **soleil** asoma temprano."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Cierto cerro **venteux** asusta ciclistas."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Ayer marcó treinta **degrés**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "Esa **météo** anuncia **pluie** para **le** **samedi**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Cierto mes **pluvieux** arruinó varias cosechas."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Ese **jour** **pluvieux** pide paraguas."
+  },
+  {
+    "sentence_number": 37,
+    "content": "Cierto **nuage** enorme cubre ese pueblo."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**Il fait** **dix** **degrés** afuera."
+  },
+  {
+    "sentence_number": 39,
+    "content": "Ayer marcó quince **degrés**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "Ese té sigue **chaud**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Esa **météo** acierta casi siempre."
+  },
+  {
+    "sentence_number": 42,
+    "content": "Esa **chaleur** sube cada verano."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**La** **météo** promete **soleil**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "Ese **soleil** ilumina cada **nuage**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Esa **chaleur** pesada impide **dormir**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "Cierta **neige** blanda cubre ese techo."
+  },
+  {
+    "sentence_number": 47,
+    "content": "Ese invierno **pluvieux** llenó cada río."
+  },
+  {
+    "sentence_number": 48,
+    "content": "Ese canal muestra **la** **météo** temprano."
+  },
+  {
+    "sentence_number": 49,
+    "content": "**Il fait** **chaud** adentro."
+  },
+  {
+    "sentence_number": 50,
+    "content": "Ese **jour** **dégagé** trae buen ánimo."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**Quand** **il pleut**, leo novelas."
+  },
+  {
+    "sentence_number": 52,
+    "content": "Ese **froid** seco agrieta cada labio."
+  },
+  {
+    "sentence_number": 53,
+    "content": "Ese **café** **est** muy **chaud**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**Il fait** quince **degrés** afuera."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Durante febrero **il fait** **froid**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "Cuarenta **degrés** parecen demasiado."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Ese termómetro marca veinte **degrés**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "Cierto **temps** raro sorprende **aujourd'hui**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "Siento **la** **chaleur** durante cada verano."
+  },
+  {
+    "sentence_number": 60,
+    "content": "Ese **vent** fuerte mueve los árboles."
+  },
+  {
+    "sentence_number": 61,
+    "content": "Bajo **la** **pluie**, caminamos rápido."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Esta **pluie** moja varias calles."
+  },
+  {
+    "sentence_number": 63,
+    "content": "Cierto cielo **nuageux** anuncia tormenta."
+  },
+  {
+    "sentence_number": 64,
+    "content": "Afuera **il pleut** fuerte."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Cierto **temps** **dégagé** favorece vuelos."
+  },
+  {
+    "sentence_number": 66,
+    "content": "Esa **chaleur** fuerte aparece durante julio."
+  },
+  {
+    "sentence_number": 67,
+    "content": "Otra vez **il pleut**; ¡vaya fastidio!"
+  },
+  {
+    "sentence_number": 68,
+    "content": "Ese suelo sigue **chaud**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**Quand** **il neige**, ese **parc** luce blanco."
+  },
+  {
+    "sentence_number": 70,
+    "content": "Cierto puerto **venteux** atrae surfistas."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Ese cielo **nuageux** oculta **le** **soleil**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Ese **vent** **froid** congela mis manos."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Ese horizonte **dégagé** brilla temprano."
+  },
+  {
+    "sentence_number": 74,
+    "content": "Ese **vent** cambia cada rato."
+  },
+  {
+    "sentence_number": 75,
+    "content": "Cierto **vent** helado sopla afuera."
+  },
+  {
+    "sentence_number": 76,
+    "content": "Según **la** **météo**, **demain** **il pleut**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "Esa **chaleur** seca molesta bastante."
+  },
+  {
+    "sentence_number": 78,
+    "content": "Esa **neige** derretida moja cada bota."
+  },
+  {
+    "sentence_number": 79,
+    "content": "Durante enero **il neige** casi siempre."
+  },
+  {
+    "sentence_number": 80,
+    "content": "Ese **froid** intenso duró varios días."
+  },
+  {
+    "sentence_number": 81,
+    "content": "Cierto **vent** suave alivia **la** **chaleur**."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Ese **nuage** gris tapa **le** **soleil**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "Ese litoral **venteux** atrae veleros."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**Il fait** **froid** afuera."
+  },
+  {
+    "sentence_number": 85,
+    "content": "Esta **neige** cubre cada montaña."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**Demain** **il neige**, según **la** **météo**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "Durante agosto **il fait** **chaud**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**Il pleut** desde ayer."
+  },
+  {
+    "sentence_number": 89,
+    "content": "Ese **temps** **venteux** despeina cualquier peinado."
+  },
+  {
+    "sentence_number": 90,
+    "content": "Ese balcón **ensoleillé** luce precioso."
+  },
+  {
+    "sentence_number": 91,
+    "content": "Cierta **pluie** fina cae desde temprano."
+  },
+  {
+    "sentence_number": 92,
+    "content": "Ese **jour** **ensoleillé** pedía helado."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Si **il pleut**, cancelamos ese partido."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Ese **soleil** brilla fuerte sobre esta playa."
+  },
+  {
+    "sentence_number": 95,
+    "content": "Ese **soleil** fuerte quema bastante."
+  },
+  {
+    "sentence_number": 96,
+    "content": "Ese **nuage** blanco parece algodón."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**Aujourd'hui** **il fait** **froid**, así que llevo abrigo."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Si **il neige**, cerramos ese colegio."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**La** **chaleur** cansa bastante."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Cierto valle **ensoleillé** produce vino."
+  }
+]

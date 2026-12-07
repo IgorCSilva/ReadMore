@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Paulo dormiu **조금** ontem."
+  },
+  {
+    "sentence_number": 2,
+    "content": "Ana prepara **음식** caseira para os vizinhos."
+  },
+  {
+    "sentence_number": 3,
+    "content": "Lucas bebe **조금** de **우유**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "Esse **빵** integral custa caro."
+  },
+  {
+    "sentence_number": 5,
+    "content": "Feira vende **과일** barata aos sábados."
+  },
+  {
+    "sentence_number": 6,
+    "content": "Prefiro **채소** cozida."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Sofia **안** comeu **아무것도** hoje."
+  },
+  {
+    "sentence_number": 8,
+    "content": "Qual **음료** prefere, Ana?"
+  },
+  {
+    "sentence_number": 9,
+    "content": "Crianças costumam **좋아하다** de doces."
+  },
+  {
+    "sentence_number": 10,
+    "content": "Sofia prefere **우유** quente antes de **자다**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "Lucas adora **고기** grelhada."
+  },
+  {
+    "sentence_number": 12,
+    "content": "Faltou **계란** para o bolo."
+  },
+  {
+    "sentence_number": 13,
+    "content": "Gosto **많이** desse bolo."
+  },
+  {
+    "sentence_number": 14,
+    "content": "Ana cozinhou **밥** demais hoje."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Vovó serve **고기** **하고** **채소** aos domingos."
+  },
+  {
+    "sentence_number": 16,
+    "content": "Ana fala **조금** durante reuniões."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**아무것도** sobrou da festa."
+  },
+  {
+    "sentence_number": 18,
+    "content": "Lucas leva **사과** para o lanche."
+  },
+  {
+    "sentence_number": 19,
+    "content": "O médico mandou **먹다** **덜** doce."
+  },
+  {
+    "sentence_number": 20,
+    "content": "Essa **음료** gelada custa três reais."
+  },
+  {
+    "sentence_number": 21,
+    "content": "Pedro **안** bebe **아무것도** antes do exame."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Crianças precisam **마시다** **우유**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "Hora de **먹다**, crianças!"
+  },
+  {
+    "sentence_number": 24,
+    "content": "Paulo **안** come **고기**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "Lucas **안** bebe **우유**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Hoje **원해요** **음식** leve."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**원해요** **더** **밥**, por favor."
+  },
+  {
+    "sentence_number": 28,
+    "content": "Sofia quer **먹다** pizza."
+  },
+  {
+    "sentence_number": 29,
+    "content": "Ana prefere **물** natural."
+  },
+  {
+    "sentence_number": 30,
+    "content": "Ana frita **계란** cedinho."
+  },
+  {
+    "sentence_number": 31,
+    "content": "Vovó prepara **콩** delicioso."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Marta bebe **덜** **커피** desde março."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Pedro gosta **많이** de **빵**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "Lucas adora **밥** **하고** **콩**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Brasileiros comem **밥** quase diariamente."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Sofia corta **사과** para o neto."
+  },
+  {
+    "sentence_number": 37,
+    "content": "Gosto de **마시다** **우유** gelado."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**원해요** **커피**, por favor."
+  },
+  {
+    "sentence_number": 39,
+    "content": "Pedro adora **음식** apimentada; prefiro **음식** leve."
+  },
+  {
+    "sentence_number": 40,
+    "content": "Torta de **사과** ficou deliciosa."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Ana **안** come **아무것도** de manhã."
+  },
+  {
+    "sentence_number": 42,
+    "content": "Prefiro **과일** madura."
+  },
+  {
+    "sentence_number": 43,
+    "content": "Pedro coloca **우유** gelado sobre o cereal."
+  },
+  {
+    "sentence_number": 44,
+    "content": "Difícil **좋아하다** de jiló."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Paulo adora **먹다** fora."
+  },
+  {
+    "sentence_number": 46,
+    "content": "Odeio **커피** frio."
+  },
+  {
+    "sentence_number": 47,
+    "content": "Impossível **좋아하다** de **커피** frio."
+  },
+  {
+    "sentence_number": 48,
+    "content": "Prefiro **계란** mexido."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Prato feito traz **밥**, **콩** **하고** salada."
+  },
+  {
+    "sentence_number": 50,
+    "content": "Garçom, traga outra **음료**, por favor."
+  },
+  {
+    "sentence_number": 51,
+    "content": "Prefiro suco **덜** doce."
+  },
+  {
+    "sentence_number": 52,
+    "content": "Prefiro **밥** integral."
+  },
+  {
+    "sentence_number": 53,
+    "content": "Pedro **안** gosta de **콩**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "Lucas **안** come **빵** branco."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Preciso **마시다** **물**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "Pedro lava **채소** antes do almoço."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Lucas toma **커피** forte cedinho."
+  },
+  {
+    "sentence_number": 58,
+    "content": "Sofia come **조금**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "Sofia **안** come **계란**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "Prefiro **음료** gelada quando faz calor."
+  },
+  {
+    "sentence_number": 61,
+    "content": "Prefiro **사과** verde."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Ana vai **좋아하다** desse bolo."
+  },
+  {
+    "sentence_number": 63,
+    "content": "Ontem comprei **계란**, **과일** **하고** **음료**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**원해요** **사과** vermelha."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Adoro **음식** japonesa."
+  },
+  {
+    "sentence_number": 66,
+    "content": "Crianças **안** gostam de **채소**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "Garçom, **원해요** **물** gelada."
+  },
+  {
+    "sentence_number": 68,
+    "content": "Ana come **과일** diariamente."
+  },
+  {
+    "sentence_number": 69,
+    "content": "Convém **마시다** **더** **물** quando faz calor."
+  },
+  {
+    "sentence_number": 70,
+    "content": "Paulo pediu **음료** quente."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Lucas come **많이**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Ana come **덜** **고기** agora."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Ana evita **마시다** **커피** antes de **자다**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**원해요** **빵** francês, por favor."
+  },
+  {
+    "sentence_number": 75,
+    "content": "Lucas quer **계란** cozido."
+  },
+  {
+    "sentence_number": 76,
+    "content": "Acabou o **우유**; preciso comprar outro litro."
+  },
+  {
+    "sentence_number": 77,
+    "content": "Essa **음식** cheira maravilhosamente."
+  },
+  {
+    "sentence_number": 78,
+    "content": "Hoje **안** comprei **아무것도**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "Pedro começou a **좋아하다** de peixe."
+  },
+  {
+    "sentence_number": 80,
+    "content": "Paulo bebe **물** gelada."
+  },
+  {
+    "sentence_number": 81,
+    "content": "Médico mandou **먹다** **더** **채소**."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Prefiro **고기** assada."
+  },
+  {
+    "sentence_number": 83,
+    "content": "Chove **많이** durante janeiro."
+  },
+  {
+    "sentence_number": 84,
+    "content": "Pedro **안** gosta de **과일** ácida."
+  },
+  {
+    "sentence_number": 85,
+    "content": "Marta compra **고기** fresca toda sexta."
+  },
+  {
+    "sentence_number": 86,
+    "content": "Sofia carrega garrafa de **물** para o trabalho."
+  },
+  {
+    "sentence_number": 87,
+    "content": "Pedro prefere **커피** amargo."
+  },
+  {
+    "sentence_number": 88,
+    "content": "Pedro desperdiça **덜** **음식** agora."
+  },
+  {
+    "sentence_number": 89,
+    "content": "Lucas quer **더** sobremesa."
+  },
+  {
+    "sentence_number": 90,
+    "content": "Compro **빵** fresquinho toda manhã."
+  },
+  {
+    "sentence_number": 91,
+    "content": "Médicos recomendam **먹다** **더** **과일**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "Prefiro **음식** simples."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Ana planta **채소** orgânica."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Lucas **안** quer **아무것도**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "Todo mundo vai **좋아하다** dessa torta."
+  },
+  {
+    "sentence_number": 96,
+    "content": "Sofia estudou **많이** ontem."
+  },
+  {
+    "sentence_number": 97,
+    "content": "Sofia come **조금** de **콩**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Amanhã Pedro sai **더** cedo."
+  },
+  {
+    "sentence_number": 99,
+    "content": "Ana adora **빵** quentinho."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Lucas prefere **마시다** chá."
+  }
+]

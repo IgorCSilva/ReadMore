@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "**Un** **groupe** **mondial** **arrive** **à** **l'****aéroport**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**La** **température** **mondiale** sube."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**Le** **groupe** **perd** **sa** **guitare**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**Tout** **se** **passe** **bien** **à** **l'****hôpital**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**Le** **football** **mondial** **a** **une** **nouvelle** **étoile**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**Un** **événement** **mondial** **dans** **le** **centre**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**Le** **titre** **annonce** **un** **orage** **fort**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "**La** **vieille** **gare** **ferme** : **une** **nouvelle** **triste**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "**Bonne** **nouvelle** : **la** **bibliothèque** **ouvre** **demain**."
+  },
+  {
+    "sentence_number": 10,
+    "content": "**La** **voisine** **gagne** **un** **voyage** **à** **la** **plage**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**Le** **pays** **confirme** **un** **nouveau** **festival** **mondial**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**Le** **problème** **n'****est** **pas** **grave**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**Le** **Mexique** **gagne** **à** **la** **maison**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**Dernière minute** : **la** **police** **confirme** **la** **nouvelle**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "**Une** **nouvelle** **mondiale** **à** **la** **télévision**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**Le** **titre** dice : **l'****Espagne** **gagne**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**Le** **Mexique** **confirme** **le** **festival** **de** **samedi**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**Le** **Mexique** **annonce** **une** **réunion** **mondiale**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "**Grave** **problème** **à** **l'****aéroport** : **le** **vol** **est** **annulé**."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**Le** **Japon** **gagne** **un** **prix** **mondial**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**Mon** **fils** **perd** **son** **téléphone**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "**Mon** **téléphone** recibe **un** **message** **de** **dernière minute**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**L'****alerte** **est** **grave** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**La** **réunion** **importante** **se** **passe** **le soir**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**Un** **problème** **mondial**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Mala **nouvelle** : **le** **concert** **est** **annulé**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**Le** **groupe** **gagne** **un** **prix** **important**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**Le** **groupe** **confirme** **le** **concert** **de** **samedi**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**Mon** **père** **lit** **la** **nouvelle** **le matin**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**L'****hôpital** **informe** **la** **famille**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "**Dernière minute** : **il neige** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "**La** **fête** **mondiale** **de** **la** **musique** **commence** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "**Une** **information** **importante** para **la** **famille**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Il** **perd** **son** **passeport** **à** **l'****aéroport**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Ese **titre** parece muy **important**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**Le** **centre** **informe** **la** **communauté**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**Notre** **voisin** **annonce** **une** **bonne** **nouvelle**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**Le** **conducteur** **informe** **le** **passager**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**Le** **titre** **est** muy corto."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**L'****Espagne** **gagne** **et** **le** **Japon** **perd**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**Notre** **école** **gagne** **un** **prix**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**Information** **de** **dernière minute** : **l'****école** **ferme** **demain**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**Le** **bureau** **informe** **le** **public**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**La** **météo** **annonce** **de** **la** **neige** **demain**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**Il** **se** **passe** algo **important** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**La** **météo** **informe** : **il pleut** **demain**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**Un** **événement** **important** **dans** **le** **centre**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**Qui** **gagne** **aujourd'hui** ?"
+  },
+  {
+    "sentence_number": 49,
+    "content": "**L'****école** **annonce** **une** **réunion** **importante**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**L'****aéroport** **confirme** **le** **vol**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**La** **météo** **confirme** **un** **orage** **fort**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**Dernière minute** : **l'****aéroport** **est** **fermé**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "**Rien** **ne** **se** **passe** **à** **l'****école** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**La** **police** **annonce** **une** **alerte** **mondiale**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**Le** **festival** **annonce** **un** **concert** **gratuit**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**Mon** **oncle** **perd** **son** **billet** **de** **train**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**Mon** **chien** **perd** **sa** **balle** **dans** **le** **parc**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**La** **communauté** **annonce** **une** **fête** **dans** **le** **parc**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**La** **banque** **informe** **que** **le** **bureau** **ouvre** **demain**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "**Nouvelle** **de** **dernière minute** : **le** **vol** **est** **retardé**."
+  },
+  {
+    "sentence_number": 61,
+    "content": "**Dernière minute** : **une** **alerte** **mondiale**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "**L'****Espagne** **perd**, **mais** **le** **public** **est** **heureux**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**Une** **bonne** **nouvelle** para **la** **communauté**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**Ma** **mère** **lit** **une** **nouvelle** **importante**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "**Mon** **frère** **lit** **le** **titre** **et** sonríe."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**Un** **message** **important** **de** **l'****école**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**La** **nouvelle** **est** **importante**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**Le** **groupe** **annonce** **un** **nouveau** **concert**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**Une** **réunion** **importante** **demain**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**La** **foire** **se** **passe** **dans** **le** **centre** **samedi**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**Aujourd'hui**, **le** **titre** habla **de** **la** **neige**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "**Le** **concert** **mondial** **est** **gratuit**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**Le** **titre** **de** **la** **nouvelle** **est** **important**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**Le** **Japon** **perd** **à** **la** **maison**."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**La** **bibliothèque** **informe** : **l'****entrée** **est** **gratuite**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**Le** **concert** **se** **passe** **bien**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**La** **police** **confirme** **la** **nouvelle**."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**Il** **se** **passe** algo **nouveau** **dans** **la** **communauté**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**Aujourd'hui**, **le** **titre** **est** **une** **bonne** **nouvelle**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**La** **nouvelle** **est** **grave**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "**L'****événement** **se** **passe** **dans** **le** **parc**."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**La** **gare** **annonce** **un** **train** **retardé**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**L'****enfant** **gagne** **un** **cadeau**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**Un** **événement** **important** **commence** **maintenant**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**Le** **Japon** **perd**, **mais** **le** **Mexique** **gagne**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**La** **police** **informe** **que** **la** **rue** **est** **fermée**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "**La** **réunion** **se** **passe** **dans** **la** **bibliothèque**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**La** **nouvelle** **est** **à** **la** **télévision** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**L'****aéroport** **annonce** **un** **vol** **annulé**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**La** **date** **est** **importante**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**L'****hôpital** **confirme** **une** **nouvelle** **grave**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**Mon** **frère** siempre **gagne**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**La** **banque** **confirme** **le** **paiement**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "**L'****hôtel** **confirme** **la** **réservation**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**Dernière minute** : **le** **Mexique** **gagne**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**Le** **football** **est** **important** **dans** **mon** **pays**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**Le** **festival** **se** **passe** **à** **la** **plage**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**Un** **problème** **grave** **à** **la** **gare**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**L'****école** **confirme** **la** **réunion** **de** **jeudi**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**La** **police** **informe** : **la** **rue** **est** **ouverte**."
+  }
+]

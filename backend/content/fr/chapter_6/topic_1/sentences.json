@@ -1,0 +1,569 @@
+[
+  {
+    "id": "fr-sent-1513",
+    "sentence": "Le temps est nuageux aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0020",
+      "fr-wd-0522",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1514",
+    "sentence": "Le temps change vite en avril.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0240"
+    ]
+  },
+  {
+    "id": "fr-sent-1515",
+    "sentence": "Demain, le temps est pluvieux.",
+    "word_ids": [
+      "fr-wd-0152",
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0020",
+      "fr-wd-0523"
+    ]
+  },
+  {
+    "id": "fr-sent-1516",
+    "sentence": "Le soleil est très chaud.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0511",
+      "fr-wd-0020",
+      "fr-wd-0517"
+    ]
+  },
+  {
+    "id": "fr-sent-1517",
+    "sentence": "Il y a un grand soleil aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0077",
+      "fr-wd-0075",
+      "fr-wd-0234",
+      "fr-wd-0511",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1518",
+    "sentence": "Tu aimes le soleil en été.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0030",
+      "fr-wd-0511"
+    ]
+  },
+  {
+    "id": "fr-sent-1519",
+    "sentence": "La pluie tombe sur la maison.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0512",
+      "fr-wd-0031",
+      "fr-wd-0060"
+    ]
+  },
+  {
+    "id": "fr-sent-1520",
+    "sentence": "Je n'aime pas la pluie.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0130",
+      "fr-wd-0031",
+      "fr-wd-0512"
+    ]
+  },
+  {
+    "id": "fr-sent-1521",
+    "sentence": "Tu marches sous la pluie avec ton ami.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0031",
+      "fr-wd-0512",
+      "fr-wd-0058",
+      "fr-wd-0206"
+    ]
+  },
+  {
+    "id": "fr-sent-1522",
+    "sentence": "Le vent est froid ce soir.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0513",
+      "fr-wd-0020",
+      "fr-wd-0518",
+      "fr-wd-0090"
+    ]
+  },
+  {
+    "id": "fr-sent-1523",
+    "sentence": "Il y a beaucoup de vent dans la rue.",
+    "word_ids": [
+      "fr-wd-0077",
+      "fr-wd-0132",
+      "fr-wd-0025",
+      "fr-wd-0513",
+      "fr-wd-0080",
+      "fr-wd-0031",
+      "fr-wd-0251"
+    ]
+  },
+  {
+    "id": "fr-sent-1524",
+    "sentence": "Le vent ouvre la fenêtre.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0513",
+      "fr-wd-0031",
+      "fr-wd-0066"
+    ]
+  },
+  {
+    "id": "fr-sent-1525",
+    "sentence": "La neige est blanche.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0514",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1526",
+    "sentence": "Les enfants aiment la neige.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0514"
+    ]
+  },
+  {
+    "id": "fr-sent-1527",
+    "sentence": "Tu regardes la neige par la fenêtre.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0031",
+      "fr-wd-0514",
+      "fr-wd-0259",
+      "fr-wd-0031",
+      "fr-wd-0066"
+    ]
+  },
+  {
+    "id": "fr-sent-1528",
+    "sentence": "Il y a un nuage gris dans le ciel.",
+    "word_ids": [
+      "fr-wd-0077",
+      "fr-wd-0075",
+      "fr-wd-0515",
+      "fr-wd-0080",
+      "fr-wd-0030"
+    ]
+  },
+  {
+    "id": "fr-sent-1529",
+    "sentence": "Le nuage cache le soleil.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0515",
+      "fr-wd-0030",
+      "fr-wd-0511"
+    ]
+  },
+  {
+    "id": "fr-sent-1530",
+    "sentence": "Tu vois un petit nuage blanc.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0075",
+      "fr-wd-0232",
+      "fr-wd-0515"
+    ]
+  },
+  {
+    "id": "fr-sent-1531",
+    "sentence": "La chaleur est forte en été.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0516",
+      "fr-wd-0020"
+    ]
+  },
+  {
+    "id": "fr-sent-1532",
+    "sentence": "Je n'aime pas la chaleur.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0130",
+      "fr-wd-0031",
+      "fr-wd-0516"
+    ]
+  },
+  {
+    "id": "fr-sent-1533",
+    "sentence": "Avec cette chaleur, tu bois beaucoup d'eau.",
+    "word_ids": [
+      "fr-wd-0058",
+      "fr-wd-0516",
+      "fr-wd-0015",
+      "fr-wd-0132",
+      "fr-wd-0114"
+    ]
+  },
+  {
+    "id": "fr-sent-1534",
+    "sentence": "Il fait chaud aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0526",
+      "fr-wd-0517",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1535",
+    "sentence": "Mon café est très chaud.",
+    "word_ids": [
+      "fr-wd-0022",
+      "fr-wd-0115",
+      "fr-wd-0020",
+      "fr-wd-0517"
+    ]
+  },
+  {
+    "id": "fr-sent-1536",
+    "sentence": "Tu aimes le temps chaud.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0517"
+    ]
+  },
+  {
+    "id": "fr-sent-1537",
+    "sentence": "Il fait froid le matin.",
+    "word_ids": [
+      "fr-wd-0526",
+      "fr-wd-0518",
+      "fr-wd-0176"
+    ]
+  },
+  {
+    "id": "fr-sent-1538",
+    "sentence": "Le vent est très froid.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0513",
+      "fr-wd-0020",
+      "fr-wd-0518"
+    ]
+  },
+  {
+    "id": "fr-sent-1539",
+    "sentence": "Tu as froid sans ta veste.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0518",
+      "fr-wd-0059",
+      "fr-wd-0391"
+    ]
+  },
+  {
+    "id": "fr-sent-1540",
+    "sentence": "Selon la météo, il pleut demain.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0519",
+      "fr-wd-0527",
+      "fr-wd-0152"
+    ]
+  },
+  {
+    "id": "fr-sent-1541",
+    "sentence": "Je regarde la météo le soir.",
+    "word_ids": [
+      "fr-wd-0018",
+      "fr-wd-0031",
+      "fr-wd-0519",
+      "fr-wd-0178"
+    ]
+  },
+  {
+    "id": "fr-sent-1542",
+    "sentence": "Tu écoutes la météo à la radio.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0031",
+      "fr-wd-0519",
+      "fr-wd-0258",
+      "fr-wd-0031"
+    ]
+  },
+  {
+    "id": "fr-sent-1543",
+    "sentence": "Il fait vingt degrés aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0526",
+      "fr-wd-0520",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1544",
+    "sentence": "Demain, il fait dix degrés.",
+    "word_ids": [
+      "fr-wd-0152",
+      "fr-wd-0526",
+      "fr-wd-0147",
+      "fr-wd-0520"
+    ]
+  },
+  {
+    "id": "fr-sent-1545",
+    "sentence": "La météo annonce trente degrés.",
+    "word_ids": [
+      "fr-wd-0031",
+      "fr-wd-0519",
+      "fr-wd-0520"
+    ]
+  },
+  {
+    "id": "fr-sent-1546",
+    "sentence": "Le temps est ensoleillé aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0020",
+      "fr-wd-0521",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1547",
+    "sentence": "C'est un jour ensoleillé.",
+    "word_ids": [
+      "fr-wd-0020",
+      "fr-wd-0185",
+      "fr-wd-0521"
+    ]
+  },
+  {
+    "id": "fr-sent-1548",
+    "sentence": "Le samedi est ensoleillé.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0161",
+      "fr-wd-0020",
+      "fr-wd-0521"
+    ]
+  },
+  {
+    "id": "fr-sent-1549",
+    "sentence": "Le ciel est nuageux ce matin.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0020",
+      "fr-wd-0522",
+      "fr-wd-0083"
+    ]
+  },
+  {
+    "id": "fr-sent-1550",
+    "sentence": "Demain, le temps est nuageux.",
+    "word_ids": [
+      "fr-wd-0152",
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0020",
+      "fr-wd-0522"
+    ]
+  },
+  {
+    "id": "fr-sent-1551",
+    "sentence": "Tu n'aimes pas le temps nuageux.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0130",
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0522"
+    ]
+  },
+  {
+    "id": "fr-sent-1552",
+    "sentence": "Le jour est pluvieux.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0007",
+      "fr-wd-0020",
+      "fr-wd-0523"
+    ]
+  },
+  {
+    "id": "fr-sent-1553",
+    "sentence": "Novembre est un mois pluvieux.",
+    "word_ids": [
+      "fr-wd-0020",
+      "fr-wd-0075",
+      "fr-wd-0523"
+    ]
+  },
+  {
+    "id": "fr-sent-1554",
+    "sentence": "Tu restes à la maison quand le temps est pluvieux.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0258",
+      "fr-wd-0031",
+      "fr-wd-0060",
+      "fr-wd-0184",
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0020",
+      "fr-wd-0523"
+    ]
+  },
+  {
+    "id": "fr-sent-1555",
+    "sentence": "Le temps est venteux aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0020",
+      "fr-wd-0524",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1556",
+    "sentence": "C'est un jour venteux.",
+    "word_ids": [
+      "fr-wd-0020",
+      "fr-wd-0185",
+      "fr-wd-0524"
+    ]
+  },
+  {
+    "id": "fr-sent-1557",
+    "sentence": "Tu n'aimes pas le temps venteux.",
+    "word_ids": [
+      "fr-wd-0015",
+      "fr-wd-0130",
+      "fr-wd-0030",
+      "fr-wd-0510",
+      "fr-wd-0524"
+    ]
+  },
+  {
+    "id": "fr-sent-1558",
+    "sentence": "Le ciel est dégagé ce soir.",
+    "word_ids": [
+      "fr-wd-0030",
+      "fr-wd-0020",
+      "fr-wd-0525",
+      "fr-wd-0090"
+    ]
+  },
+  {
+    "id": "fr-sent-1559",
+    "sentence": "Demain, le ciel est dégagé.",
+    "word_ids": [
+      "fr-wd-0152",
+      "fr-wd-0030",
+      "fr-wd-0020",
+      "fr-wd-0525"
+    ]
+  },
+  {
+    "id": "fr-sent-1560",
+    "sentence": "Avec un ciel dégagé, tu vois la lune.",
+    "word_ids": [
+      "fr-wd-0058",
+      "fr-wd-0075",
+      "fr-wd-0525",
+      "fr-wd-0015",
+      "fr-wd-0031"
+    ]
+  },
+  {
+    "id": "fr-sent-1561",
+    "sentence": "Il fait très froid en hiver.",
+    "word_ids": [
+      "fr-wd-0526",
+      "fr-wd-0518"
+    ]
+  },
+  {
+    "id": "fr-sent-1562",
+    "sentence": "Aujourd'hui, il fait vingt degrés.",
+    "word_ids": [
+      "fr-wd-0151",
+      "fr-wd-0526",
+      "fr-wd-0520"
+    ]
+  },
+  {
+    "id": "fr-sent-1563",
+    "sentence": "En juillet, il fait très chaud.",
+    "word_ids": [
+      "fr-wd-0526",
+      "fr-wd-0517"
+    ]
+  },
+  {
+    "id": "fr-sent-1564",
+    "sentence": "Il pleut aujourd'hui.",
+    "word_ids": [
+      "fr-wd-0527",
+      "fr-wd-0151"
+    ]
+  },
+  {
+    "id": "fr-sent-1565",
+    "sentence": "Quand il pleut, je reste à la maison.",
+    "word_ids": [
+      "fr-wd-0184",
+      "fr-wd-0527",
+      "fr-wd-0018",
+      "fr-wd-0258",
+      "fr-wd-0031",
+      "fr-wd-0060"
+    ]
+  },
+  {
+    "id": "fr-sent-1566",
+    "sentence": "Il pleut beaucoup en automne.",
+    "word_ids": [
+      "fr-wd-0527",
+      "fr-wd-0132"
+    ]
+  },
+  {
+    "id": "fr-sent-1567",
+    "sentence": "Il neige en hiver.",
+    "word_ids": [
+      "fr-wd-0528"
+    ]
+  },
+  {
+    "id": "fr-sent-1568",
+    "sentence": "Quand il neige, les enfants jouent dehors.",
+    "word_ids": [
+      "fr-wd-0184",
+      "fr-wd-0528"
+    ]
+  },
+  {
+    "id": "fr-sent-1569",
+    "sentence": "Il neige sur la montagne.",
+    "word_ids": [
+      "fr-wd-0528",
+      "fr-wd-0031"
+    ]
+  }
+]

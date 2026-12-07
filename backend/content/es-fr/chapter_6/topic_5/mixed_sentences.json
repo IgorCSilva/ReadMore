@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Cierta **obscurité** desaparece pronto."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**Le** **soleil** **apparaît** **quand** **le jour se lève**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**La** **Terre** **est** **une** **planète**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**La** **lune** **brille** **dans** **le** **ciel**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**Le** **ciel** **clair** parece enorme."
+  },
+  {
+    "sentence_number": 6,
+    "content": "Aquel **jour** parece **clair**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**Aujourd'hui**, **le** **ciel** **est** **clair**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "**La** **mer** **est** **sombre** **le soir**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "**Le** **soleil** **est** **une** **étoile**."
+  },
+  {
+    "sentence_number": 10,
+    "content": "Esa **lune** parece redonda."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**La nuit tombe** **et** **une** **étoile** **apparaît**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**Quand** **la nuit tombe**, **la** **lune** **apparaît**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**Le** **ciel** **est** **noir** **à** **minuit**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "Esa **étoile** parece muy lejana."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Aquella **étoile** parece **bleue**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**La nuit tombe** sobre **la** **mer**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**La** **lune** **apparaît** **le soir**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "Ese **ciel** parece tranquilo."
+  },
+  {
+    "sentence_number": 19,
+    "content": "Ese reloj marca **minuit**."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**Une** **étoile** **brille** sobre **la** **maison**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**La nuit tombe** **et** **l'****obscurité** **commence**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "**Le jour se lève** despacio."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**Le** **ciel** **est** **sombre** **le soir**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "Esa **obscurité** parece **noire**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**La nuit tombe** despacio."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**La** **fête** **finit** **à** **minuit**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**Le** **soleil** **brille** **et** **le** **ciel** **est** **clair**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**Une** **planète** **apparaît** **le soir**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**Le jour se lève** **et** **la** **lune** desaparece."
+  },
+  {
+    "sentence_number": 30,
+    "content": "Esa niña observa **la** **lune**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "**Le jour se lève** sobre **la** **plage**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Cierta **étoile** **apparaît** **à** **minuit**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Cada **planète** gira alrededor **d'****une** **étoile**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Il y a** **une** **planète** **près** **de** **la** **lune**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Esa **obscurité** parece profunda."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**Une** **petite** **étoile** **brille**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**La nuit tombe** sobre **la** **forêt**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "Cierta **planète** queda muy **loin**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**L'****obscurité** **finit** **quand** **le jour se lève**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**Il** **rentre** **à** **minuit**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Aquella **planète** parece **rouge**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**Le** **soleil** **apparaît** **le matin**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "Aquel niño dibuja **une** **planète**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**Le jour se lève** sobre **la** **mer**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Cierta **lumière** **apparaît** **dans** **l'****obscurité**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**Le** **ciel** **est** **clair** **le matin**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**La** **lune** **est** **petite** **et** **jaune**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**Il y a** **une** **étoile** **dans** **le** **ciel**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Esa **étoile** **brille** **beaucoup**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**Le** **ciel** **sombre** parece infinito."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**L'****obscurité** llena **la** **forêt**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**La** **forêt** **est** **sombre**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "**La nuit tombe** sobre **la** **plage**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "Durante **l'****hiver**, **la nuit tombe** muy rápido."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**À** **minuit**, **le** **ciel** **est** **sombre**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**Le** **train** **arrive** **à** **minuit**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Aquel **nuage** parece **sombre**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**Le jour se lève** muy temprano."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**Le** **ciel** **est** **clair** **et** **bleu**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "**La** **planète** **est** **grande**."
+  },
+  {
+    "sentence_number": 61,
+    "content": "Aquella **planète** sigue invisible."
+  },
+  {
+    "sentence_number": 62,
+    "content": "**Le jour se lève** **et** **le** **ciel** **est** **clair**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**L'****obscurité** cubre **la** **terre**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "Esa **lune** parece **jaune**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Esa **obscurité** cubre **le** **jardin**."
+  },
+  {
+    "sentence_number": 66,
+    "content": "Cada **planète** parece **différente**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**La** **lune** **brille** sobre **la** **rivière**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**Le** **soleil** **brille** **le matin**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "Cada **étoile** **brille** **dans** **l'****obscurité**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**La** **lumière** **brille** **dans** **l'****obscurité**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**Il y a** **une** **lune** **dans** **le** **ciel** **sombre**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Cierta **étoile** **apparaît** **le soir**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**Quand** **la nuit tombe**, **il fait** **froid**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "Aquella **obscurité** asusta **le** **chat**."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**La nuit tombe** sobre **le** **parc**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "Ese **ciel** **sombre** anuncia **la** **pluie**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**La** **lune** ilumina **la** **mer**."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**Le** **nuage** **est** **sombre**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**À** **minuit**, **l'****obscurité** parece total."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**Un** **jour** **clair** **commence**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "**Une** **planète** **sombre** gira despacio."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Esa **planète** parece **petite**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**À** **minuit**, **tout** **est** **sombre**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**Quand** **le jour se lève**, **le** **ciel** **est** **clair**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**À** **minuit**, **la** **lune** **brille**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**Une** **grande** **planète** **brille** **dans** **le** **ciel**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "Durante **l'****été**, **le jour se lève** temprano."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**La** **lune** **apparaît** detrás **d'****un** **nuage**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**Une** **étoile** **apparaît** **dans** **le** **ciel**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**L'****étoile** **est** **petite**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**La** **nuit** **est** **sombre**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "Aquella **lune** parece enorme."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**À** **minuit**, **la** **fête** **commence**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "**Quand** **le jour se lève**, **l'****oiseau** canta."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**La** **planète** **brille** **beaucoup**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "Cierto astronauta observa **la** **planète**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "Ese **ciel** parece **clair**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Ese **jour** parece **clair** **et** **chaud**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "Ese **ciel** parece **bleu** **et** **clair**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**La** **lune** **brille** **beaucoup** **à** **minuit**."
+  }
+]
