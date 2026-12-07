@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Aos domingos, **우리** **가족****은** almoça na casa da **할머니**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**남편****하고** **아내****는** abriram uma loja juntos."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**그****는** sempre chega atrasado ao trabalho."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**할아버지****의** violão ainda funciona."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**제** **아버지****는** trabalha num hospital da cidade."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**모두** riram da piada do palhaço."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**어머니****는** prepara café forte antes das sete."
+  },
+  {
+    "sentence_number": 8,
+    "content": "Ana pediu ajuda ao **오빠** para consertar a bicicleta."
+  },
+  {
+    "sentence_number": 9,
+    "content": "Carlos comprou flores para a **아내** no aniversário."
+  },
+  {
+    "sentence_number": 10,
+    "content": "**당신****의** carro novo ficou lindo."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**이모** faz o melhor bolo de cenoura do bairro."
+  },
+  {
+    "sentence_number": 12,
+    "content": "A casa do **삼촌** fica ao lado da escola."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**남편****은** lava a louça depois do jantar."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**삼촌****은** mora numa fazenda perto de Goiânia."
+  },
+  {
+    "sentence_number": 15,
+    "content": "O **아들** mais velho do vizinho entrou na faculdade."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**제** **남동생****은** ainda dorme até as dez."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**우리** moramos no mesmo prédio há dez anos."
+  },
+  {
+    "sentence_number": 18,
+    "content": "Lucas viajou para Londres **가족** **없이**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "Joguei futebol ontem **형****하고** no parque."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**어머니****의** jardim tem rosas amarelas."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**언니****의** **남편****은** cozinha **잘**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Aquela menina de óculos? **제** **딸****이에요**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**아내****하고** caminho na praia aos sábados."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**우리** **어머니****는** fala três idiomas."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**오빠****하고** fomos ao show de rock."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**그녀****는** canta num coral da igreja."
+  },
+  {
+    "sentence_number": 27,
+    "content": "O retrato da **가족** fica na sala."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**형****이랑** **누나****는** moram em Busan."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**제** **사촌****은** estuda medicina em Recife."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**아버지****의** relógio parou de funcionar."
+  },
+  {
+    "sentence_number": 31,
+    "content": "Mariana saiu para dançar **언니** **없이**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Na foto do casamento, **그녀****는** **제** **아내****예요**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Os alunos **모두** trouxeram o livro de inglês."
+  },
+  {
+    "sentence_number": 34,
+    "content": "Os vizinhos **모두** vieram ajudar na mudança."
+  },
+  {
+    "sentence_number": 35,
+    "content": "**사촌****이랑** passei as férias na serra."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**그****는** trabalha numa padaria perto da estação."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**누나****는** dirige muito rápido na estrada."
+  },
+  {
+    "sentence_number": 38,
+    "content": "O **남편** da professora pilota aviões."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**우리** **가족****은** adora churrasco."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**그****의** **아들****은** joga basquete."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**그****의** **아내** trabalha num banco."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**이모****랑** **사촌****은** chegaram de Portugal ontem."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**가족****이랑** viajamos para Salvador em janeiro."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**아버지****는** lê jornal no café da manhã."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**딸****의** escola fica a duas quadras."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**이모****는** trabalha de enfermeira há anos."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**사촌****은** toca bateria numa banda."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**남동생****하고** assisti ao jogo pela televisão."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Rafael nunca sai **누나** **없이**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**그녀****의** **남편** cozinha muito **잘**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**여동생****의** gato dorme no sofá da sala."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**아버지****랑** **어머니****는** viajaram para o Chile em julho."
+  },
+  {
+    "sentence_number": 53,
+    "content": "Ela foi ao médico **어머니** **없이** pela primeira vez."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**딸****이랑** **아들****은** estudam na mesma escola."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Aquele rapaz alto? **그****는** **제** **형****이에요**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**남동생****의** cachorro late para qualquer pessoa."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Fui ao mercado **어머니****하고** pela manhã."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**여동생****하고** preparei bolo de chocolate."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**삼촌****의** sítio tem cavalos."
+  },
+  {
+    "sentence_number": 60,
+    "content": "Júlia emprestou o vestido azul da **언니** para a festa."
+  },
+  {
+    "sentence_number": 61,
+    "content": "**그녀****는** fala coreano fluentemente."
+  },
+  {
+    "sentence_number": 62,
+    "content": "**오빠****랑** **언니****는** brigam por qualquer coisa."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**남편****은** **아버지****하고** pesca aos domingos."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**그****하고** **그녀****는** casaram em maio."
+  },
+  {
+    "sentence_number": 65,
+    "content": "**형****은** trabalha de engenheiro em São Paulo."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**오빠****는** cozinha macarrão aos sábados."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**우리** vamos ao cinema amanhã."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**할머니****는** guarda a foto do **할아버지** na carteira."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**형****의** carro quebrou na estrada."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**오빠****의** quarto vive bagunçado."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**사촌****하고** jogamos videogame o domingo inteiro."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Ricardo bebe o café açúcar **없이**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Na formatura, os professores **모두** aplaudiram de pé."
+  },
+  {
+    "sentence_number": 74,
+    "content": "A casa da **할머니** cheira a canela."
+  },
+  {
+    "sentence_number": 75,
+    "content": "O **아들** da vizinha toca violão muito alto."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**그녀****의** **딸****은** estuda balé."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**여동생****은** ganhou uma bicicleta vermelha."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**할머니****는** faz kimchi para o inverno."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**언니****랑** dividimos o mesmo quarto."
+  },
+  {
+    "sentence_number": 80,
+    "content": "Assisti ao clássico no estádio **삼촌****하고**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "O bebê dormiu no colo da **이모**."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**아들****은** pediu celular novo de presente."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**아내****는** corre no parque às seis."
+  },
+  {
+    "sentence_number": 84,
+    "content": "**남동생****은** tem medo de escuro."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**누나****하고** fui à feira comprar frutas."
+  },
+  {
+    "sentence_number": 86,
+    "content": "Os convidados **모두** chegaram cedo à festa."
+  },
+  {
+    "sentence_number": 87,
+    "content": "**어머니****는** ensina matemática numa escola pública."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**제** **딸****은** adora desenhar gatos coloridos."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**가족****은** sempre vem em primeiro lugar."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**할머니****하고** **할아버지****는** moram no interior."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**이모****의** casa tem piscina."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**언니****는** mora sozinha num apartamento pequeno."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**우리** **할아버지****는** adora pescar no rio."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Ontem conversei por horas **당신****하고**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**남동생****이랑** **여동생****은** dormem no mesmo quarto."
+  },
+  {
+    "sentence_number": 96,
+    "content": "Ontem saí de casa guarda-chuva **없이**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "Aquele senhor de chapéu? **제** **삼촌****이에요**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Comprei uma boneca para **제** **여동생**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**할아버지****는** conta histórias antigas na varanda."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Pedro sempre liga para a **누나** quando precisa de conselho."
+  }
+]

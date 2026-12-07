@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "**La** **pluie** **forte** **continue** **demain**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**La** **température** **maximale** **est** **prévue** **l'après-midi**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**Un** **orage** **fort** **arrive** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "**Une** **alerte** **est** **prévue** **demain**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**L'****alerte** **orage** **continue** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "**Un** **vent** **léger** **est** **prévu** **samedi**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "**Il y a** **un** **orage** **et** **une** **pluie** **forte**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "**Il y a** **un** **vent** **léger** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "**Le** **vent** **fort** **continue** **demain**."
+  },
+  {
+    "sentence_number": 10,
+    "content": "**Mardi** **prochain**, **il y a** **un** **orage**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "**La** **prochaine** **annonce** **arrive** **demain**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "**La** **température** baja **la** **nuit**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**La** **chaleur** **est** **forte** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**La** **semaine** **prochaine**, **il** **va** **faire** **froid**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "**Le** **soleil** **brille** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "Cada **annonce** habla **de** **la** **météo**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "Aquella **région** parece muy fría."
+  },
+  {
+    "sentence_number": 18,
+    "content": "Aquella **côte** parece tranquila."
+  },
+  {
+    "sentence_number": 19,
+    "content": "**Samedi**, **le** **vent** **est** **fort**."
+  },
+  {
+    "sentence_number": 20,
+    "content": "**Dimanche**, **le** **vent** **est** **léger**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "**Un** **orage** **est** **prévu** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "**La** **température** **maximale** parece alta."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**La** **pluie** **légère** **continue**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**Une** **forte** **pluie** **tombe** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**Jeudi** **prochain**, **la** **température** **maximale** sube."
+  },
+  {
+    "sentence_number": 26,
+    "content": "**Une** **pluie** **légère** **tombe** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "**Alerte** **neige** **dans** **la** **région** **demain**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "Esa **alerte** parece seria."
+  },
+  {
+    "sentence_number": 29,
+    "content": "**Alerte** **pluie** **et** **vent** **fort**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**Il y a** **une** **alerte** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "**Une** **pluie** **légère** **est** **prévue** **le matin**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "**La** **côte** recibe **un** **orage** **fort**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "**La** **chaleur** **continue** toda **la** **semaine**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Le** **prochain** **orage** **arrive** **dimanche**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "**La** **semaine** **prochaine**, **la** **chaleur** **continue**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Esa **annonce** parece importante."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**L'****annonce** habla **de** **la** **neige**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "**Le** **froid** **continue** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**La** **température** sube **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**Il y a** **une** **annonce** **de** **la** **météo** **le soir**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**La** **neige** **continue** **la** **nuit**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "**Un** **orage** **est** **prévu** **dimanche** **prochain**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "**Le** **brouillard** cubre **la** **côte** **le matin**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**Alerte** **chaleur** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**Lundi** **prochain**, **il neige** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "**La** **prochaine** **pluie** **est** **prévue** **mardi**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "**Le** **brouillard** **continue** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "**Le** **prochain** **train** **arrive** **demain**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "**La** **chaleur** **continue** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**L'****annonce** **de** **l'****orage** **est** **à** **une** **heure**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**Le** **froid** **est** **prévu** **la** **semaine** **prochaine**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "**La** **température** **minimale** **est** **prévue** **la** **nuit**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "**Un** **temps** **froid** **est** **prévu** **lundi**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**Le** **brouillard** **continue** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "**Alerte** **orage** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**La** **côte** **a** **un** **vent** **léger** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**Un** **orage** **fort** **est** **prévu** esta **nuit**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**La** **pluie** **est** **prévue** **l'après-midi**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**Alerte** **vent** **fort** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "**La** **température** **minimale** parece muy baja."
+  },
+  {
+    "sentence_number": 61,
+    "content": "**Une** **neige** **légère** **est** **prévue** **mardi**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Cierto **orage** dura **une** **heure**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "**La** **pluie** **continue** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "**La** **région** **a** **une** **température** **minimale** **de** **deux** **degrés**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "**Une** **pluie** **forte** **est** **prévue** **lundi**."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**Le** **prochain** **bus** **arrive** **maintenant**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "**Un** **vent** **fort** sopla sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**La** **température** **maximale** **de** **demain** **est** **de** **neuf** **degrés**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**Le** **brouillard** **est** **léger** **le matin**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "**La** **neige** **est** **prévue** **la** **semaine** **prochaine**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "**La** **neige** **est** **prévue** **samedi** **prochain**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Ese **orage** parece peligroso."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**La** **prochaine** **annonce** **est** **le soir**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "**Une** **pluie** **légère** **arrive** **la** **nuit**."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**Le** **brouillard** **léger** desaparece pronto."
+  },
+  {
+    "sentence_number": 76,
+    "content": "**Tu** escuchas **l'****annonce** **le matin**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "**La** **température** **minimale** **est** **de** **deux** **degrés**."
+  },
+  {
+    "sentence_number": 78,
+    "content": "**Il y a** **une** **pluie** **forte** **dans** **la** **région**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**L'****annonce** **de** **la** **météo** **est** **le matin**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**Alerte** **brouillard** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "Esta **annonce** parece urgente."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**L'****alerte** **continue** **demain**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**Le** **vent** **est** **fort** sobre **la** **côte**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "Ese **brouillard** parece muy denso."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**Le** **soleil** **est** **fort** **l'après-midi**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**Une** **neige** **légère** **tombe** **le soir**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "**La** **température** **minimale** **est** **de** **quatre** **degrés** **le matin**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "**Une** **chaleur** **forte** **est** **prévue** **demain**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "**La** **prochaine** **neige** **arrive** **jeudi**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "Cierta **région** **a** **beaucoup** **de** **brouillard**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "**La** **température** **maximale** **est** **de** **dix** **degrés**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "**Le** **vent** **léger** **continue** **l'après-midi**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "**La** **région** **a** **une** **température** **maximale** **de** **huit** **degrés**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "**La** **température** **minimale** **est** **de** **trois** **degrés** **la** **nuit**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**L'****orage** **fort** **finit** **la** **nuit**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**Il y a** **un** **brouillard** **léger** **aujourd'hui**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "**Le** **prochain** **orage** **est** **fort**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**La** **pluie** **forte** **arrive** **le soir**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "**Le** **brouillard** **est** **prévu** **le matin**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**Le** **soleil** **est** **prévu** **demain**."
+  }
+]
