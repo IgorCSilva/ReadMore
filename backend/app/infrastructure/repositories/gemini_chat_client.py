@@ -22,6 +22,7 @@ _LANGUAGE_NAMES = {
     "zh": "Chinese",
     "fr": "French",
     "ja": "Japanese",
+    "ru": "Russian",
 }
 
 

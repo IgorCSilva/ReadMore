@@ -10,6 +10,7 @@ const LANGUAGE_NAMES: Record<string, string> = {
   zh: 'Chinese',
   fr: 'French',
   ja: 'Japanese',
+  ru: 'Russian',
 }
 
 export function formatLanguagePairLabel(pair: string): string {
@@ -36,6 +37,7 @@ const SPEECH_LOCALES: Record<string, string> = {
   zh: 'zh-CN',
   fr: 'fr-FR',
   ja: 'ja-JP',
+  ru: 'ru-RU',
 }
 
 export function speechLocaleFor(code: string): string {

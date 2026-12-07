@@ -3383,6 +3383,14 @@
     {
       "word_id": "wd-0846",
       "filename": "global_feminine"
+    },
+    {
+      "word_id": "wd-0847",
+      "filename": "my_masculine"
+    },
+    {
+      "word_id": "wd-0848",
+      "filename": "your_feminine"
     }
   ]
 }

@@ -51,6 +51,7 @@ applyStoredAccent()
     --accent-zh: #ff5470;    --accent-zh-soft: #3a1620;  --accent-zh-strong: #e63955;
     --accent-fr: #2fb8c4;    --accent-fr-soft: #14343a;  --accent-fr-strong: #1f98a3;
     --accent-ja: #e6397f;    --accent-ja-soft: #3a1a2c;  --accent-ja-strong: #c42a6a;
+    --accent-ru: #7b86ff;    --accent-ru-soft: #22253f;  --accent-ru-strong: #5f6ae6;
   }
   @media (prefers-color-scheme: light) {
     :root {
@@ -68,6 +69,7 @@ applyStoredAccent()
       --accent-zh: #d92b4e;    --accent-zh-soft: #fde5ea;  --accent-zh-strong: #b81f3f;
       --accent-fr: #0e8a96;    --accent-fr-soft: #dff5f7;  --accent-fr-strong: #0b6d77;
       --accent-ja: #c2275f;    --accent-ja-soft: #fde6ef;  --accent-ja-strong: #9c1e4c;
+      --accent-ru: #4a52c9;    --accent-ru-soft: #e9eafd;  --accent-ru-strong: #3840a3;
     }
   }
 
@@ -105,6 +107,11 @@ applyStoredAccent()
     --accent: var(--accent-ja);
     --accent-soft: var(--accent-ja-soft);
     --accent-strong: var(--accent-ja-strong);
+  }
+  :root[data-lang="ru"] {
+    --accent: var(--accent-ru);
+    --accent-soft: var(--accent-ru-soft);
+    --accent-strong: var(--accent-ru-strong);
   }
   * { box-sizing: border-box; }
   html {

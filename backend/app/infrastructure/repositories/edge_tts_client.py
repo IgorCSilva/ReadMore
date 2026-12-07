@@ -24,6 +24,7 @@ _VOICES = {
     "zh": "zh-CN-XiaoxiaoNeural",
     "fr": "fr-FR-DeniseNeural",
     "ja": "ja-JP-NanamiNeural",
+    "ru": "ru-RU-SvetlanaNeural",
 }
 
 

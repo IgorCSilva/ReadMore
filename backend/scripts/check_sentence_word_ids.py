@@ -43,7 +43,9 @@ from pathlib import Path
 CONTENT_DIR = Path(__file__).resolve().parent.parent / "content"
 WORDS_DIR = Path(__file__).resolve().parent.parent / "words"
 
-_LETTERS = "a-zA-ZÀ-ÿ"
+# Cyrillic (а-я, ё) is included so a short Russian word like "и"/"я"
+# isn't "found" inside a longer word ("привет", "меня").
+_LETTERS = "a-zA-ZÀ-ÿа-яА-ЯёЁ"
 
 
 def load_json(path):

@@ -67,8 +67,10 @@ _NO_SPACE_LANGUAGES = {"ko", "zh", "ja"}
 # Latin-script target sharing homographs with the origin language (es,
 # en, ...) would just produce false positives. Hanzi never coincides with
 # Latin script, same reasoning as Hangul. Hiragana/katakana/kanji are
-# likewise never confusable with Latin-script Portuguese prose.
-_RELIABLE_LANGUAGES = {"ko", "zh", "ja"}
+# likewise never confusable with Latin-script Portuguese prose. Cyrillic
+# (ru) is space-delimited, so it keeps the plain \b/\b anchor, but its
+# script never coincides with Portuguese either.
+_RELIABLE_LANGUAGES = {"ko", "zh", "ja", "ru"}
 
 
 def word_pattern(word, target_lang):
