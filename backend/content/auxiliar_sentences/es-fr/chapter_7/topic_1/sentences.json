@@ -1,0 +1,20 @@
+{
+  "annonce": "Esa **annonce** parece importante.",
+  "alerte": "Esa **alerte** parece seria.",
+  "orage": "Ese **orage** parece peligroso.",
+  "brouillard": "Ese **brouillard** parece muy denso.",
+  "température": "**La** **température** baja **la** **nuit**.",
+  "maximale": "El termómetro alcanzó su temperatura **maximale** hoy.",
+  "minimale": "Anoche, el frío dejó una temperatura **minimale** histórica.",
+  "prévu": "**Le** **soleil** **est** **prévu** **demain**.",
+  "prévue": "**La** **pluie** **est** **prévue** **l'après-midi**.",
+  "fort": "**Samedi**, **le** **vent** **est** **fort**.",
+  "forte": "**La** **chaleur** **est** **forte** **aujourd'hui**.",
+  "léger": "**Dimanche**, **le** **vent** **est** **léger**.",
+  "légère": "**Une** **pluie** **légère** **arrive** **la** **nuit**.",
+  "continue": "**La** **neige** **continue** **la** **nuit**.",
+  "région": "Aquella **région** parece muy fría.",
+  "côte": "Aquella **côte** parece tranquila.",
+  "prochain": "**Le** **prochain** **train** **arrive** **demain**.",
+  "prochaine": "**La** **prochaine** **neige** **arrive** **jeudi**."
+}

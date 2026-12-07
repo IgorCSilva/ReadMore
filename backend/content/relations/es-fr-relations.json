@@ -594,6 +594,194 @@
         "actualizar": "mettre à jour",
         "buscar": "chercher"
       }
+    },
+    "topic_5": {
+      "es": {
+        "lavadora": "lave-linge",
+        "secadora": "sèche-linge",
+        "microondas": "micro-ondes",
+        "licuadora": "mixeur",
+        "tostadora": "grille-pain",
+        "plancha": "fer à repasser",
+        "aspiradora": "aspirateur",
+        "ventilador": "ventilateur",
+        "cafetera": "cafetière",
+        "eléctrico": "électrique",
+        "eléctrica": "électrique",
+        "funcionar": "fonctionner",
+        "romper": "casser",
+        "lavar": "laver",
+        "calentar": "chauffer",
+        "limpiar": "nettoyer"
+      }
+    }
+  },
+  "chapter_6": {
+    "topic_1": {
+      "es": {
+        "tiempo": "temps",
+        "sol": "soleil",
+        "lluvia": "pluie",
+        "viento": "vent",
+        "nieve": "neige",
+        "nube": "nuage",
+        "calor": ["chaleur", "chaud"],
+        "frío": "froid",
+        "pronóstico": "météo",
+        "grados": "degrés",
+        "soleado": "ensoleillé",
+        "nublado": "nuageux",
+        "lluvioso": "pluvieux",
+        "ventoso": "venteux",
+        "despejado": "dégagé",
+        "hace": "il fait",
+        "llueve": "il pleut",
+        "nieva": "il neige"
+      }
+    },
+    "topic_2": {
+      "es": {
+        "vaca": "vache",
+        "caballo": "cheval",
+        "oveja": "mouton",
+        "cerdo": "cochon",
+        "gallina": "poule",
+        "pez": "poisson",
+        "león": "lion",
+        "oso": "ours",
+        "elefante": "éléphant",
+        "rana": "grenouille",
+        "granja": "ferme",
+        "selva": "jungle",
+        "bosque": "forêt",
+        "mar": "mer",
+        "río": "rivière",
+        "nido": "nid",
+        "vive": "vit",
+        "salvaje": "sauvage",
+        "doméstico": "domestique",
+        "doméstica": "domestique"
+      }
+    },
+    "topic_3": {
+      "es": {
+        "primavera": "printemps",
+        "verano": "été",
+        "otoño": "automne",
+        "invierno": "hiver",
+        "flor": "fleur",
+        "florece": "fleurit",
+        "hoja": "feuille",
+        "cae": "tombe",
+        "playa": "plage",
+        "esquiar": "skier",
+        "plantar": "planter",
+        "empieza": "commence",
+        "termina": "finit",
+        "cálido": "chaud"
+      }
+    },
+    "topic_4": {
+      "es": {
+        "planta": "plante",
+        "árbol": "arbre",
+        "semilla": "graine",
+        "raíz": "racine",
+        "rama": "branche",
+        "tallo": "tige",
+        "fruto": "fruit",
+        "tierra": "terre",
+        "crece": "pousse",
+        "necesita": "a besoin de",
+        "vivo": "vivant",
+        "viva": "vivante",
+        "naturaleza": "nature",
+        "luz": "lumière"
+      }
+    },
+    "topic_5": {
+      "es": {
+        "luna": "lune",
+        "estrella": "étoile",
+        "cielo": "ciel",
+        "oscuro": "sombre",
+        "claro": "clair",
+        "oscuridad": "obscurité",
+        "brilla": "brille",
+        "amanece": "le jour se lève",
+        "anochece": "la nuit tombe",
+        "aparece": "apparaît",
+        "medianoche": "minuit",
+        "planeta": "planète"
+      }
+    }
+  },
+  "chapter_7": {
+    "topic_1": {
+      "es": {
+        "anuncio": "annonce",
+        "alerta": "alerte",
+        "tormenta": "orage",
+        "niebla": "brouillard",
+        "temperatura": "température",
+        "máxima": "maximale",
+        "mínima": "minimale",
+        "previsto": "prévu",
+        "prevista": "prévue",
+        "fuerte": ["fort", "forte"],
+        "leve": ["léger", "légère"],
+        "continúa": "continue",
+        "región": "région",
+        "costa": "côte",
+        "próximo": "prochain",
+        "próxima": "prochaine"
+      }
+    },
+    "topic_2": {
+      "es": {
+        "evento": "événement",
+        "concierto": "concert",
+        "feria": "foire",
+        "festival": "festival",
+        "banda": "groupe",
+        "público": "public",
+        "gratis": ["gratuit", "gratuite"],
+        "cupo": "places",
+        "inscripción": "inscription",
+        "inscribirse": "inscrire",
+        "central": ["central", "centrale"],
+        "realiza": "a lieu"
+      }
+    },
+    "topic_3": {
+      "es": {
+        "aviso": "avis",
+        "escuela": "école",
+        "comunidad": "communauté",
+        "centro": "centre",
+        "biblioteca": "bibliothèque",
+        "oficina": "bureau",
+        "horario": "horaires",
+        "abre": "ouvre",
+        "cierra": "ferme",
+        "reunión": "réunion"
+      }
+    },
+    "topic_4": {
+      "es": {
+        "noticia": "nouvelle",
+        "titular": "titre",
+        "importante": ["important", "importante"],
+        "grave": "grave",
+        "última hora": "dernière minute",
+        "ocurre": "passe",
+        "gana": "gagne",
+        "pierde": "perd",
+        "anuncia": "annonce",
+        "informa": "informe",
+        "confirma": "confirme",
+        "mundial": ["mondial", "mondiale"]
+      }
     }
   }
 }
