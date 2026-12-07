@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Esa **mer** **bleue** brilla."
+  },
+  {
+    "sentence_number": 2,
+    "content": "**La** **grenouille** **est** **un** **animal** **sauvage**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**Un** **éléphant** **est** **un** **animal** **sauvage**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "Cada **poule** duerme temprano."
+  },
+  {
+    "sentence_number": 5,
+    "content": "Ese **poisson** **sauvage** esquiva redes."
+  },
+  {
+    "sentence_number": 6,
+    "content": "Cada invierno, ese **ours** duerme largo rato."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Cada **cochon** come muchísimo."
+  },
+  {
+    "sentence_number": 8,
+    "content": "Cierto **lion** **sauvage** descansa bajo aquel árbol."
+  },
+  {
+    "sentence_number": 9,
+    "content": "Ese **éléphant** levanta piedras enormes."
+  },
+  {
+    "sentence_number": 10,
+    "content": "Ese **lion** **sauvage** duerme bajo aquel árbol."
+  },
+  {
+    "sentence_number": 11,
+    "content": "Esa **mer** parece tranquila."
+  },
+  {
+    "sentence_number": 12,
+    "content": "Esa **poule** cuida aquel **nid**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "Cierto **poisson** **rouge** parece aburrido."
+  },
+  {
+    "sentence_number": 14,
+    "content": "Ese **ours** pesca **dans** **la** **rivière**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Ese **oiseau** **sauvage** vuela sobre **la** **mer**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "Ese **lion** ruge fuerte **dans** **la** **jungle**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "Ese **poisson** **vit** **dans** **la** **mer**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**Un** **ours** **est** **un** **animal** **sauvage**."
+  },
+  {
+    "sentence_number": 19,
+    "content": "Ese **mouton** **a** lana muy suave."
+  },
+  {
+    "sentence_number": 20,
+    "content": "Cierta **vache** muge fuerte."
+  },
+  {
+    "sentence_number": 21,
+    "content": "Aquel **lion** **vit** **dans** **la** **jungle**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Aquella **ferme** vende **lait** fresco."
+  },
+  {
+    "sentence_number": 23,
+    "content": "Ese **mouton** sigue **la** **vache**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "Cierta **grenouille** canta toda **la** **nuit**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**Il y a** **une** **grenouille** **verte** sobre aquella piedra."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Ese **chat** parece muy **domestique**."
+  },
+  {
+    "sentence_number": 27,
+    "content": "Ese **ours** **sauvage** pesca **un** **poisson**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "Cierto **nid** cayó **dans** **la** **rivière**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "Cada **vache** **vit** **dans** **une** **ferme** tranquila."
+  },
+  {
+    "sentence_number": 30,
+    "content": "Ese **ours** busca miel **dans** **la** **forêt**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "Aquella **ferme** **a** **une** **vache** **et** **un** **cheval**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Esa **vache** **domestique** come hierba **dans** **la** **ferme**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Esa **vache** **domestique** camina despacio."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Le** **lion** **est** **un** **animal** **sauvage**."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Esa **vache** parece muy **domestique**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**Dans** **la** **ferme**, **il y a** **un** **cochon** rosado."
+  },
+  {
+    "sentence_number": 37,
+    "content": "**La** **poule** **est** **un** **animal** **domestique**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "Ese **éléphant** **sauvage** camina despacio."
+  },
+  {
+    "sentence_number": 39,
+    "content": "Cierta **vache** **noire** descansa."
+  },
+  {
+    "sentence_number": 40,
+    "content": "**Il y a** **un** **éléphant** enorme **dans** **la** **jungle**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Ese **chien** **domestique** cuida **la** **ferme**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "Aquella **forêt** queda **près**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "Esa **poule** pone huevos muy temprano."
+  },
+  {
+    "sentence_number": 44,
+    "content": "Cada **nid** guarda huevos."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**Dans** **la** **mer**, **il y a** **un** **poisson** **bleu**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "Ese **cochon** **vit** **près** **de** **la** **rivière**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "Cierto **éléphant** **vit** **loin** **de** **la** **mer**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "Esa **poule** **vit** **dans** **la** **ferme**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Ese **cheval** galopa rápido sobre aquella pradera."
+  },
+  {
+    "sentence_number": 50,
+    "content": "Aquella **forêt** parece oscura."
+  },
+  {
+    "sentence_number": 51,
+    "content": "Ese **nid** parece vacío."
+  },
+  {
+    "sentence_number": 52,
+    "content": "Esa **poule** escapa rápido."
+  },
+  {
+    "sentence_number": 53,
+    "content": "Esa **grenouille** salta muy alto."
+  },
+  {
+    "sentence_number": 54,
+    "content": "Ese **cheval** **sauvage** corre libre."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Esa **jungle** parece **sauvage** **et** húmeda."
+  },
+  {
+    "sentence_number": 56,
+    "content": "Esa **forêt** esconde **un** **ours** enorme."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Ese **nid** **a** **trois** huevos."
+  },
+  {
+    "sentence_number": 58,
+    "content": "Esa **rivière** cruza **la** **forêt**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**Le** **chien** **est** **un** **animal** **domestique**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "Cierto **mouton** **sauvage** trepa montañas."
+  },
+  {
+    "sentence_number": 61,
+    "content": "Ese **lion** mira **un** **éléphant**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Esa **forêt** **sauvage** asusta."
+  },
+  {
+    "sentence_number": 63,
+    "content": "Ese **cochon** sucio busca restos."
+  },
+  {
+    "sentence_number": 64,
+    "content": "Ese **oiseau** **vit** **dans** **un** **nid**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Esa **rivière** parece helada."
+  },
+  {
+    "sentence_number": 66,
+    "content": "Ese **éléphant** bebe **dans** **la** **rivière**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "Esa **rivière** baja rápido hacia **la** **mer**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "Cierto **poisson** **vit** **dans** **la** **rivière**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "Cada **rivière** termina **dans** **la** **mer**."
+  },
+  {
+    "sentence_number": 70,
+    "content": "Ese **mouton** **vit** **dans** **une** **grande** **ferme**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Ese **cheval** come zanahorias."
+  },
+  {
+    "sentence_number": 72,
+    "content": "**Dans** **la** **jungle**, **il y a** **un** **lion** **sauvage**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Esa **grenouille** croa junto al estanque."
+  },
+  {
+    "sentence_number": 74,
+    "content": "Ese **cheval** **domestique** obedece rápido."
+  },
+  {
+    "sentence_number": 75,
+    "content": "Esa **jungle** **a** **un** **éléphant** **et** **un** **lion**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "Esa **jungle** guarda secretos."
+  },
+  {
+    "sentence_number": 77,
+    "content": "Aquella **mer** queda **loin**."
+  },
+  {
+    "sentence_number": 78,
+    "content": "Ese **chat** **domestique** duerme **dans** **la** **maison**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "Ese **poisson** salta sobre **la** **rivière**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "**Dans** **la** **forêt**, **il y a** **un** **ours** marrón."
+  },
+  {
+    "sentence_number": 81,
+    "content": "Ese **poisson** escapa rápido."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Ese **lion** caza **la** **nuit**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**Le** **cochon** **est** **un** **animal** **domestique**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "Esa **grenouille** salta **près** **de** **la** **rivière**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "Esa **vache** **vit** **près** **de** **la** **forêt**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "Cierto **mouton** blanco duerme junto al establo."
+  },
+  {
+    "sentence_number": 87,
+    "content": "Esa **ferme** queda **près** **de** **la** **forêt**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "Ese **mouton** **domestique** come hierba fresca."
+  },
+  {
+    "sentence_number": 89,
+    "content": "Ese **ours** **vit** **dans** **la** **forêt**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "Ese **cheval** cruza **la** **rivière**."
+  },
+  {
+    "sentence_number": 91,
+    "content": "Esa **jungle** queda **loin**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "Ese **éléphant** **vit** **loin** **de** **la** **ferme**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Esa **mer** parece inmensa."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Ese **cochon** duerme junto al barro."
+  },
+  {
+    "sentence_number": 95,
+    "content": "Ese **nid** cuelga sobre cierta rama alta."
+  },
+  {
+    "sentence_number": 96,
+    "content": "Ese **oiseau** construye **un** **nid** diminuto."
+  },
+  {
+    "sentence_number": 97,
+    "content": "Aquella **vache** da **lait** fresco."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**Le** **cheval** **est** **un** **animal** **domestique**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "Esa **grenouille** **vit** **dans** **la** **rivière**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "**Le** **mouton** **est** **un** **animal** **domestique**."
+  }
+]

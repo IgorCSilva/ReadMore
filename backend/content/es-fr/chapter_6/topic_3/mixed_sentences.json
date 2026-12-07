@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Cierto instructor enseña **à** **skier**."
+  },
+  {
+    "sentence_number": 2,
+    "content": "Cada **feuille** cambia rápido."
+  },
+  {
+    "sentence_number": 3,
+    "content": "**Une** **fleur** **bleue** adorna aquella **fenêtre**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "Esa **plage** queda **près**."
+  },
+  {
+    "sentence_number": 5,
+    "content": "Aquella pelota **tombe** **dans** **la** **rivière**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "Aquel manzano **fleurit** **avec** **le** **soleil**."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Esos turistas desean **skier** sobre **la** **neige**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "Esa **fleur** **fleurit** cada **printemps**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "Cierto **printemps**, aquel **cheval** corrió libre."
+  },
+  {
+    "sentence_number": 10,
+    "content": "Cada **fleur** pide luz."
+  },
+  {
+    "sentence_number": 11,
+    "content": "Cada **printemps**, aquel cerezo **fleurit**."
+  },
+  {
+    "sentence_number": 12,
+    "content": "Ese **hiver** **commence** temprano."
+  },
+  {
+    "sentence_number": 13,
+    "content": "Ese **été** **il fait** **chaud**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**Je** **veux** **skier** **demain**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Ese **été**, **il y a** **une** **fête** sobre **la** **plage**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "Esa clase **finit** temprano."
+  },
+  {
+    "sentence_number": 17,
+    "content": "**La** **neige** **tombe** sobre aquel pueblo."
+  },
+  {
+    "sentence_number": 18,
+    "content": "**Le** **printemps** **finit** pronto."
+  },
+  {
+    "sentence_number": 19,
+    "content": "Durante aquel **hiver**, aquel lago quedó congelado."
+  },
+  {
+    "sentence_number": 20,
+    "content": "Ese **printemps** **il pleut** casi siempre."
+  },
+  {
+    "sentence_number": 21,
+    "content": "Ese partido **commence** pronto."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Aquel **automne** **il pleut** casi siempre."
+  },
+  {
+    "sentence_number": 23,
+    "content": "**Un** **automne** **froid** **arrive** pronto."
+  },
+  {
+    "sentence_number": 24,
+    "content": "**Je** **veux** **planter** **une** **fleur**."
+  },
+  {
+    "sentence_number": 25,
+    "content": "Cada **été** visitamos aquella **plage**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Durante ese **été**, **la** **plage** queda repleta."
+  },
+  {
+    "sentence_number": 27,
+    "content": "Ese **hiver** **finit** muy despacio."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**La** **plage** **est** **jolie**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "Ese **automne** **finit** **avec** **la** **neige**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "Esa **feuille** **tombe** **dans** **la** **mer**."
+  },
+  {
+    "sentence_number": 31,
+    "content": "Ese **été** **commence** temprano."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Cada **hiver** **il neige** **beaucoup**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Ningún **été** parece eterno."
+  },
+  {
+    "sentence_number": 34,
+    "content": "Cierto **hiver**, **la** **neige** cubrió aquel pueblo."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Cierto **hiver** fue durísimo."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Aquel rosal **fleurit** temprano."
+  },
+  {
+    "sentence_number": 37,
+    "content": "Aquel **chemin** **finit** junto al lago."
+  },
+  {
+    "sentence_number": 38,
+    "content": "Cierto **été**, aquel chico aprendió **à** **nager**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "**Un** **été** **chaud** **finit** despacio."
+  },
+  {
+    "sentence_number": 40,
+    "content": "Cada **hiver**, aquellos chicos prefieren **skier**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Cierto jardinero suele **planter** rosas."
+  },
+  {
+    "sentence_number": 42,
+    "content": "Cierto **automne**, aquel campo parece dorado."
+  },
+  {
+    "sentence_number": 43,
+    "content": "Aquel chico sabe **skier** muy **bien**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "**Il fait** **froid** cada **hiver**."
+  },
+  {
+    "sentence_number": 45,
+    "content": "**Il y a** **une** **plage** **près** **de** **la** **forêt**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "Cada **hiver** **commence** **avec** **la** **neige**."
+  },
+  {
+    "sentence_number": 47,
+    "content": "Aquel **automne** fue muy **pluvieux**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "Ese **automne** **commence** pronto."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Aquella **plage** queda **loin**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "**La** **pluie** **tombe** fuerte."
+  },
+  {
+    "sentence_number": 51,
+    "content": "**La** **fête** **finit** muy pronto."
+  },
+  {
+    "sentence_number": 52,
+    "content": "Aquella **feuille** parece seca."
+  },
+  {
+    "sentence_number": 53,
+    "content": "Esa **fleur** parece frágil."
+  },
+  {
+    "sentence_number": 54,
+    "content": "**Il y a** **une** **fleur** **jaune** sobre aquella colina."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Ese niño **tombe** **dans** **la** **neige**."
+  },
+  {
+    "sentence_number": 56,
+    "content": "**La** **pluie** **finit** pronto."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Ningún principiante debería **skier** solo."
+  },
+  {
+    "sentence_number": 58,
+    "content": "**Le** **jardin** **fleurit** despacio."
+  },
+  {
+    "sentence_number": 59,
+    "content": "Cierta **pomme** **tombe** del árbol."
+  },
+  {
+    "sentence_number": 60,
+    "content": "Cada **automne**, aquellos chicos saltan sobre cada **feuille**."
+  },
+  {
+    "sentence_number": 61,
+    "content": "**Le** **printemps** **a** colores alegres."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Durante ese **automne**, **il y a** **une** **feuille** sobre cada **banc**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "Aquel granjero desea **planter** maíz."
+  },
+  {
+    "sentence_number": 64,
+    "content": "Cierta **feuille** **tombe** sobre aquel **banc**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Cierta **plage** **sauvage** espera turistas."
+  },
+  {
+    "sentence_number": 66,
+    "content": "**Le** **printemps** **commence** pronto."
+  },
+  {
+    "sentence_number": 67,
+    "content": "Cierta **feuille** **verte** cuelga sobre aquella rama."
+  },
+  {
+    "sentence_number": 68,
+    "content": "**Il fait** **chaud** cada **été**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "Esa **plage** parece tranquila."
+  },
+  {
+    "sentence_number": 70,
+    "content": "Ese cerezo **fleurit** cada **printemps**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Cada **été**, aquella **plage** queda repleta."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Ese **printemps** fue muy **pluvieux**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Aquel **été** fue inolvidable."
+  },
+  {
+    "sentence_number": 74,
+    "content": "Cada **printemps** trae colores alegres."
+  },
+  {
+    "sentence_number": 75,
+    "content": "Ese señor decidió **planter** tomates **dans** **le** **jardin**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "Esos niños prefieren **planter** árboles."
+  },
+  {
+    "sentence_number": 77,
+    "content": "Esa **fleur** huele rico."
+  },
+  {
+    "sentence_number": 78,
+    "content": "Ese **printemps** parece **chaud**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "**Le** **vent** sopla fuerte cada **automne**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "Durante cierto **printemps**, aquel señor decidió **planter** rosas."
+  },
+  {
+    "sentence_number": 81,
+    "content": "Ese **hiver** parece eterno."
+  },
+  {
+    "sentence_number": 82,
+    "content": "**Le** **printemps** **est** **joli**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "**Un** **été** **sans** **pluie** parece larguísimo."
+  },
+  {
+    "sentence_number": 84,
+    "content": "Cierta **fête** **commence** temprano."
+  },
+  {
+    "sentence_number": 85,
+    "content": "**Un** **hiver** **froid** parece eterno."
+  },
+  {
+    "sentence_number": 86,
+    "content": "**La** **pluie** **commence** **maintenant**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "**Une** **feuille** **jaune** flota sobre aquel lago."
+  },
+  {
+    "sentence_number": 88,
+    "content": "Esa clase **commence** temprano."
+  },
+  {
+    "sentence_number": 89,
+    "content": "Esa planta **fleurit** **deux** veces."
+  },
+  {
+    "sentence_number": 90,
+    "content": "Esa **feuille** **tombe** despacio."
+  },
+  {
+    "sentence_number": 91,
+    "content": "Cierto **été** **finit** demasiado rápido."
+  },
+  {
+    "sentence_number": 92,
+    "content": "Cada **automne**, cierta **feuille** **jaune** **tombe**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Aquella **fleur** **fleurit** temprano."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Cierto **hiver**, **la** **rivière** quedó congelada."
+  },
+  {
+    "sentence_number": 95,
+    "content": "Cierto árbol **fleurit** **dans** **le** **jardin**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "**Le** **vent** lleva cierta **feuille** **loin**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "Aquel **automne** parece **chaud**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Cierta **fleur** **rouge** crece **dans** **le** **jardin**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "Esa **plage** **a** arena blanca."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Cierta **fleur** blanca crece **près** **de** **la** **rivière**."
+  }
+]

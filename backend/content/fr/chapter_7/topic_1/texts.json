@@ -1,0 +1,44 @@
+[
+  {
+    "text_id": "top-A0-NA-1-txt-01",
+    "number": 1,
+    "title": "Alerte orage",
+    "body": "**Alerte** **orage** dans la **région**. Un **orage** **fort** est **prévu** ce soir. Le vent est **fort** sur la **côte**. Tu restes à la maison ce soir."
+  },
+  {
+    "text_id": "top-A0-NA-1-txt-02",
+    "number": 2,
+    "title": "La météo de demain",
+    "body": "Voici l'**annonce** de la météo. Demain, le ciel est gris le matin. Une pluie **légère** est **prévue** l'après-midi. La **température** **maximale** est de quinze degrés. La **température** **minimale** est de huit degrés."
+  },
+  {
+    "text_id": "top-A0-NA-1-txt-03",
+    "number": 3,
+    "title": "Du brouillard ce matin",
+    "body": "Ce matin, il y a beaucoup de **brouillard** dans la **région**. Les voitures roulent lentement. Le **brouillard** **continue** jusqu'à midi. L'après-midi, le soleil est de retour."
+  },
+  {
+    "text_id": "top-A0-NA-1-txt-04",
+    "number": 4,
+    "title": "Une semaine froide",
+    "body": "Le froid **continue** cette semaine. La **température** **minimale** est de zéro degré. Un vent **léger** souffle sur la **côte**. La neige est **prévue** pour samedi. Tu prends ton manteau !"
+  },
+  {
+    "text_id": "top-A0-NA-1-txt-05",
+    "number": 5,
+    "title": "Le week-end prochain",
+    "body": "Voici la **prochaine** **annonce** de la météo. Le week-end **prochain**, il fait chaud. Le soleil brille sur la **côte**. La **température** **maximale** est de trente degrés. C'est un bon week-end pour la plage."
+  },
+  {
+    "text_id": "top-A0-NA-1-txt-06",
+    "number": 6,
+    "title": "Pluie forte sur la côte",
+    "body": "**Alerte** pluie sur la **côte**. Une pluie **forte** **continue** toute la journée. Le vent est **fort** aussi. La **prochaine** **annonce** est à dix-huit heures."
+  },
+  {
+    "text_id": "top-A0-NA-1-txt-07",
+    "number": 7,
+    "title": "La semaine prochaine",
+    "body": "La semaine **prochaine**, le temps change. Lundi, une chaleur **forte** est **prévue**. Mardi, un **orage** arrive le soir. Mercredi, la pluie est **légère**. Jeudi, le soleil est de retour dans toute la **région**."
+  }
+]

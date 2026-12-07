@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Ela ligou só para perguntar: **как дела**?"
+  },
+  {
+    "sentence_number": 2,
+    "content": "Essa música é **хорошая**."
+  },
+  {
+    "sentence_number": 3,
+    "content": "O Ivan é um professor muito **хороший**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "O **вечер** chegou **и** as luzes acenderam."
+  },
+  {
+    "sentence_number": 5,
+    "content": "**Как** **ты** está?"
+  },
+  {
+    "sentence_number": 6,
+    "content": "**Как** foi a festa ontem?"
+  },
+  {
+    "sentence_number": 7,
+    "content": "**Меня зовут** Olga **и** **я** **из** Moscou."
+  },
+  {
+    "sentence_number": 8,
+    "content": "Qual é o seu **имя**?"
+  },
+  {
+    "sentence_number": 9,
+    "content": "**Я** estou **хорошо**, **и** **ты**?"
+  },
+  {
+    "sentence_number": 10,
+    "content": "**Добрый день**! **Меня зовут** Ivan."
+  },
+  {
+    "sentence_number": 11,
+    "content": "A Olga é uma **хорошая** professora."
+  },
+  {
+    "sentence_number": 12,
+    "content": "A sopa está **хорошая** hoje."
+  },
+  {
+    "sentence_number": 13,
+    "content": "**Нет**, **я** **из** Brasil."
+  },
+  {
+    "sentence_number": 14,
+    "content": "**Как** foi a viagem?"
+  },
+  {
+    "sentence_number": 15,
+    "content": "**Здравствуйте**, **я** **из** Lisboa."
+  },
+  {
+    "sentence_number": 16,
+    "content": "**Ты** **из** Rio? — **Да**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "Este livro é **хороший**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "Hoje **ты** parece feliz. — **Да**!"
+  },
+  {
+    "sentence_number": 19,
+    "content": "**Пока**, até amanhã!"
+  },
+  {
+    "sentence_number": 20,
+    "content": "A vizinha sempre responde com um **доброе утро**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "Passamos o **вечер** juntos em casa."
+  },
+  {
+    "sentence_number": 22,
+    "content": "O café **и** o pão estão na mesa."
+  },
+  {
+    "sentence_number": 23,
+    "content": "Na cama, a mãe disse **спокойной ночи**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "O avô desejou **спокойной ночи** aos netos."
+  },
+  {
+    "sentence_number": 25,
+    "content": "**Всё** **хорошо**, **спасибо**!"
+  },
+  {
+    "sentence_number": 26,
+    "content": "**Доброе утро**! **Как дела**?"
+  },
+  {
+    "sentence_number": 27,
+    "content": "Na hora do almoço, ela cumprimentou a equipe com um **добрый день**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "**Добрый вечер**, vizinho!"
+  },
+  {
+    "sentence_number": 29,
+    "content": "**Моё** **имя** é Ana."
+  },
+  {
+    "sentence_number": 30,
+    "content": "**Спокойной ночи**, filho!"
+  },
+  {
+    "sentence_number": 31,
+    "content": "O apresentador começa o jornal com um **добрый вечер**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Ela se apresentou: **меня зовут** Sofia."
+  },
+  {
+    "sentence_number": 33,
+    "content": "Ele apagou a luz **и** disse **спокойной ночи**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "**Я** **и** **ты** somos amigos."
+  },
+  {
+    "sentence_number": 35,
+    "content": "O porteiro sempre responde com um **здравствуйте** educado."
+  },
+  {
+    "sentence_number": 36,
+    "content": "**Добрый вечер**! **Как дела**?"
+  },
+  {
+    "sentence_number": 37,
+    "content": "Ao acordar, ele disse **доброе утро** para a mãe."
+  },
+  {
+    "sentence_number": 38,
+    "content": "Ele esqueceu **моё** **имя** outra vez."
+  },
+  {
+    "sentence_number": 39,
+    "content": "Foi uma **хорошая** ideia!"
+  },
+  {
+    "sentence_number": 40,
+    "content": "Ele mandou um **привет** rápido pelo celular."
+  },
+  {
+    "sentence_number": 41,
+    "content": "**Спасибо** pelo café! — **Пожалуйста**!"
+  },
+  {
+    "sentence_number": 42,
+    "content": "**Пока**, mãe! **Спокойной ночи**!"
+  },
+  {
+    "sentence_number": 43,
+    "content": "O menino disse **спасибо** **и** foi embora."
+  },
+  {
+    "sentence_number": 44,
+    "content": "O **вечер** passou rápido na festa."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Depois da prova, **всё** ficou mais calmo."
+  },
+  {
+    "sentence_number": 46,
+    "content": "O **день** começou cedo."
+  },
+  {
+    "sentence_number": 47,
+    "content": "Na loja, o vendedor disse **добрый день**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "Ela trabalha durante a **ночь**."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Ela disse **нет** ao convite, mas ele disse **да**."
+  },
+  {
+    "sentence_number": 50,
+    "content": "A **ночь** está escura."
+  },
+  {
+    "sentence_number": 51,
+    "content": "Na reunião, todos disseram **здравствуйте** ao novo chefe."
+  },
+  {
+    "sentence_number": 52,
+    "content": "Encontrei o Ivan **и** perguntei: **как дела**?"
+  },
+  {
+    "sentence_number": 53,
+    "content": "**Привет**, **как дела**?"
+  },
+  {
+    "sentence_number": 54,
+    "content": "A criança acenou **и** gritou **привет** da janela."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Ela respondeu **да** sem pensar."
+  },
+  {
+    "sentence_number": 56,
+    "content": "Ao entrar na sala, a professora disse **здравствуйте** para todos."
+  },
+  {
+    "sentence_number": 57,
+    "content": "**Как** está o tempo hoje?"
+  },
+  {
+    "sentence_number": 58,
+    "content": "Ela respondeu **пожалуйста** com um sorriso."
+  },
+  {
+    "sentence_number": 59,
+    "content": "**Добрый день**, senhor!"
+  },
+  {
+    "sentence_number": 60,
+    "content": "**Привет**! **Меня зовут** Pedro."
+  },
+  {
+    "sentence_number": 61,
+    "content": "No formulário, **моё** **имя** aparece errado."
+  },
+  {
+    "sentence_number": 62,
+    "content": "Ela agradeceu com um **спасибо** sincero."
+  },
+  {
+    "sentence_number": 63,
+    "content": "Ela é uma **хорошая** amiga."
+  },
+  {
+    "sentence_number": 64,
+    "content": "Foi um **вечер** tranquilo."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Que **хороший** **день** para passear!"
+  },
+  {
+    "sentence_number": 66,
+    "content": "Ele ficou acordado a **ночь** inteira."
+  },
+  {
+    "sentence_number": 67,
+    "content": "Uma **ночь** tranquila ajuda a descansar."
+  },
+  {
+    "sentence_number": 68,
+    "content": "Hoje **я** me sinto **хорошо**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "**Доброе утро**, professora!"
+  },
+  {
+    "sentence_number": 70,
+    "content": "Ela escreveu o **имя** no caderno."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Depois da ajuda, ele disse **спасибо** **и** ouviu **пожалуйста**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Depois do almoço, ele entrou dizendo **добрый день**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "**Здравствуйте**! **Меня зовут** Marina."
+  },
+  {
+    "sentence_number": 74,
+    "content": "No fim da ligação, ela disse **пока** baixinho."
+  },
+  {
+    "sentence_number": 75,
+    "content": "**Ты** quer ir ao cinema? — **Нет**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "Com os amigos, ela sempre usa **привет**."
+  },
+  {
+    "sentence_number": 77,
+    "content": "Ela perguntou **как** chegar à estação."
+  },
+  {
+    "sentence_number": 78,
+    "content": "A **ночь** foi longa **и** fria."
+  },
+  {
+    "sentence_number": 79,
+    "content": "Ela chegou à festa dizendo **добрый вечер**."
+  },
+  {
+    "sentence_number": 80,
+    "content": "Ele saiu correndo **и** gritou **пока**."
+  },
+  {
+    "sentence_number": 81,
+    "content": "O **вечер** está frio."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Foi um **день** longo no trabalho."
+  },
+  {
+    "sentence_number": 83,
+    "content": "Hoje é um **хороший** **день**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "Todo **день** ele corre no parque."
+  },
+  {
+    "sentence_number": 85,
+    "content": "Ela disse que **всё** **хорошо** em casa."
+  },
+  {
+    "sentence_number": 86,
+    "content": "Ana **и** Paulo chegaram juntos."
+  },
+  {
+    "sentence_number": 87,
+    "content": "Quando alguém diz **спасибо**, a resposta certa é **пожалуйста**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "A festa acabou **и** todos disseram **пока**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "O filme foi **хороший**, mas longo."
+  },
+  {
+    "sentence_number": 90,
+    "content": "**Моё** **имя** está no crachá."
+  },
+  {
+    "sentence_number": 91,
+    "content": "Para os estrangeiros, **моё** **имя** é difícil."
+  },
+  {
+    "sentence_number": 92,
+    "content": "No restaurante, o garçom disse **добрый вечер**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Ela disse **спасибо**, **и** ele respondeu **пожалуйста**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Ele é um **хороший** amigo."
+  },
+  {
+    "sentence_number": 95,
+    "content": "**Всё** está pronto para a viagem."
+  },
+  {
+    "sentence_number": 96,
+    "content": "O professor novo é **из** Portugal."
+  },
+  {
+    "sentence_number": 97,
+    "content": "O pai entrou na cozinha falando **доброе утро**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "**Да** ou **нет**? A resposta foi um **нет** firme."
+  },
+  {
+    "sentence_number": 99,
+    "content": "Ele fala português **и** russo."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Perguntei se estava **всё** **хорошо** com ela."
+  }
+]
