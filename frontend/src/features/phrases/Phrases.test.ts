@@ -312,12 +312,20 @@ describe('Phrases', () => {
     }
   })
 
+  // No gap words between "Padre" and "madre" on purpose — this test is
+  // about per-word image/border rendering, not the separate gap-word
+  // behavior covered by its own test below.
+  const NO_GAP_TOPIC = {
+    word_ids: ['wd-0001', 'wd-0002'],
+    phrases: [{ id: 'sent-nogap', sentence: 'Padre madre.', word_ids: ['wd-0001', 'wd-0002'] }],
+  }
+
   it('the mode button switches to images mode, showing gender-bordered squares for words with pictures', async () => {
     vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words: ALL_WORDS })
 
     const wrapper = mount(Phrases, { attachTo: document.body })
     try {
-      await wrapper.vm.show('test@example.com', 'pt-es', TOPIC)
+      await wrapper.vm.show('test@example.com', 'pt-es', NO_GAP_TOPIC)
 
       expect(wrapper.find<HTMLElement>('#phrase-audio-btn').element.style.display).toBe('flex')
       expect(wrapper.find<HTMLElement>('#phrase-images-row').element.style.display).toBe('none')
@@ -355,15 +363,17 @@ describe('Phrases', () => {
     }
   })
 
-  it('a neuter word gets a gray border, a not_apply word gets no border, and a word with no filename falls back to a text tile instead of being skipped', async () => {
+  it('a neuter word gets a gray border, a not_apply word gets a beige border, and a word with no filename falls back to a text tile instead of being skipped', async () => {
     const NINO = word('wd-0101', 'niño', 'neuter')
     const PERRO = word('wd-0102', 'perro', 'not_apply')
     const RAPIDO = { ...word('wd-0103', 'rápido'), filename: '' }
     const words = [NINO, PERRO, RAPIDO]
+    // No gap words between the three, same reason as NO_GAP_TOPIC above —
+    // this test is about border/fallback rendering, not gap words.
     const topic = {
       word_ids: ['wd-0101', 'wd-0102', 'wd-0103'],
       phrases: [
-        { id: 'sent-3', sentence: 'El niño y el perro corren rápido.', word_ids: ['wd-0101', 'wd-0102', 'wd-0103'] },
+        { id: 'sent-3', sentence: 'Niño perro rápido.', word_ids: ['wd-0101', 'wd-0102', 'wd-0103'] },
       ],
     }
     vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words })
@@ -392,9 +402,10 @@ describe('Phrases', () => {
 
   it('falls back to the word\'s text when every image candidate 404s (e.g. a function word with no illustrated picture)', async () => {
     const EST = word('wd-0201', 'est')
+    // No gap words around "Est" on purpose, same reason as NO_GAP_TOPIC above.
     const topic = {
       word_ids: ['wd-0201'],
-      phrases: [{ id: 'sent-4', sentence: 'Ma jupe est nouvelle.', word_ids: ['wd-0201'] }],
+      phrases: [{ id: 'sent-4', sentence: 'Est.', word_ids: ['wd-0201'] }],
     }
     vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-fr', words: [EST] })
 
@@ -412,6 +423,45 @@ describe('Phrases', () => {
 
       expect(wrapper.find('.phrase-image-square img').exists()).toBe(false)
       expect(wrapper.find('.phrase-image-fallback-label').text()).toBe('est')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('words the phrase never tagged as taught also get a square, with a beige border, interleaved in sentence order', async () => {
+    const topic = {
+      word_ids: ['wd-0001', 'wd-0002'],
+      phrases: [
+        { id: 'sent-5', sentence: 'El padre y la madre.', word_ids: ['wd-0001', 'wd-0002'] },
+      ],
+    }
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-es', words: ALL_WORDS })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-es', topic)
+      await wrapper.find('#phrase-mode-btn').trigger('click')
+
+      const squares = wrapper.findAll<HTMLElement>('.phrase-image-square')
+      // "El", padre, "y", "la", madre — untaught gap words interleaved with
+      // the two taught words, in sentence order
+      expect(squares).toHaveLength(5)
+
+      expect(squares[0].find('.phrase-image-fallback-label').text()).toBe('El')
+      expect(squares[0].element.style.borderColor).toBe('beige')
+      expect(squares[0].find('img').exists()).toBe(false)
+
+      expect(squares[1].find('img').attributes('src')).toBe('/images/padre.webp') // taught
+      expect(squares[1].element.style.borderColor).toBe('rgb(79, 140, 255)') // masculine, not beige
+
+      expect(squares[2].find('.phrase-image-fallback-label').text()).toBe('y')
+      expect(squares[2].element.style.borderColor).toBe('beige')
+
+      expect(squares[3].find('.phrase-image-fallback-label').text()).toBe('la')
+      expect(squares[3].element.style.borderColor).toBe('beige')
+
+      expect(squares[4].find('img').attributes('src')).toBe('/images/madre.webp') // taught
+      expect(squares[4].element.style.borderColor).toBe('rgb(255, 94, 139)') // feminine, not beige
     } finally {
       wrapper.unmount()
     }
