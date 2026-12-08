@@ -298,16 +298,20 @@ onMounted(() => {
     return shuffle([...round.correctWords, ...distractors]);
   }
 
-  // Walks round.correctWords in order, finding each one's occurrence in
-  // the sentence starting after the previous match — same approach used to
+  // Walks round.correctWords in order, finding each one's occurrence in the
+  // sentence starting after the previous match — same approach used to
   // author/verify content/es/chapter_N/topic_N/sentences.json's own
   // word_ids. Matches on the raw sentence rather than pre-split tokens so a
-  // multi-word vocabulary entry (e.g. "un día") is found as one unit
-  // instead of needing to equal a single token.
-  function renderSentenceHtml(round, mode) {
+  // multi-word vocabulary entry (e.g. "un día") is found as one unit instead
+  // of needing to equal a single token. Calls onGap(text) for every span of
+  // the sentence that ISN'T one of round.correctWords's own matches (plain
+  // connecting words/punctuation the phrase never tagged as taught
+  // vocabulary), and onTaught(expected, wordPart) for each taught word's own
+  // match — shared by renderSentenceHtml (blanks/filled text) and
+  // renderImagesRow (image squares) so both only format what this hands them.
+  function walkSentenceWords(round, onGap, onTaught) {
     const sentence = round.sentence;
     let cursor = 0;
-    let html = "";
     for (const expected of round.correctWords) {
       const match = findWordMatch(sentence.slice(cursor), expected.word);
       if (!match) continue;
@@ -322,24 +326,41 @@ onMounted(() => {
       // blank/revealed span ("l'hôpital" -> "__'hôpital", not "__hôpital").
       const wordPart = isElided ? matchedText.slice(0, -1) : matchedText;
       const trailingPunct = isElided ? matchedText.slice(-1) : "";
-      html += escapeHtml(sentence.slice(cursor, start));
-      html += mode === "blanks"
-        ? `<span class="phrase-blank">____</span>`
-        : `<strong class="phrase-revealed-word" style="color:var(--accent-strong)">${escapeHtml(wordPart)}</strong>`;
-      html += escapeHtml(trailingPunct);
+      onGap(sentence.slice(cursor, start));
+      onTaught(expected, wordPart);
+      if (trailingPunct) onGap(trailingPunct);
       cursor = end;
     }
-    html += escapeHtml(sentence.slice(cursor));
+    onGap(sentence.slice(cursor));
+  }
+
+  // \p{L}\p{M}+ runs (optionally glued by an internal apostrophe, e.g.
+  // "l'hôpital") pulled out of a gap span — same Unicode-letter reasoning as
+  // LETTER_RE above — dropping whitespace and standalone punctuation, which
+  // aren't words at all and shouldn't get their own square.
+  const GAP_WORD_RE = /[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu;
+  function tokenizeGapWords(text) {
+    return text.match(GAP_WORD_RE) || [];
+  }
+
+  function renderSentenceHtml(round, mode) {
+    let html = "";
+    walkSentenceWords(
+      round,
+      (gapText) => { html += escapeHtml(gapText); },
+      (_expected, wordPart) => {
+        html += mode === "blanks"
+          ? `<span class="phrase-blank">____</span>`
+          : `<strong class="phrase-revealed-word" style="color:var(--accent-strong)">${escapeHtml(wordPart)}</strong>`;
+      },
+    );
     return html;
   }
 
-  // A square for every correctWords entry, left-to-right in sentence order
-  // (round.correctWords is already in that order — see its own comment
-  // above) — never skipped, so the row always lines up one-to-one with the
-  // sentence's learned words. A word with no filename, or whose every
-  // candidate extension/fallback-base 404s (common for function words like
-  // "is"/"est"/"es" — see catalog.json's wd-0010 — that have no illustrated
-  // picture at all), falls back to showing its own text instead of an image.
+  // A word with no filename, or whose every candidate extension/
+  // fallback-base 404s (common for function words like "is"/"est"/"es" —
+  // see catalog.json's wd-0010 — that have no illustrated picture at all),
+  // falls back to showing its own text instead of an image.
   function showTextFallback(square, word) {
     square.innerHTML = "";
     square.classList.add("phrase-image-square-fallback");
@@ -349,36 +370,58 @@ onMounted(() => {
     square.appendChild(label);
   }
 
+  function addTaughtSquare(word) {
+    const square = document.createElement("div");
+    square.className = "phrase-image-square";
+    const genderColor = getGender(word.genderId).color;
+    if (genderColor) square.style.borderColor = genderColor;
+    imagesRowEl.appendChild(square);
+
+    const candidates = wordImageCandidates(word);
+    if (candidates.length === 0) {
+      showTextFallback(square, word);
+      return;
+    }
+
+    const img = document.createElement("img");
+    img.alt = word.word;
+    square.appendChild(img);
+    let i = 0;
+    function tryNext() {
+      if (i >= candidates.length) {
+        showTextFallback(square, word);
+        return;
+      }
+      img.src = candidates[i];
+      i++;
+    }
+    img.onerror = tryNext;
+    tryNext();
+  }
+
+  // A word the phrase never tagged as taught vocabulary at all (an article,
+  // pronoun, or other connecting word with no word_id in this sentence) has
+  // no gender/filename data to draw on — it always gets a plain text square,
+  // marked with a beige border to read as a distinct "not a learned word"
+  // state from the taught squares around it.
+  function addUntaughtSquare(wordText) {
+    const square = document.createElement("div");
+    square.className = "phrase-image-square";
+    square.style.borderColor = "beige";
+    imagesRowEl.appendChild(square);
+    showTextFallback(square, { word: wordText });
+  }
+
+  // One square per word of the sentence, taught or not, left-to-right —
+  // never skipped, so the row always lines up one-to-one with every word of
+  // the sentence instead of only its taught vocabulary.
   function renderImagesRow(round) {
     imagesRowEl.innerHTML = "";
-    for (const word of round.correctWords) {
-      const square = document.createElement("div");
-      square.className = "phrase-image-square";
-      const genderColor = getGender(word.genderId).color;
-      if (genderColor) square.style.borderColor = genderColor;
-      imagesRowEl.appendChild(square);
-
-      const candidates = wordImageCandidates(word);
-      if (candidates.length === 0) {
-        showTextFallback(square, word);
-        continue;
-      }
-
-      const img = document.createElement("img");
-      img.alt = word.word;
-      square.appendChild(img);
-      let i = 0;
-      function tryNext() {
-        if (i >= candidates.length) {
-          showTextFallback(square, word);
-          return;
-        }
-        img.src = candidates[i];
-        i++;
-      }
-      img.onerror = tryNext;
-      tryNext();
-    }
+    walkSentenceWords(
+      round,
+      (gapText) => { for (const w of tokenizeGapWords(gapText)) addUntaughtSquare(w); },
+      (expected) => addTaughtSquare(expected),
+    );
   }
 
   function renderAudioArea() {
