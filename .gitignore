@@ -11,3 +11,4 @@ backend/readmore_adaptation/
 backend/prompts/reports/
 backend/prompts/unresolved_items/
 readmore_adaptation/
+/node_modules/
