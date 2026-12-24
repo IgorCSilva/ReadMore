@@ -356,6 +356,35 @@ describe('Phrases', () => {
     }
   })
 
+  it('blanks out a Korean particle/copula ending glued onto an untaught stem on its LEFT', async () => {
+    // Regression test: "마리나예요" is "마리나" (an untaught proper noun, never
+    // tagged as a word_id) + "예요" (a taught copula ending) glued together
+    // with no space. Unlike the noun+trailing-particle case above, here the
+    // taught word is on the right of the glue point, so a left-boundary
+    // check (character before the match isn't a letter) used to reject it:
+    // "나" immediately precedes "예요" with no separator.
+    const EYO = word('wd-0401', '예요')
+    const topic = {
+      word_ids: ['wd-0401'],
+      phrases: [{ id: 'sent-ko-2', sentence: '마리나예요.', word_ids: ['wd-0401'] }],
+    }
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-ko', words: [EYO] })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-ko', topic)
+
+      await wrapper.find('#phrase-toggle-btn').trigger('click') // audio -> blanks
+      const display = wrapper.find('#phrase-sentence-display')
+
+      expect(display.text()).not.toContain('예요')
+      expect(display.html().match(/phrase-blank/g)).toHaveLength(1)
+      expect(display.text()).toContain('마리나') // untaught stem stays visible
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
   // No gap words between "Padre" and "madre" on purpose — this test is
   // about per-word image/border rendering, not the separate gap-word
   // behavior covered by its own test below.
