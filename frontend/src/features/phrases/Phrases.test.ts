@@ -312,6 +312,50 @@ describe('Phrases', () => {
     }
   })
 
+  it('blanks out Korean words glued to a following particle/ending with no space', async () => {
+    // Regression test: Korean has no spaces between a word and the
+    // particle/ending glued onto it (e.g. "아침" + "에" -> "아침에", "저" + "는"
+    // -> "저는"). findWordMatch used to require a non-letter character on
+    // BOTH sides of a match, so these never matched and were left fully
+    // revealed instead of blanked.
+    const ACHIM = word('wd-0301', '아침')
+    const JEO = word('wd-0302', '저')
+    const NEUN = word('wd-0303', '는')
+    const JAL = word('wd-0304', '잘')
+    const JINAEYO = word('wd-0305', '지내요')
+    const words = [ACHIM, JEO, NEUN, JAL, JINAEYO]
+    const topic = {
+      word_ids: ['wd-0301', 'wd-0302', 'wd-0303', 'wd-0304', 'wd-0305'],
+      phrases: [
+        {
+          id: 'sent-ko-1',
+          sentence: '아침에 저는 잘 지내요.',
+          word_ids: ['wd-0301', 'wd-0302', 'wd-0303', 'wd-0304', 'wd-0305'],
+        },
+      ],
+    }
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-ko', words })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-ko', topic)
+
+      await wrapper.find('#phrase-toggle-btn').trigger('click') // audio -> blanks
+      const display = wrapper.find('#phrase-sentence-display')
+      const html = display.html()
+
+      expect(display.text()).not.toContain('아침')
+      expect(display.text()).not.toContain('저')
+      expect(display.text()).not.toContain('는')
+      expect(display.text()).not.toContain('잘')
+      expect(display.text()).not.toContain('지내요')
+      expect(html.match(/phrase-blank/g)).toHaveLength(5)
+      expect(display.text()).toContain('에') // particle stays as plain gap text
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
   // No gap words between "Padre" and "madre" on purpose — this test is
   // about per-word image/border rendering, not the separate gap-word
   // behavior covered by its own test below.
