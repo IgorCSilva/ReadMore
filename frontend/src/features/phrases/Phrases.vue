@@ -99,14 +99,19 @@ const FRENCH_ELISIONS = {
   que: "qu'", ce: "c'",
 };
 
-// Korean and Japanese glue particles/endings directly onto the preceding
-// word with no space (e.g. "아침" + "에" -> "아침에", "日本" + "に" -> "日本に"),
-// so a trailing letter-boundary check never fires for either — only the
-// start needs anchoring (which also keeps the match from firing mid-word,
-// e.g. "학교" inside "중학교"). Mirrors backend/app/domain/text_boundaries.py's
-// _korean_boundary/_japanese_boundary (duplicated here, same reasoning as
-// FRENCH_ELISIONS above, since nothing is shared between backend/frontend).
-const NO_TRAILING_BOUNDARY_LANGS = new Set(["ko", "ja"]);
+// Korean and Japanese words glue directly onto a neighboring word with no
+// space at all, on EITHER side — a taught noun can have a particle glued
+// after it (아침 + 에 -> 아침에), and just as often a taught particle/copula
+// ending is glued onto an untaught stem before it (마리나 + 예요 -> 마리나예요,
+// where only "예요" is tagged as the phrase's taught word — "마리나" is an
+// untaught proper noun, same idea as an untagged gap word in any other
+// language). A letter-boundary check on either side only ever covers one
+// of those two shapes and rejects the other, so both target languages
+// skip boundary checks entirely here and rely on round.correctWords/
+// word_ids being authored in the sentence's actual left-to-right order
+// (walkSentenceWords's cursor) to land each match on the right occurrence
+// instead of an unrelated earlier one.
+const UNBOUNDED_LANGS = new Set(["ko", "ja"]);
 
 function escapeRegExp(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -121,23 +126,26 @@ function escapeRegExp(str) {
 //
 // When `needle` has a French elision form, the elided surface (e.g. "j'")
 // is also accepted. It only needs a clean boundary on its left — the
-// right side is, by definition, glued straight onto the next word. Same
-// left-only relaxation applies whenever `targetLang` is in
-// NO_TRAILING_BOUNDARY_LANGS, since there the right side is *always*
-// glued onto whatever comes next, not just for a fixed elision list.
+// right side is, by definition, glued straight onto the next word. No
+// boundary check at all applies whenever `targetLang` is in
+// UNBOUNDED_LANGS — see its comment for why neither side is reliable
+// there — so the leftmost regex match (in sentence order) is accepted
+// outright.
 function findWordMatch(haystack, needle, targetLang) {
   const elision = FRENCH_ELISIONS[needle.toLowerCase()];
   const pattern = elision
     ? new RegExp(`${escapeRegExp(needle)}|${escapeRegExp(elision)}`, "giu")
     : new RegExp(escapeRegExp(needle), "giu");
-  const skipTrailingBoundary = NO_TRAILING_BOUNDARY_LANGS.has(targetLang);
+  if (UNBOUNDED_LANGS.has(targetLang)) {
+    return pattern.exec(haystack);
+  }
   let match;
   while ((match = pattern.exec(haystack))) {
     const isElided = elision && match[0].toLowerCase() === elision.toLowerCase();
     const before = haystack[match.index - 1];
     const after = haystack[match.index + match[0].length];
     const beforeOk = !(before && LETTER_RE.test(before));
-    const afterOk = isElided || skipTrailingBoundary || !(after && LETTER_RE.test(after));
+    const afterOk = isElided || !(after && LETTER_RE.test(after));
     if (beforeOk && afterOk) {
       return match;
     }
