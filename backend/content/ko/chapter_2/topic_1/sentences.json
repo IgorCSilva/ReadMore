@@ -1,0 +1,534 @@
+[
+  {
+    "id": "ko-sent-0433",
+    "sentence": "하루가 아주 빨리 가요.",
+    "word_ids": [
+      "ko-wd-0145",
+      "ko-wd-0073",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0434",
+    "sentence": "제 하루는 아침에 시작해요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0145",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0071"
+    ]
+  },
+  {
+    "id": "ko-sent-0435",
+    "sentence": "그들은 하루 종일 일해요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0145",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0436",
+    "sentence": "저는 매일 빵을 먹어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0099",
+      "ko-wd-0153",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0437",
+    "sentence": "그는 매일 열심히 일해요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0438",
+    "sentence": "우리는 매일 저녁에 쉬어요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0159"
+    ]
+  },
+  {
+    "id": "ko-sent-0439",
+    "sentence": "저는 보통 일곱 시에 일어나요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0147",
+      "ko-wd-0124",
+      "ko-wd-0129",
+      "ko-wd-0071",
+      "ko-wd-0075"
+    ]
+  },
+  {
+    "id": "ko-sent-0440",
+    "sentence": "그녀는 보통 커피를 마셔요.",
+    "word_ids": [
+      "ko-wd-0047",
+      "ko-wd-0026",
+      "ko-wd-0147",
+      "ko-wd-0097",
+      "ko-wd-0154"
+    ]
+  },
+  {
+    "id": "ko-sent-0441",
+    "sentence": "보통 아버지가 먼저 돌아와요.",
+    "word_ids": [
+      "ko-wd-0147",
+      "ko-wd-0028",
+      "ko-wd-0073",
+      "ko-wd-0148",
+      "ko-wd-0158"
+    ]
+  },
+  {
+    "id": "ko-sent-0442",
+    "sentence": "먼저 물을 마셔요.",
+    "word_ids": [
+      "ko-wd-0148",
+      "ko-wd-0096",
+      "ko-wd-0153"
+    ]
+  },
+  {
+    "id": "ko-sent-0443",
+    "sentence": "저는 먼저 밥을 먹어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0148",
+      "ko-wd-0100",
+      "ko-wd-0153",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0444",
+    "sentence": "먼저 방을 치워요. 그다음에 쉬어요.",
+    "word_ids": [
+      "ko-wd-0148",
+      "ko-wd-0053",
+      "ko-wd-0153",
+      "ko-wd-0090",
+      "ko-wd-0159"
+    ]
+  },
+  {
+    "id": "ko-sent-0445",
+    "sentence": "저는 빵을 먹어요. 그리고 우유를 마셔요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0099",
+      "ko-wd-0153",
+      "ko-wd-0156",
+      "ko-wd-0149",
+      "ko-wd-0098",
+      "ko-wd-0154"
+    ]
+  },
+  {
+    "id": "ko-sent-0446",
+    "sentence": "그는 일해요. 그리고 집에 돌아와요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0026",
+      "ko-wd-0157",
+      "ko-wd-0149",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0158"
+    ]
+  },
+  {
+    "id": "ko-sent-0447",
+    "sentence": "어머니는 과일을 좋아해요. 그리고 채소도 좋아해요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0026",
+      "ko-wd-0104",
+      "ko-wd-0153",
+      "ko-wd-0149",
+      "ko-wd-0106"
+    ]
+  },
+  {
+    "id": "ko-sent-0448",
+    "sentence": "저는 많이 일해요. 그래서 저녁에 쉬어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0112",
+      "ko-wd-0157",
+      "ko-wd-0150",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0159"
+    ]
+  },
+  {
+    "id": "ko-sent-0449",
+    "sentence": "오늘은 아주 바빠요. 그래서 조금 피곤해요.",
+    "word_ids": [
+      "ko-wd-0132",
+      "ko-wd-0025",
+      "ko-wd-0150",
+      "ko-wd-0113"
+    ]
+  },
+  {
+    "id": "ko-sent-0450",
+    "sentence": "그들은 늦게 자요. 그래서 아침에 늦게 일어나요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0160",
+      "ko-wd-0150",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0075"
+    ]
+  },
+  {
+    "id": "ko-sent-0451",
+    "sentence": "마지막으로 텔레비전을 봐요.",
+    "word_ids": [
+      "ko-wd-0151",
+      "ko-wd-0064",
+      "ko-wd-0153"
+    ]
+  },
+  {
+    "id": "ko-sent-0452",
+    "sentence": "마지막으로 창문을 닫아요.",
+    "word_ids": [
+      "ko-wd-0151",
+      "ko-wd-0058",
+      "ko-wd-0153"
+    ]
+  },
+  {
+    "id": "ko-sent-0453",
+    "sentence": "마지막으로 그는 밤에 자요.",
+    "word_ids": [
+      "ko-wd-0151",
+      "ko-wd-0046",
+      "ko-wd-0026",
+      "ko-wd-0010",
+      "ko-wd-0071",
+      "ko-wd-0160"
+    ]
+  },
+  {
+    "id": "ko-sent-0454",
+    "sentence": "그들은 매일 같이 일해요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0146",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0455",
+    "sentence": "그들은 아침에 빵을 먹어요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0099",
+      "ko-wd-0153",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0456",
+    "sentence": "그들이 지금 집에 돌아와요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0072",
+      "ko-wd-0131",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0158"
+    ]
+  },
+  {
+    "id": "ko-sent-0457",
+    "sentence": "저는 밥을 먹어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0100",
+      "ko-wd-0153",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0458",
+    "sentence": "어머니가 빵을 만들어요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0099",
+      "ko-wd-0153"
+    ]
+  },
+  {
+    "id": "ko-sent-0459",
+    "sentence": "그는 과일을 좋아해요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0026",
+      "ko-wd-0104",
+      "ko-wd-0153"
+    ]
+  },
+  {
+    "id": "ko-sent-0460",
+    "sentence": "저는 커피를 마셔요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0097",
+      "ko-wd-0154"
+    ]
+  },
+  {
+    "id": "ko-sent-0461",
+    "sentence": "누나가 사과를 먹어요.",
+    "word_ids": [
+      "ko-wd-0034",
+      "ko-wd-0073",
+      "ko-wd-0105",
+      "ko-wd-0154",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0462",
+    "sentence": "그녀는 우유를 좋아해요.",
+    "word_ids": [
+      "ko-wd-0047",
+      "ko-wd-0026",
+      "ko-wd-0098",
+      "ko-wd-0154"
+    ]
+  },
+  {
+    "id": "ko-sent-0463",
+    "sentence": "저는 지금 집에 가요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0131",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0464",
+    "sentence": "그들은 매일 학교에 가요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0146",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0465",
+    "sentence": "아버지는 오후에 가요.",
+    "word_ids": [
+      "ko-wd-0028",
+      "ko-wd-0026",
+      "ko-wd-0008",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0466",
+    "sentence": "저는 아침에 계란을 먹어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0103",
+      "ko-wd-0153",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0467",
+    "sentence": "그녀는 고기를 먹어요.",
+    "word_ids": [
+      "ko-wd-0047",
+      "ko-wd-0026",
+      "ko-wd-0102",
+      "ko-wd-0154",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0468",
+    "sentence": "우리는 저녁에 음식을 먹어요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0094",
+      "ko-wd-0153",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0469",
+    "sentence": "아버지는 매일 일해요.",
+    "word_ids": [
+      "ko-wd-0028",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0470",
+    "sentence": "그들은 오후에 일해요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0008",
+      "ko-wd-0071",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0471",
+    "sentence": "저는 오늘 많이 일해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0132",
+      "ko-wd-0112",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0472",
+    "sentence": "그는 저녁에 돌아와요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0026",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0158"
+    ]
+  },
+  {
+    "id": "ko-sent-0473",
+    "sentence": "어머니가 지금 집에 돌아와요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0131",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0158"
+    ]
+  },
+  {
+    "id": "ko-sent-0474",
+    "sentence": "저는 밤에 돌아와요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0010",
+      "ko-wd-0071",
+      "ko-wd-0158"
+    ]
+  },
+  {
+    "id": "ko-sent-0475",
+    "sentence": "저는 일요일에 쉬어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0143",
+      "ko-wd-0071",
+      "ko-wd-0159"
+    ]
+  },
+  {
+    "id": "ko-sent-0476",
+    "sentence": "그들은 조금 쉬어요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0113",
+      "ko-wd-0159"
+    ]
+  },
+  {
+    "id": "ko-sent-0477",
+    "sentence": "오후에 잠깐 쉬어요.",
+    "word_ids": [
+      "ko-wd-0008",
+      "ko-wd-0071",
+      "ko-wd-0159"
+    ]
+  },
+  {
+    "id": "ko-sent-0478",
+    "sentence": "저는 밤에 자요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0010",
+      "ko-wd-0071",
+      "ko-wd-0160"
+    ]
+  },
+  {
+    "id": "ko-sent-0479",
+    "sentence": "그녀는 보통 일찍 자요.",
+    "word_ids": [
+      "ko-wd-0047",
+      "ko-wd-0026",
+      "ko-wd-0147",
+      "ko-wd-0160"
+    ]
+  },
+  {
+    "id": "ko-sent-0480",
+    "sentence": "그들은 지금 자요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0131",
+      "ko-wd-0160"
+    ]
+  }
+]

@@ -862,5 +862,629 @@
     "root_word_id": "wd-0341",
     "word": "주",
     "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0145",
+    "root_word_id": "wd-0850",
+    "word": "하루",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0146",
+    "root_word_id": "wd-0851",
+    "word": "매일",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0147",
+    "root_word_id": "wd-0852",
+    "word": "보통",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0148",
+    "root_word_id": "wd-0853",
+    "word": "먼저",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0149",
+    "root_word_id": "wd-0854",
+    "word": "그리고",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0150",
+    "root_word_id": "wd-0365",
+    "word": "그래서",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0151",
+    "root_word_id": "wd-0855",
+    "word": "마지막으로",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0152",
+    "root_word_id": "wd-0020",
+    "word": "그들",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0153",
+    "root_word_id": "wd-0856",
+    "word": "을",
+    "particle_type": "object"
+  },
+  {
+    "word_id": "ko-wd-0154",
+    "root_word_id": "wd-0857",
+    "word": "를",
+    "particle_type": "object"
+  },
+  {
+    "word_id": "ko-wd-0155",
+    "root_word_id": "wd-0858",
+    "word": "가요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0156",
+    "root_word_id": "wd-0859",
+    "word": "먹어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0157",
+    "root_word_id": "wd-0860",
+    "word": "일해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0158",
+    "root_word_id": "wd-0861",
+    "word": "돌아와요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0159",
+    "root_word_id": "wd-0862",
+    "word": "쉬어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0160",
+    "root_word_id": "wd-0863",
+    "word": "자요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0161",
+    "root_word_id": "wd-0369",
+    "word": "어느 날",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0162",
+    "root_word_id": "wd-0366",
+    "word": "갑자기",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0163",
+    "root_word_id": "wd-0864",
+    "word": "그때",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0164",
+    "root_word_id": "wd-0367",
+    "word": "하지만",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0165",
+    "root_word_id": "wd-0368",
+    "word": "왜냐하면",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0166",
+    "root_word_id": "wd-0081",
+    "word": "친구",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0167",
+    "root_word_id": "wd-0379",
+    "word": "선물",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0168",
+    "root_word_id": "wd-0865",
+    "word": "상자",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0169",
+    "root_word_id": "wd-0866",
+    "word": "편지",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0170",
+    "root_word_id": "wd-0867",
+    "word": "와요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0171",
+    "root_word_id": "wd-0868",
+    "word": "봐요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0172",
+    "root_word_id": "wd-0869",
+    "word": "열어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0173",
+    "root_word_id": "wd-0870",
+    "word": "줘요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0174",
+    "root_word_id": "wd-0871",
+    "word": "말해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0175",
+    "root_word_id": "wd-0872",
+    "word": "놀라요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0176",
+    "root_word_id": "wd-0873",
+    "word": "웃어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0177",
+    "root_word_id": "wd-0874",
+    "word": "울어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0178",
+    "root_word_id": "wd-0875",
+    "word": "기다려요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0179",
+    "root_word_id": "wd-0404",
+    "word": "처음",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0180",
+    "root_word_id": "wd-0006",
+    "word": "뭐",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0181",
+    "root_word_id": "wd-0049",
+    "word": "어디",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0182",
+    "root_word_id": "wd-0383",
+    "word": "사람",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0183",
+    "root_word_id": "wd-0121",
+    "word": "나라",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0184",
+    "root_word_id": "wd-0876",
+    "word": "직업",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0185",
+    "root_word_id": "wd-0877",
+    "word": "학생",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0186",
+    "root_word_id": "wd-0878",
+    "word": "선생님",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0187",
+    "root_word_id": "wd-0879",
+    "word": "회사",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0188",
+    "root_word_id": "wd-0880",
+    "word": "만나요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0189",
+    "root_word_id": "wd-0881",
+    "word": "인사해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0190",
+    "root_word_id": "wd-0882",
+    "word": "소개해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0191",
+    "root_word_id": "wd-0883",
+    "word": "물어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0192",
+    "root_word_id": "wd-0884",
+    "word": "대답해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0193",
+    "root_word_id": "wd-0885",
+    "word": "알아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0194",
+    "root_word_id": "wd-0886",
+    "word": "살아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0195",
+    "root_word_id": "wd-0887",
+    "word": "공부해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0196",
+    "root_word_id": "wd-0014",
+    "word": "반가워요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0197",
+    "root_word_id": "wd-0405",
+    "word": "동물",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0198",
+    "root_word_id": "wd-0406",
+    "word": "강아지",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0199",
+    "root_word_id": "wd-0407",
+    "word": "고양이",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0200",
+    "root_word_id": "wd-0408",
+    "word": "새",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0201",
+    "root_word_id": "wd-0062",
+    "word": "작아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0202",
+    "root_word_id": "wd-0061",
+    "word": "커요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0203",
+    "root_word_id": "wd-0410",
+    "word": "달려요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0204",
+    "root_word_id": "wd-0793",
+    "word": "뛰어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0205",
+    "root_word_id": "wd-0411",
+    "word": "걸어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0206",
+    "root_word_id": "wd-0412",
+    "word": "놀아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0207",
+    "root_word_id": "wd-0413",
+    "word": "짖어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0208",
+    "root_word_id": "wd-0415",
+    "word": "날아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0209",
+    "root_word_id": "wd-0888",
+    "word": "쫓아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0210",
+    "root_word_id": "wd-0889",
+    "word": "숨어요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0211",
+    "root_word_id": "wd-0417",
+    "word": "가까이",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0212",
+    "root_word_id": "wd-0143",
+    "word": "멀리",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0213",
+    "root_word_id": "wd-0418",
+    "word": "길",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0214",
+    "root_word_id": "wd-0420",
+    "word": "모퉁이",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0215",
+    "root_word_id": "wd-0800",
+    "word": "은행",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0216",
+    "root_word_id": "wd-0425",
+    "word": "신호등",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0217",
+    "root_word_id": "wd-0140",
+    "word": "지도",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0218",
+    "root_word_id": "wd-0428",
+    "word": "왼쪽",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0219",
+    "root_word_id": "wd-0429",
+    "word": "오른쪽",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0220",
+    "root_word_id": "wd-0430",
+    "word": "똑바로",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0221",
+    "root_word_id": "wd-0431",
+    "word": "앞",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0222",
+    "root_word_id": "wd-0890",
+    "word": "뒤",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0223",
+    "root_word_id": "wd-0891",
+    "word": "옆",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0224",
+    "root_word_id": "wd-0432",
+    "word": "사이",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0225",
+    "root_word_id": "wd-0433",
+    "word": "로",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0226",
+    "root_word_id": "wd-0892",
+    "word": "으로",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0227",
+    "root_word_id": "wd-0437",
+    "word": "건너요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0228",
+    "root_word_id": "wd-0438",
+    "word": "돌아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0229",
+    "root_word_id": "wd-0439",
+    "word": "지나요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0230",
+    "root_word_id": "wd-0632",
+    "word": "찾아요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0231",
+    "root_word_id": "wd-0209",
+    "word": "버스",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0232",
+    "root_word_id": "wd-0440",
+    "word": "자동차",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0233",
+    "root_word_id": "wd-0041",
+    "word": "택시",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0234",
+    "root_word_id": "wd-0441",
+    "word": "기차",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0235",
+    "root_word_id": "wd-0442",
+    "word": "지하철",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0236",
+    "root_word_id": "wd-0443",
+    "word": "비행기",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0237",
+    "root_word_id": "wd-0444",
+    "word": "자전거",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0238",
+    "root_word_id": "wd-0445",
+    "word": "역",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0239",
+    "root_word_id": "wd-0446",
+    "word": "정류장",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0240",
+    "root_word_id": "wd-0447",
+    "word": "승객",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0241",
+    "root_word_id": "wd-0448",
+    "word": "운전사",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0242",
+    "root_word_id": "wd-0449",
+    "word": "표",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0243",
+    "root_word_id": "wd-0450",
+    "word": "타요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0244",
+    "root_word_id": "wd-0451",
+    "word": "내려요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0245",
+    "root_word_id": "wd-0893",
+    "word": "도착해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0246",
+    "root_word_id": "wd-0453",
+    "word": "출발해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0247",
+    "root_word_id": "wd-0452",
+    "word": "여행해요",
+    "particle_type": "not_apply"
+  },
+  {
+    "word_id": "ko-wd-0248",
+    "root_word_id": "wd-0454",
+    "word": "운전해요",
+    "particle_type": "not_apply"
   }
 ]
