@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Esse **새** **날아요** bastante **가까이** do chão."
+  },
+  {
+    "sentence_number": 2,
+    "content": "O **강아지** da vizinha **짖어요** durante a madrugada."
+  },
+  {
+    "sentence_number": 3,
+    "content": "O **강아지** **달려요**, **그리고** o **고양이** **숨어요**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "Mariana **만나요** o **강아지** da vizinha."
+  },
+  {
+    "sentence_number": 5,
+    "content": "O **고양이** **뛰어요** sobre o muro."
+  },
+  {
+    "sentence_number": 6,
+    "content": "O **강아지** **놀아요** junto de Sofia."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Mariana **만나요** o **동물** novo da vizinha."
+  },
+  {
+    "sentence_number": 8,
+    "content": "O **동물** **걸어요** devagar, **하지만** fica **가까이**."
+  },
+  {
+    "sentence_number": 9,
+    "content": "O **강아지** **뛰어요** quando Lucas chega."
+  },
+  {
+    "sentence_number": 10,
+    "content": "O **선생님** **봐요** o **고양이** pela **창문**."
+  },
+  {
+    "sentence_number": 11,
+    "content": "Esse **고양이** **쫓아요** bastante."
+  },
+  {
+    "sentence_number": 12,
+    "content": "Aquele **동물** **뛰어요** **멀리** pela grama."
+  },
+  {
+    "sentence_number": 13,
+    "content": "O **고양이** **자요** durante o almoço."
+  },
+  {
+    "sentence_number": 14,
+    "content": "Mariana **봐요** o **고양이** sobre a **의자**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Esse **동물** fica **커요**, **하지만** **걸어요** devagar."
+  },
+  {
+    "sentence_number": 16,
+    "content": "O **강아지** de Lucas **쫓아요** o **고양이**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "O **새** **숨어요** **가까이** do telhado."
+  },
+  {
+    "sentence_number": 18,
+    "content": "O **강아지** **짖어요** quando o **고양이** passa."
+  },
+  {
+    "sentence_number": 19,
+    "content": "Esse **강아지** **달려요** pelo quintal."
+  },
+  {
+    "sentence_number": 20,
+    "content": "O **새** **날아요** **멀리** durante a manhã."
+  },
+  {
+    "sentence_number": 21,
+    "content": "O **동물** **숨어요** quando alguém **와요**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Aquele **새** **날아요** bastante **멀리**."
+  },
+  {
+    "sentence_number": 23,
+    "content": "O **강아지** de Mariana fica **작아요** ainda."
+  },
+  {
+    "sentence_number": 24,
+    "content": "O **동물** **쫓아요** a sombra durante a manhã."
+  },
+  {
+    "sentence_number": 25,
+    "content": "Sofia **달려요** pela praça durante o treino."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Esse **강아지** **커요**, **그래서** **달려요** rapidamente."
+  },
+  {
+    "sentence_number": 27,
+    "content": "O **고양이** **걸어요** sobre o muro."
+  },
+  {
+    "sentence_number": 28,
+    "content": "O **새** **날아요** até a árvore."
+  },
+  {
+    "sentence_number": 29,
+    "content": "Mariana **물어요** sobre esse **동물**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "Esse **새** novo fica **작아요** ainda."
+  },
+  {
+    "sentence_number": 31,
+    "content": "Esse **강아지** **놀아요** junto da **가족**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Mariana **알아요** cada **동물** desse parque."
+  },
+  {
+    "sentence_number": 33,
+    "content": "O **고양이** fica **멀리** do **강아지**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "O **강아지** **쫓아요** Lucas até o portão."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Aquele **동물** do zoológico fica **커요**."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Aquele **고양이** da loja fica **커요**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "O **고양이** fica **가까이** da **문**."
+  },
+  {
+    "sentence_number": 38,
+    "content": "O **강아지** **달려요** bastante **멀리**."
+  },
+  {
+    "sentence_number": 39,
+    "content": "O **강아지** **달려요** **멀리**, **그리고** Sofia **기다려요**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "O **강아지** **짖어요** durante a madrugada."
+  },
+  {
+    "sentence_number": 41,
+    "content": "O **고양이** **쫓아요** o **새**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "Lucas **놀아요** junto do **고양이**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "O **강아지** **숨어요** sob a **침대**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "O **강아지** do vizinho fica **커요** bastante."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Sofia **봐요** o **동물** pela **창문**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "O **강아지** **걸어요** devagar pela rua."
+  },
+  {
+    "sentence_number": 47,
+    "content": "O **고양이** **숨어요** **멀리** do **강아지**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "O **새** **걸어요** **가까이** do lago."
+  },
+  {
+    "sentence_number": 49,
+    "content": "O **고양이** fica **작아요**, **하지만** **뛰어요** bastante."
+  },
+  {
+    "sentence_number": 50,
+    "content": "Esse **새** fica **가까이** do ninho."
+  },
+  {
+    "sentence_number": 51,
+    "content": "O **고양이** **쫓아요** o **새**, **그리고** o **새** **날아요**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "O **동물** da loja fica **작아요**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "O **새** **날아요** quando o **고양이** **쫓아요**."
+  },
+  {
+    "sentence_number": 54,
+    "content": "O **새** fica **가까이**, **하지만** **날아요** rapidamente."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Sofia **놀아요** pelo quintal."
+  },
+  {
+    "sentence_number": 56,
+    "content": "Mariana **달려요** quando o **강아지** **짖어요**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Sofia **알아요** o **이름** desse **강아지**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "O **강아지** **뛰어요**, **그래서** o **고양이** **달려요**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "O **고양이** **뛰어요** até a **의자**."
+  },
+  {
+    "sentence_number": 60,
+    "content": "O **새** **날아요** sobre o telhado."
+  },
+  {
+    "sentence_number": 61,
+    "content": "Aquele **강아지** fica **작아요**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "O **고양이** da Sofia **놀아요** sozinho."
+  },
+  {
+    "sentence_number": 63,
+    "content": "Sofia **봐요** o **강아지** pela **문**."
+  },
+  {
+    "sentence_number": 64,
+    "content": "O **새** **날아요**, **하지만** o **고양이** **뛰어요**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "Esse **새** fica **커요** quando **열어요** as asas."
+  },
+  {
+    "sentence_number": 66,
+    "content": "O **동물** da vizinha **숨어요** atrás do portão."
+  },
+  {
+    "sentence_number": 67,
+    "content": "O **새** **숨어요** entre as folhas."
+  },
+  {
+    "sentence_number": 68,
+    "content": "O **새** **놀아요** pelo jardim."
+  },
+  {
+    "sentence_number": 69,
+    "content": "O **강아지** fica **가까이** do portão."
+  },
+  {
+    "sentence_number": 70,
+    "content": "Esse **새** **숨어요** durante a chuva."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Cada **동물** da fazenda **놀아요** durante a manhã."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Lucas **놀아요** junto do **강아지**, **그리고** Sofia **봐요**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Sofia **봐요** o **새** pela **창문**."
+  },
+  {
+    "sentence_number": 74,
+    "content": "O **새** **놀아요** **가까이** do ninho."
+  },
+  {
+    "sentence_number": 75,
+    "content": "Sofia **걸어요** devagar junto do **강아지**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "O **새** **뛰어요** pela grama."
+  },
+  {
+    "sentence_number": 77,
+    "content": "Esse **동물** **걸어요** devagar pela trilha."
+  },
+  {
+    "sentence_number": 78,
+    "content": "O **고양이** **숨어요** quando o **강아지** **짖어요**."
+  },
+  {
+    "sentence_number": 79,
+    "content": "Esse **동물** **뛰어요** bastante."
+  },
+  {
+    "sentence_number": 80,
+    "content": "Lucas **쫓아요** o **강아지** pelo quintal."
+  },
+  {
+    "sentence_number": 81,
+    "content": "O **새** **걸어요** devagar pela grama."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Lucas **달려요** junto do **강아지**."
+  },
+  {
+    "sentence_number": 83,
+    "content": "Lucas **걸어요** até a **회사**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "Esse **강아지** **짖어요** bastante."
+  },
+  {
+    "sentence_number": 85,
+    "content": "Esse **고양이** **뛰어요** sobre a **테이블**."
+  },
+  {
+    "sentence_number": 86,
+    "content": "O **강아지** **짖어요**, **그래서** o **고양이** **숨어요**."
+  },
+  {
+    "sentence_number": 87,
+    "content": "O **강아지** **놀아요** bastante quando Mariana chega."
+  },
+  {
+    "sentence_number": 88,
+    "content": "Esse **고양이** **숨어요** bastante."
+  },
+  {
+    "sentence_number": 89,
+    "content": "O **고양이** **숨어요** dentro do **상자**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "Esse **동물** **걸어요** **멀리** pela trilha."
+  },
+  {
+    "sentence_number": 91,
+    "content": "O filhote da vizinha fica **작아요**."
+  },
+  {
+    "sentence_number": 92,
+    "content": "Esse **강아지** **달려요** bastante durante o treino."
+  },
+  {
+    "sentence_number": 93,
+    "content": "Esse **고양이** **놀아요** sozinho durante a manhã."
+  },
+  {
+    "sentence_number": 94,
+    "content": "O **강아지** **쫓아요** a bola pelo quintal."
+  },
+  {
+    "sentence_number": 95,
+    "content": "O **고양이** **자요**, **그리고** o **강아지** **달려요**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "O **학생** **놀아요** junto do **강아지**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "O **강아지** **짖어요** quando alguém **열어요** a **문**."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Mariana fica **가까이** do **강아지**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "O **동물** **달려요** até o portão."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Aquele **새** **날아요** sobre o rio."
+  }
+]

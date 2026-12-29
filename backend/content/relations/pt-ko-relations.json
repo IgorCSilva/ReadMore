@@ -3,22 +3,38 @@
     "topic_1": {
       "pt": {
         "oi": "안녕하세요",
-        "tchau": ["안녕히 가세요", "안녕히 계세요"],
-        "e": ["랑", "이랑"],
+        "tchau": [
+          "안녕히 가세요",
+          "안녕히 계세요"
+        ],
+        "e": [
+          "랑",
+          "이랑"
+        ],
         "bom": "좋아요",
         "boa": "좋아요",
         "dia": "아침",
         "tarde": "오후",
-        "noite": ["저녁", "밤"],
+        "noite": [
+          "저녁",
+          "밤"
+        ],
         "bem": "잘",
         "tudo": "다",
         "como": "어떻게",
         "você": "당신",
         "estou": "지내요",
         "está": "지내요",
-        "nome": ["이름", "은", "는"],
+        "nome": [
+          "이름",
+          "은",
+          "는"
+        ],
         "meu": "제",
-        "é": ["이에요", "예요"],
+        "é": [
+          "이에요",
+          "예요"
+        ],
         "eu": "저",
         "sim": "네",
         "não": "아니요",
@@ -34,8 +50,16 @@
         "mãe": "어머니",
         "filho": "아들",
         "filha": "딸",
-        "irmão": ["형", "오빠", "남동생"],
-        "irmã": ["누나", "언니", "여동생"],
+        "irmão": [
+          "형",
+          "오빠",
+          "남동생"
+        ],
+        "irmã": [
+          "누나",
+          "언니",
+          "여동생"
+        ],
         "avô": "할아버지",
         "avó": "할머니",
         "tio": "삼촌",
@@ -44,8 +68,14 @@
         "prima": "사촌",
         "marido": "남편",
         "esposa": "아내",
-        "seu": ["그의", "그녀의"],
-        "sua": ["그의", "그녀의"],
+        "seu": [
+          "그의",
+          "그녀의"
+        ],
+        "sua": [
+          "그의",
+          "그녀의"
+        ],
         "nós": "우리",
         "nosso": "우리",
         "nossa": "우리",
@@ -59,7 +89,10 @@
       "pt": {
         "casa": "집",
         "quarto": "방",
-        "sala": ["거실", "방"],
+        "sala": [
+          "거실",
+          "방"
+        ],
         "cozinha": "부엌",
         "banheiro": "화장실",
         "porta": "문",
@@ -104,7 +137,10 @@
         "levanto": "일어나요",
         "depois": "그다음에",
         "ter": "있다",
-        "fazer": ["하다", "만들다"]
+        "fazer": [
+          "하다",
+          "만들다"
+        ]
       }
     },
     "topic_5": {
@@ -167,6 +203,169 @@
         "sábado": "토요일",
         "domingo": "일요일",
         "semana": "주"
+      }
+    }
+  },
+  "chapter_2": {
+    "topic_1": {
+      "pt": {
+        "um dia": "하루",
+        "todos os dias": "매일",
+        "geralmente": "보통",
+        "normalmente": "보통",
+        "primeiro": "먼저",
+        "e então": "그리고",
+        "por isso": "그래서",
+        "finalmente": "마지막으로",
+        "por último": "마지막으로",
+        "eles": "그들",
+        "elas": "그들",
+        "vai": "가요",
+        "come": "먹어요",
+        "trabalha": "일해요",
+        "volta": "돌아와요",
+        "descansa": "쉬어요",
+        "dorme": "자요"
+      }
+    },
+    "topic_2": {
+      "pt": {
+        "certo dia": "어느 날",
+        "de repente": "갑자기",
+        "naquele momento": "그때",
+        "nesse momento": "그때",
+        "mas": "하지만",
+        "porque": "왜냐하면",
+        "amigo": "친구",
+        "amiga": "친구",
+        "presente": "선물",
+        "caixa": "상자",
+        "carta": "편지",
+        "vem": "와요",
+        "vê": "봐요",
+        "olha": "봐요",
+        "abre": "열어요",
+        "dá": "줘요",
+        "diz": "말해요",
+        "fala": "말해요",
+        "se surpreende": "놀라요",
+        "ri": "웃어요",
+        "sorri": "웃어요",
+        "chora": "울어요",
+        "espera": "기다려요"
+      }
+    },
+    "topic_3": {
+      "pt": {
+        "pela primeira vez": "처음",
+        "primeira vez": "처음",
+        "o que": "뭐",
+        "qual": "뭐",
+        "onde": "어디",
+        "pessoa": "사람",
+        "país": "나라",
+        "profissão": "직업",
+        "estudante": "학생",
+        "aluno": "학생",
+        "aluna": "학생",
+        "professor": "선생님",
+        "professora": "선생님",
+        "empresa": "회사",
+        "conhece": "만나요",
+        "encontra": "만나요",
+        "cumprimenta": "인사해요",
+        "apresenta": "소개해요",
+        "pergunta": "물어요",
+        "responde": "대답해요",
+        "sabe": "알아요",
+        "mora": "살아요",
+        "vive": "살아요",
+        "estuda": "공부해요",
+        "muito prazer": "반가워요",
+        "prazer": "반가워요"
+      }
+    },
+    "topic_4": {
+      "pt": {
+        "animal": "동물",
+        "animais": "동물",
+        "cachorro": "강아지",
+        "cachorrinho": "강아지",
+        "cão": "강아지",
+        "gato": "고양이",
+        "gata": "고양이",
+        "gatinho": "고양이",
+        "pássaro": "새",
+        "passarinho": "새",
+        "ave": "새",
+        "pequeno": "작아요",
+        "pequena": "작아요",
+        "grande": "커요",
+        "corre": "달려요",
+        "pula": "뛰어요",
+        "anda": "걸어요",
+        "caminha": "걸어요",
+        "brinca": "놀아요",
+        "late": "짖어요",
+        "voa": "날아요",
+        "persegue": "쫓아요",
+        "se esconde": "숨어요",
+        "perto": "가까이",
+        "longe": "멀리"
+      }
+    }
+  },
+  "chapter_3": {
+    "topic_1": {
+      "pt": {
+        "rua": "길",
+        "caminho": "길",
+        "esquina": "모퉁이",
+        "banco": "은행",
+        "semáforo": "신호등",
+        "sinal": "신호등",
+        "mapa": "지도",
+        "esquerda": "왼쪽",
+        "à esquerda": "왼쪽",
+        "direita": "오른쪽",
+        "à direita": "오른쪽",
+        "reto": "똑바로",
+        "em frente": "똑바로",
+        "frente": "앞",
+        "atrás": "뒤",
+        "lado": "옆",
+        "ao lado": "옆",
+        "entre": "사이",
+        "atravessa": "건너요",
+        "cruza": "건너요",
+        "vira": "돌아요",
+        "dobra": "돌아요",
+        "passa": "지나요",
+        "procura": "찾아요"
+      }
+    },
+    "topic_2": {
+      "pt": {
+        "ônibus": "버스",
+        "carro": "자동차",
+        "automóvel": "자동차",
+        "táxi": "택시",
+        "trem": "기차",
+        "metrô": "지하철",
+        "avião": "비행기",
+        "bicicleta": "자전거",
+        "estação": "역",
+        "parada": "정류장",
+        "passageiro": "승객",
+        "motorista": "운전사",
+        "bilhete": "표",
+        "embarca": "타요",
+        "desce": "내려요",
+        "desembarca": "내려요",
+        "chega": "도착해요",
+        "parte": "출발해요",
+        "viaja": "여행해요",
+        "dirige": "운전해요"
       }
     }
   }

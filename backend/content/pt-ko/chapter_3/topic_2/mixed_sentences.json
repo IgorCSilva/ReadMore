@@ -1,0 +1,402 @@
+[
+  {
+    "sentence_number": 1,
+    "content": "Esse **운전사** **운전해요** devagar."
+  },
+  {
+    "sentence_number": 2,
+    "content": "O **역** novo fica **옆** da avenida."
+  },
+  {
+    "sentence_number": 3,
+    "content": "Lucas **알아요** esse **역** **랑** esse **정류장**."
+  },
+  {
+    "sentence_number": 4,
+    "content": "Sofia **찾아요** o **표** dessa viagem."
+  },
+  {
+    "sentence_number": 5,
+    "content": "Mariana **여행해요** **비행기****로**."
+  },
+  {
+    "sentence_number": 6,
+    "content": "Mariana **여행해요** **기차****로** cedo."
+  },
+  {
+    "sentence_number": 7,
+    "content": "Mariana **찾아요** esse **정류장**."
+  },
+  {
+    "sentence_number": 8,
+    "content": "O **기차** **도착해요** devagar."
+  },
+  {
+    "sentence_number": 9,
+    "content": "Sofia **도착해요** cedo."
+  },
+  {
+    "sentence_number": 10,
+    "content": "Lucas **운전해요** esse **자동차** devagar."
+  },
+  {
+    "sentence_number": 11,
+    "content": "Esse **비행기** **도착해요** devagar."
+  },
+  {
+    "sentence_number": 12,
+    "content": "Sofia **내려요** nesse **정류장**."
+  },
+  {
+    "sentence_number": 13,
+    "content": "Esse **택시** **지나요** pelo **모퉁이**, **그래서** Sofia **기다려요**."
+  },
+  {
+    "sentence_number": 14,
+    "content": "Lucas **가요** **자동차****로** até o **은행**."
+  },
+  {
+    "sentence_number": 15,
+    "content": "Esse **역** fica **가까이** do **은행**."
+  },
+  {
+    "sentence_number": 16,
+    "content": "O **운전사** **대답해요**: o **정류장** fica **왼쪽**."
+  },
+  {
+    "sentence_number": 17,
+    "content": "O **승객** **내려요** nesse **역**."
+  },
+  {
+    "sentence_number": 18,
+    "content": "O **자동차** fica **앞** da padaria."
+  },
+  {
+    "sentence_number": 19,
+    "content": "O **정류장** fica **사이** desses prédios."
+  },
+  {
+    "sentence_number": 20,
+    "content": "Esse **택시** fica **가까이** do **역**."
+  },
+  {
+    "sentence_number": 21,
+    "content": "Lucas **봐요** o **표** desse **기차**."
+  },
+  {
+    "sentence_number": 22,
+    "content": "Mariana **출발해요** rapidamente."
+  },
+  {
+    "sentence_number": 23,
+    "content": "Mariana **기다려요** o **버스** nesse **모퉁이**."
+  },
+  {
+    "sentence_number": 24,
+    "content": "Esse **지하철** fica **가까이** daqui."
+  },
+  {
+    "sentence_number": 25,
+    "content": "Esse **승객** **물어요** **어디** fica o **역**."
+  },
+  {
+    "sentence_number": 26,
+    "content": "Esse **정류장** fica **가까이** da escola."
+  },
+  {
+    "sentence_number": 27,
+    "content": "O **선생님** **여행해요** **비행기****로**."
+  },
+  {
+    "sentence_number": 28,
+    "content": "Lucas **도착해요** nesse **역**."
+  },
+  {
+    "sentence_number": 29,
+    "content": "Mariana **여행해요** **기차****로**."
+  },
+  {
+    "sentence_number": 30,
+    "content": "O **자전거** fica **뒤** da loja."
+  },
+  {
+    "sentence_number": 31,
+    "content": "O **승객** **타요** o **버스** nesse **정류장**."
+  },
+  {
+    "sentence_number": 32,
+    "content": "Esse **자전거** novo fica **작아요**."
+  },
+  {
+    "sentence_number": 33,
+    "content": "O **기차** **도착해요**, **그리고** o **승객** **내려요**."
+  },
+  {
+    "sentence_number": 34,
+    "content": "O **비행기** fica **커요** demais."
+  },
+  {
+    "sentence_number": 35,
+    "content": "Sofia **타요** o **버스**, **그래서** **도착해요** cedo."
+  },
+  {
+    "sentence_number": 36,
+    "content": "Sofia **타요** o **지하철** **매일**."
+  },
+  {
+    "sentence_number": 37,
+    "content": "Lucas **봐요** o **비행기** dessa plataforma."
+  },
+  {
+    "sentence_number": 38,
+    "content": "O **택시** **도착해요** **앞** da escola."
+  },
+  {
+    "sentence_number": 39,
+    "content": "O **역** fica **오른쪽**."
+  },
+  {
+    "sentence_number": 40,
+    "content": "Sofia **여행해요** **자동차****로**."
+  },
+  {
+    "sentence_number": 41,
+    "content": "Lucas **여행해요** **버스****로**."
+  },
+  {
+    "sentence_number": 42,
+    "content": "Lucas **봐요** o **기차** desse **역**."
+  },
+  {
+    "sentence_number": 43,
+    "content": "Sofia **물어요** **어디** fica esse **정류장**."
+  },
+  {
+    "sentence_number": 44,
+    "content": "Sofia **타요** o **버스** cedo."
+  },
+  {
+    "sentence_number": 45,
+    "content": "Mariana **찾아요** esse **표**."
+  },
+  {
+    "sentence_number": 46,
+    "content": "Sofia **타요** o **자전거** cedo."
+  },
+  {
+    "sentence_number": 47,
+    "content": "O **운전사** desse **버스** **알아요** esse **길**."
+  },
+  {
+    "sentence_number": 48,
+    "content": "Mariana **타요** o **택시** nessa praça."
+  },
+  {
+    "sentence_number": 49,
+    "content": "Sofia **운전해요** até a ponte."
+  },
+  {
+    "sentence_number": 50,
+    "content": "O **승객** **찾아요** o **표**, **그리고** **타요** o **비행기**."
+  },
+  {
+    "sentence_number": 51,
+    "content": "O **운전사** **기다려요** nesse **신호등**."
+  },
+  {
+    "sentence_number": 52,
+    "content": "O **자전거** **지나요** pelo **길**."
+  },
+  {
+    "sentence_number": 53,
+    "content": "O **지하철** **출발해요** rapidamente."
+  },
+  {
+    "sentence_number": 54,
+    "content": "Sofia **운전해요** esse **자동차**."
+  },
+  {
+    "sentence_number": 55,
+    "content": "Sofia **타요** o **비행기** cedo."
+  },
+  {
+    "sentence_number": 56,
+    "content": "O **운전사** **봐요** o **표**."
+  },
+  {
+    "sentence_number": 57,
+    "content": "Esse **기차** fica **커요**."
+  },
+  {
+    "sentence_number": 58,
+    "content": "O **승객** **내려요** desse **택시**."
+  },
+  {
+    "sentence_number": 59,
+    "content": "O **자동차** **지나요** pela ponte."
+  },
+  {
+    "sentence_number": 60,
+    "content": "Lucas **찾아요** esse **자전거**."
+  },
+  {
+    "sentence_number": 61,
+    "content": "O **기차** **출발해요** desse **역**."
+  },
+  {
+    "sentence_number": 62,
+    "content": "O **운전사** **운전해요** esse **버스**."
+  },
+  {
+    "sentence_number": 63,
+    "content": "O **기차** **도착해요** nessa cidade."
+  },
+  {
+    "sentence_number": 64,
+    "content": "O **버스** **출발해요** desse **정류장**."
+  },
+  {
+    "sentence_number": 65,
+    "content": "O **운전사** desse **택시** **기다려요** nesse **모퉁이**."
+  },
+  {
+    "sentence_number": 66,
+    "content": "Sofia **기다려요** o **기차** nesse **역**."
+  },
+  {
+    "sentence_number": 67,
+    "content": "Esse **자동차** novo fica **작아요**."
+  },
+  {
+    "sentence_number": 68,
+    "content": "Mariana **타요** o **자전거**, **하지만** a ponte fica **멀리**."
+  },
+  {
+    "sentence_number": 69,
+    "content": "Esse **버스** fica **커요** demais."
+  },
+  {
+    "sentence_number": 70,
+    "content": "O **학생** **타요** o **지하철** **매일**."
+  },
+  {
+    "sentence_number": 71,
+    "content": "Esse **표** fica **작아요**."
+  },
+  {
+    "sentence_number": 72,
+    "content": "Mariana **찾아요** o **역** nesse **지도**."
+  },
+  {
+    "sentence_number": 73,
+    "content": "Lucas **가요** **버스****로** até a praça."
+  },
+  {
+    "sentence_number": 74,
+    "content": "O **승객** desse **기차** **내려요** cedo."
+  },
+  {
+    "sentence_number": 75,
+    "content": "Lucas **가요** **지하철****로** até a **회사**."
+  },
+  {
+    "sentence_number": 76,
+    "content": "O **기차** **지나요** pelo túnel."
+  },
+  {
+    "sentence_number": 77,
+    "content": "O **정류장** fica **앞** da farmácia."
+  },
+  {
+    "sentence_number": 78,
+    "content": "Lucas **내려요** nessa plataforma."
+  },
+  {
+    "sentence_number": 79,
+    "content": "Sofia **가요** **택시****로** até o aeroporto."
+  },
+  {
+    "sentence_number": 80,
+    "content": "O **지하철** **지나요** embaixo da cidade."
+  },
+  {
+    "sentence_number": 81,
+    "content": "O **승객** **기다려요** nessa plataforma."
+  },
+  {
+    "sentence_number": 82,
+    "content": "Mariana **가요** **자전거****로** até a padaria."
+  },
+  {
+    "sentence_number": 83,
+    "content": "O **승객** **물어요** **어떻게** **가요** até o **역**."
+  },
+  {
+    "sentence_number": 84,
+    "content": "O **버스** **도착해요** nesse **정류장**."
+  },
+  {
+    "sentence_number": 85,
+    "content": "Lucas **찾아요** esse **택시** nessa avenida."
+  },
+  {
+    "sentence_number": 86,
+    "content": "Sofia **타요** o **기차** cedo."
+  },
+  {
+    "sentence_number": 87,
+    "content": "O **승객** **봐요** o **표**."
+  },
+  {
+    "sentence_number": 88,
+    "content": "O **자동차** **돌아요** nesse **모퉁이**."
+  },
+  {
+    "sentence_number": 89,
+    "content": "O **비행기** **출발해요** cedo, **그래서** Lucas **가요** **택시****로**."
+  },
+  {
+    "sentence_number": 90,
+    "content": "O **비행기** **출발해요** rapidamente."
+  },
+  {
+    "sentence_number": 91,
+    "content": "O **지하철** **도착해요** nessa plataforma."
+  },
+  {
+    "sentence_number": 92,
+    "content": "O **승객** **봐요** o **지도**."
+  },
+  {
+    "sentence_number": 93,
+    "content": "O **버스** **지나요** pelo **신호등**."
+  },
+  {
+    "sentence_number": 94,
+    "content": "Lucas **봐요** o **표**, **그리고** **타요** o **기차**."
+  },
+  {
+    "sentence_number": 95,
+    "content": "Esse **자동차** fica **앞** do **은행**, **하지만** o **버스** fica **뒤**."
+  },
+  {
+    "sentence_number": 96,
+    "content": "Sofia **기다려요** nesse **정류장**."
+  },
+  {
+    "sentence_number": 97,
+    "content": "O **버스** **출발해요** devagar."
+  },
+  {
+    "sentence_number": 98,
+    "content": "Mariana **기다려요** nesse **정류장**, **하지만** o **버스** **출발해요**."
+  },
+  {
+    "sentence_number": 99,
+    "content": "O **운전사** **대답해요**: **똑바로** **그리고** **왼쪽****으로**."
+  },
+  {
+    "sentence_number": 100,
+    "content": "Sofia **여행해요** **지하철****로** **그리고** **버스****로**."
+  }
+]

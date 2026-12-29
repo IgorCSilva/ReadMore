@@ -1,0 +1,605 @@
+[
+  {
+    "id": "ko-sent-0481",
+    "sentence": "어느 날 친구가 선물을 줘요.",
+    "word_ids": [
+      "ko-wd-0161",
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0167",
+      "ko-wd-0153",
+      "ko-wd-0173"
+    ]
+  },
+  {
+    "id": "ko-sent-0482",
+    "sentence": "어느 날 편지가 집에 와요.",
+    "word_ids": [
+      "ko-wd-0161",
+      "ko-wd-0169",
+      "ko-wd-0073",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0483",
+    "sentence": "어느 날 아버지가 편지를 열어요.",
+    "word_ids": [
+      "ko-wd-0161",
+      "ko-wd-0028",
+      "ko-wd-0073",
+      "ko-wd-0169",
+      "ko-wd-0154",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0484",
+    "sentence": "갑자기 친구가 웃어요.",
+    "word_ids": [
+      "ko-wd-0162",
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0485",
+    "sentence": "갑자기 아기가 울어요.",
+    "word_ids": [
+      "ko-wd-0162",
+      "ko-wd-0073",
+      "ko-wd-0177"
+    ]
+  },
+  {
+    "id": "ko-sent-0486",
+    "sentence": "갑자기 어머니가 상자를 열어요.",
+    "word_ids": [
+      "ko-wd-0162",
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0168",
+      "ko-wd-0154",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0487",
+    "sentence": "그때 저는 아주 놀라요.",
+    "word_ids": [
+      "ko-wd-0163",
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0175"
+    ]
+  },
+  {
+    "id": "ko-sent-0488",
+    "sentence": "그때 친구가 제 이름을 말해요.",
+    "word_ids": [
+      "ko-wd-0163",
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0017",
+      "ko-wd-0016",
+      "ko-wd-0153",
+      "ko-wd-0174"
+    ]
+  },
+  {
+    "id": "ko-sent-0489",
+    "sentence": "그때 할머니가 편지를 봐요.",
+    "word_ids": [
+      "ko-wd-0163",
+      "ko-wd-0039",
+      "ko-wd-0073",
+      "ko-wd-0169",
+      "ko-wd-0154",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0490",
+    "sentence": "선물은 작아요. 하지만 친구가 웃어요.",
+    "word_ids": [
+      "ko-wd-0167",
+      "ko-wd-0025",
+      "ko-wd-0164",
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0491",
+    "sentence": "저는 기다려요. 하지만 친구가 안 와요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0178",
+      "ko-wd-0164",
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0116",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0492",
+    "sentence": "오빠는 집에 와요. 하지만 저는 지금 일해요.",
+    "word_ids": [
+      "ko-wd-0033",
+      "ko-wd-0026",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0170",
+      "ko-wd-0164",
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0131",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0493",
+    "sentence": "저는 웃어요. 왜냐하면 선물이 아주 좋아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0176",
+      "ko-wd-0165",
+      "ko-wd-0167",
+      "ko-wd-0072",
+      "ko-wd-0006"
+    ]
+  },
+  {
+    "id": "ko-sent-0494",
+    "sentence": "친구가 울어요. 왜냐하면 아버지가 멀리 가요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0177",
+      "ko-wd-0165",
+      "ko-wd-0028",
+      "ko-wd-0073",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0495",
+    "sentence": "저는 기다려요. 왜냐하면 어머니가 늦게 와요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0178",
+      "ko-wd-0165",
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0496",
+    "sentence": "제 친구는 매일 학교에 가요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0166",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0497",
+    "sentence": "친구하고 저는 텔레비전을 봐요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0050",
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0064",
+      "ko-wd-0153",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0498",
+    "sentence": "제 친구는 아주 잘 웃어요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0166",
+      "ko-wd-0026",
+      "ko-wd-0011",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0499",
+    "sentence": "이 선물은 아주 좋아요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0167",
+      "ko-wd-0025",
+      "ko-wd-0006"
+    ]
+  },
+  {
+    "id": "ko-sent-0500",
+    "sentence": "어머니가 선물을 열어요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0167",
+      "ko-wd-0153",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0501",
+    "sentence": "저는 친구 선물을 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0166",
+      "ko-wd-0167",
+      "ko-wd-0153",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0502",
+    "sentence": "이 상자는 아주 커요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0168",
+      "ko-wd-0026"
+    ]
+  },
+  {
+    "id": "ko-sent-0503",
+    "sentence": "상자가 테이블 위에 있어요.",
+    "word_ids": [
+      "ko-wd-0168",
+      "ko-wd-0073",
+      "ko-wd-0059",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0504",
+    "sentence": "저는 상자를 열어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0168",
+      "ko-wd-0154",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0505",
+    "sentence": "할아버지가 편지를 써요.",
+    "word_ids": [
+      "ko-wd-0038",
+      "ko-wd-0073",
+      "ko-wd-0169",
+      "ko-wd-0154"
+    ]
+  },
+  {
+    "id": "ko-sent-0506",
+    "sentence": "이 편지는 아주 짧아요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0169",
+      "ko-wd-0026"
+    ]
+  },
+  {
+    "id": "ko-sent-0507",
+    "sentence": "저는 편지를 봐요. 그리고 웃어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0169",
+      "ko-wd-0154",
+      "ko-wd-0171",
+      "ko-wd-0149",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0508",
+    "sentence": "친구가 우리 집에 와요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0045",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0509",
+    "sentence": "어머니가 오후에 와요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0008",
+      "ko-wd-0071",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0510",
+    "sentence": "그들은 매일 여기에 와요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0146",
+      "ko-wd-0068",
+      "ko-wd-0071",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0511",
+    "sentence": "저는 저녁에 텔레비전을 봐요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0064",
+      "ko-wd-0153",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0512",
+    "sentence": "아버지가 창문으로 밖을 봐요.",
+    "word_ids": [
+      "ko-wd-0028",
+      "ko-wd-0073",
+      "ko-wd-0058",
+      "ko-wd-0153",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0513",
+    "sentence": "우리는 같이 편지를 봐요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0169",
+      "ko-wd-0154",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0514",
+    "sentence": "저는 아침에 창문을 열어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0058",
+      "ko-wd-0153",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0515",
+    "sentence": "누나가 문을 열어요.",
+    "word_ids": [
+      "ko-wd-0034",
+      "ko-wd-0073",
+      "ko-wd-0057",
+      "ko-wd-0153",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0516",
+    "sentence": "친구가 선물 상자를 열어요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0167",
+      "ko-wd-0168",
+      "ko-wd-0154",
+      "ko-wd-0172"
+    ]
+  },
+  {
+    "id": "ko-sent-0517",
+    "sentence": "어머니가 과일을 줘요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0104",
+      "ko-wd-0153",
+      "ko-wd-0173"
+    ]
+  },
+  {
+    "id": "ko-sent-0518",
+    "sentence": "할머니가 우유를 줘요.",
+    "word_ids": [
+      "ko-wd-0039",
+      "ko-wd-0073",
+      "ko-wd-0098",
+      "ko-wd-0154",
+      "ko-wd-0173"
+    ]
+  },
+  {
+    "id": "ko-sent-0519",
+    "sentence": "삼촌이 상자를 줘요.",
+    "word_ids": [
+      "ko-wd-0040",
+      "ko-wd-0072",
+      "ko-wd-0168",
+      "ko-wd-0154",
+      "ko-wd-0173"
+    ]
+  },
+  {
+    "id": "ko-sent-0520",
+    "sentence": "선생님이 천천히 말해요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0174"
+    ]
+  },
+  {
+    "id": "ko-sent-0521",
+    "sentence": "저는 제 이름을 말해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0017",
+      "ko-wd-0016",
+      "ko-wd-0153",
+      "ko-wd-0174"
+    ]
+  },
+  {
+    "id": "ko-sent-0522",
+    "sentence": "친구가 아주 크게 말해요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0174"
+    ]
+  },
+  {
+    "id": "ko-sent-0523",
+    "sentence": "저는 아주 놀라요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0175"
+    ]
+  },
+  {
+    "id": "ko-sent-0524",
+    "sentence": "어머니가 선물을 보고 놀라요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0167",
+      "ko-wd-0153",
+      "ko-wd-0175"
+    ]
+  },
+  {
+    "id": "ko-sent-0525",
+    "sentence": "그들은 갑자기 놀라요.",
+    "word_ids": [
+      "ko-wd-0152",
+      "ko-wd-0025",
+      "ko-wd-0162",
+      "ko-wd-0175"
+    ]
+  },
+  {
+    "id": "ko-sent-0526",
+    "sentence": "제 동생은 많이 웃어요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0025",
+      "ko-wd-0112",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0527",
+    "sentence": "우리 가족은 다 같이 웃어요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0027",
+      "ko-wd-0025",
+      "ko-wd-0012",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0528",
+    "sentence": "아기가 아침에 웃어요.",
+    "word_ids": [
+      "ko-wd-0073",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0176"
+    ]
+  },
+  {
+    "id": "ko-sent-0529",
+    "sentence": "아기가 방에서 울어요.",
+    "word_ids": [
+      "ko-wd-0073",
+      "ko-wd-0053",
+      "ko-wd-0177"
+    ]
+  },
+  {
+    "id": "ko-sent-0530",
+    "sentence": "여동생이 조금 울어요.",
+    "word_ids": [
+      "ko-wd-0037",
+      "ko-wd-0072",
+      "ko-wd-0113",
+      "ko-wd-0177"
+    ]
+  },
+  {
+    "id": "ko-sent-0531",
+    "sentence": "아이가 갑자기 울어요.",
+    "word_ids": [
+      "ko-wd-0073",
+      "ko-wd-0162",
+      "ko-wd-0177"
+    ]
+  },
+  {
+    "id": "ko-sent-0532",
+    "sentence": "저는 집에서 친구를 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0052",
+      "ko-wd-0166",
+      "ko-wd-0154",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0533",
+    "sentence": "어머니가 밖에서 기다려요.",
+    "word_ids": [
+      "ko-wd-0029",
+      "ko-wd-0073",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0534",
+    "sentence": "우리는 버스를 기다려요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0154",
+      "ko-wd-0178"
+    ]
+  }
+]
