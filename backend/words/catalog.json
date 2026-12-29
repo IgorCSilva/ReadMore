@@ -3395,6 +3395,182 @@
     {
       "word_id": "wd-0849",
       "filename": "to_film"
+    },
+    {
+      "word_id": "wd-0850",
+      "filename": "a_day"
+    },
+    {
+      "word_id": "wd-0851",
+      "filename": "every_day"
+    },
+    {
+      "word_id": "wd-0852",
+      "filename": "usually"
+    },
+    {
+      "word_id": "wd-0853",
+      "filename": "first"
+    },
+    {
+      "word_id": "wd-0854",
+      "filename": "and_then"
+    },
+    {
+      "word_id": "wd-0855",
+      "filename": "finally"
+    },
+    {
+      "word_id": "wd-0856",
+      "filename": "object_particle_consonant"
+    },
+    {
+      "word_id": "wd-0857",
+      "filename": "object_particle"
+    },
+    {
+      "word_id": "wd-0858",
+      "filename": "go"
+    },
+    {
+      "word_id": "wd-0859",
+      "filename": "eat"
+    },
+    {
+      "word_id": "wd-0860",
+      "filename": "work"
+    },
+    {
+      "word_id": "wd-0861",
+      "filename": "return"
+    },
+    {
+      "word_id": "wd-0862",
+      "filename": "rest"
+    },
+    {
+      "word_id": "wd-0863",
+      "filename": "sleep"
+    },
+    {
+      "word_id": "wd-0864",
+      "filename": "at_that_moment"
+    },
+    {
+      "word_id": "wd-0865",
+      "filename": "box"
+    },
+    {
+      "word_id": "wd-0866",
+      "filename": "letter"
+    },
+    {
+      "word_id": "wd-0867",
+      "filename": "come"
+    },
+    {
+      "word_id": "wd-0868",
+      "filename": "see"
+    },
+    {
+      "word_id": "wd-0869",
+      "filename": "open"
+    },
+    {
+      "word_id": "wd-0870",
+      "filename": "give"
+    },
+    {
+      "word_id": "wd-0871",
+      "filename": "say"
+    },
+    {
+      "word_id": "wd-0872",
+      "filename": "be_surprised_polite"
+    },
+    {
+      "word_id": "wd-0873",
+      "filename": "laugh"
+    },
+    {
+      "word_id": "wd-0874",
+      "filename": "cry"
+    },
+    {
+      "word_id": "wd-0875",
+      "filename": "wait"
+    },
+    {
+      "word_id": "wd-0876",
+      "filename": "profession"
+    },
+    {
+      "word_id": "wd-0877",
+      "filename": "student"
+    },
+    {
+      "word_id": "wd-0878",
+      "filename": "teacher"
+    },
+    {
+      "word_id": "wd-0879",
+      "filename": "company"
+    },
+    {
+      "word_id": "wd-0880",
+      "filename": "meet"
+    },
+    {
+      "word_id": "wd-0881",
+      "filename": "greet"
+    },
+    {
+      "word_id": "wd-0882",
+      "filename": "introduce"
+    },
+    {
+      "word_id": "wd-0883",
+      "filename": "ask"
+    },
+    {
+      "word_id": "wd-0884",
+      "filename": "answer"
+    },
+    {
+      "word_id": "wd-0885",
+      "filename": "know"
+    },
+    {
+      "word_id": "wd-0886",
+      "filename": "live"
+    },
+    {
+      "word_id": "wd-0887",
+      "filename": "study"
+    },
+    {
+      "word_id": "wd-0888",
+      "filename": "chase"
+    },
+    {
+      "word_id": "wd-0889",
+      "filename": "hide"
+    },
+    {
+      "word_id": "wd-0890",
+      "filename": "behind"
+    },
+    {
+      "word_id": "wd-0891",
+      "filename": "beside"
+    },
+    {
+      "word_id": "wd-0892",
+      "filename": "toward_consonant"
+    },
+    {
+      "word_id": "wd-0893",
+      "filename": "arrive"
     }
   ]
 }
