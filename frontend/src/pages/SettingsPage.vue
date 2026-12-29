@@ -47,6 +47,29 @@
     <div class="settings-actions">
       <button type="button" class="settings-save-btn" :disabled="!canSave" @click="save">Save</button>
     </div>
+
+    <h1 class="settings-title">Appearance</h1>
+
+    <section class="settings-section">
+      <h2 class="settings-section-title">Theme</h2>
+      <div class="theme-options">
+        <button
+          type="button"
+          class="theme-option"
+          v-for="choice in THEME_CHOICES"
+          :key="choice"
+          :class="[`theme-option-${choice}`, { selected: selectedTheme === choice }]"
+          :aria-pressed="selectedTheme === choice"
+          @click="selectTheme(choice)"
+        >
+          <span class="theme-swatch" aria-hidden="true"></span>
+          <span class="theme-option-label">{{ THEME_LABELS[choice] }}</span>
+        </button>
+      </div>
+      <p class="settings-hint">
+        Applied immediately — the Save button above only stores the language pair.
+      </p>
+    </section>
   </div>
 </template>
 
@@ -59,6 +82,19 @@ import { readStale, refreshInBackground } from '../shared/dataSync'
 import { flagFor, flagUrl } from '../shared/flags'
 import { getLangPair, setLangPair } from '../shared/languagePreference'
 import { notify } from '../shared/notifications'
+import { getTheme, setTheme, THEME_CHOICES } from '../shared/themePreference'
+
+const THEME_LABELS = { system: 'System', light: 'Light', dark: 'Dark' }
+
+// Deliberately not part of `save()`: a theme is judged by looking at it, so
+// it takes effect on click. It's also independent of the language pair, which
+// means it stays changeable even when `canSave` is false (no enabled pair).
+const selectedTheme = ref(getTheme())
+
+function selectTheme(choice) {
+  selectedTheme.value = choice
+  setTheme(choice)
+}
 
 // "origin-target" pair strings, straight from the backend's own whitelist —
 // every pair the catalog supports at all, shown here even for combinations
@@ -308,5 +344,68 @@ onMounted(async () => {
 .settings-save-btn:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.theme-options {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.theme-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100px;
+  padding: 14px 10px;
+  border-radius: 16px;
+  border: 2px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.theme-option.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.theme-option-label {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Each swatch is a literal preview of a palette, so these hexes are copied
+   from App.vue's token blocks on purpose and must NOT become var(--bg) /
+   var(--card) — the whole point is to show a theme the app isn't currently
+   wearing. Keep in sync with App.vue if the palettes change. */
+.theme-swatch {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+
+.theme-option-dark .theme-swatch {
+  background: linear-gradient(135deg, #111318 0 50%, #1a1d24 50% 100%);
+}
+
+.theme-option-light .theme-swatch {
+  background: linear-gradient(135deg, #f5f6f8 0 50%, #ffffff 50% 100%);
+}
+
+/* Split down the middle: the OS decides which half you actually get. */
+.theme-option-system .theme-swatch {
+  background: linear-gradient(135deg, #f5f6f8 0 50%, #111318 50% 100%);
+}
+
+.settings-hint {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
 }
 </style>

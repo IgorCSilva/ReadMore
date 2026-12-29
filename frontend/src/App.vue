@@ -13,6 +13,7 @@ import { RouterView, useRoute } from 'vue-router'
 import CorrectSentenceFab from './features/corrections/CorrectSentenceFab.vue'
 import BottomBar from './layout/BottomBar.vue'
 import { applyStoredAccent } from './shared/languagePreference'
+import { applyStoredTheme } from './shared/themePreference'
 
 const route = useRoute()
 
@@ -20,6 +21,11 @@ const route = useRoute()
 // right from the first render — not just after a live in-session change —
 // so a full page load/refresh never flashes the default accent first.
 applyStoredAccent()
+
+// Same reasoning for the dark/light choice. Note this only ever *stamps* an
+// explicit pick: "system" is the attribute's absence, which is already the
+// pre-JS state, so following the OS never flashes at all.
+applyStoredTheme()
 </script>
 
 <style>
@@ -32,7 +38,26 @@ applyStoredAccent()
   display: contents;
 }
 
+  /* Dark is the app's default look, so it needs no selector of its own —
+     "Dark" picked explicitly in Settings simply matches neither override
+     below and falls through to here.
+
+     The light palette is written twice on purpose: once for "follow the OS"
+     (the default, when nothing is stored) and once for an explicit pick.
+     The media query is scoped to :root:not([data-theme]) so that an explicit
+     choice wins in BOTH directions — media queries carry no specificity of
+     their own, so without that scope a light-mode OS would override someone
+     who deliberately chose Dark. The two rules are mutually exclusive by
+     construction (one needs the attribute, the other its absence), so their
+     relative order doesn't matter. See shared/themePreference.ts, which owns
+     setting and clearing the attribute.
+
+     Keep the two light blocks in sync when editing either. */
   :root {
+    /* Themes native scrollbars, form controls and caret colors to match,
+       which no custom property can reach. */
+    color-scheme: dark;
+
     --bg: #111318;
     --card: #1a1d24;
     --text: #eef0f3;
@@ -43,7 +68,7 @@ applyStoredAccent()
 
     /* raw per-target-language accent trio — theme-owned; which one is
        active is a separate, independent concern (see the data-lang block
-       below), so this and a future manual dark/light toggle never redefine
+       below), so this and the manual dark/light toggle never redefine
        the same property. */
     --accent-en: #4f8cff;    --accent-en-soft: #1b2a47;  --accent-en-strong: #3f74e0;
     --accent-es: #ff8b5e;    --accent-es-soft: #3a2418;  --accent-es-strong: #ff7038;
@@ -53,8 +78,32 @@ applyStoredAccent()
     --accent-ja: #e6397f;    --accent-ja-soft: #3a1a2c;  --accent-ja-strong: #c42a6a;
     --accent-ru: #7b86ff;    --accent-ru-soft: #22253f;  --accent-ru-strong: #5f6ae6;
   }
+  /* explicit "Light" from Settings */
+  :root[data-theme="light"] {
+    color-scheme: light;
+
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --text: #1a1d24;
+    --muted: #666d7a;
+    --confident: #1f9a5a;
+    --learning: #b8790a;
+    --border: #e1e3e8;
+
+    --accent-en: #2f6fe4;    --accent-en-soft: #e7efff;  --accent-en-strong: #1f56c4;
+    --accent-es: #dd5a28;    --accent-es-soft: #fce8dd;  --accent-es-strong: #b8461c;
+    --accent-ko: #7c3fe0;    --accent-ko-soft: #f1e7ff;  --accent-ko-strong: #5f2bb8;
+    --accent-zh: #d92b4e;    --accent-zh-soft: #fde5ea;  --accent-zh-strong: #b81f3f;
+    --accent-fr: #0e8a96;    --accent-fr-soft: #dff5f7;  --accent-fr-strong: #0b6d77;
+    --accent-ja: #c2275f;    --accent-ja-soft: #fde6ef;  --accent-ja-strong: #9c1e4c;
+    --accent-ru: #4a52c9;    --accent-ru-soft: #e9eafd;  --accent-ru-strong: #3840a3;
+  }
+
+  /* "System" — i.e. no stored choice */
   @media (prefers-color-scheme: light) {
-    :root {
+    :root:not([data-theme]) {
+      color-scheme: light;
+
       --bg: #f5f6f8;
       --card: #ffffff;
       --text: #1a1d24;

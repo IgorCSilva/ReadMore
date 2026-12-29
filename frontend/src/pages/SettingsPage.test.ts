@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import * as api from '../shared/api'
 import { resetLangPreferenceForTests } from '../shared/languagePreference'
 import { getNotifications } from '../shared/notifications'
+import { resetThemePreferenceForTests } from '../shared/themePreference'
 import SettingsPage from './SettingsPage.vue'
 
 vi.mock('../shared/api', async (importOriginal) => {
@@ -37,6 +38,16 @@ function originOptions(wrapper: ReturnType<typeof mount>) {
   return wrapper.findAll('.settings-section')[0].findAll('.lang-option')
 }
 
+function themeOptions(wrapper: ReturnType<typeof mount>) {
+  return wrapper.findAll('.theme-option')
+}
+
+function themeOption(wrapper: ReturnType<typeof mount>, label: string) {
+  const match = themeOptions(wrapper).find((o) => o.get('.theme-option-label').text() === label)
+  if (!match) throw new Error(`no theme option labelled ${label}`)
+  return match
+}
+
 function targetOptions(wrapper: ReturnType<typeof mount>) {
   return wrapper.findAll('.settings-section')[1].findAll('.lang-option')
 }
@@ -45,7 +56,9 @@ describe('SettingsPage', () => {
   beforeEach(() => {
     localStorage.clear()
     resetLangPreferenceForTests()
+    resetThemePreferenceForTests()
     document.documentElement.removeAttribute('data-lang')
+    document.documentElement.removeAttribute('data-theme')
     clearNotifications()
   })
 
@@ -227,6 +240,80 @@ describe('SettingsPage', () => {
     try {
       const selected = targetOptions(wrapper).find((o) => o.classes().includes('selected'))
       expect(selected?.get('.lang-option-country').text()).toBe('한국')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('offers the three theme choices with system selected by default', async () => {
+    vi.mocked(api.getLanguages).mockResolvedValue({ languages: ['pt-en'] })
+    mockAllPairsEnabled(['pt-en'])
+    const wrapper = await mountPage()
+    try {
+      const options = themeOptions(wrapper)
+
+      expect(options.map((o) => o.get('.theme-option-label').text())).toEqual(['System', 'Light', 'Dark'])
+      const selected = options.find((o) => o.classes().includes('selected'))
+      expect(selected?.get('.theme-option-label').text()).toBe('System')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('applies and stores a theme on click, without needing Save', async () => {
+    vi.mocked(api.getLanguages).mockResolvedValue({ languages: ['pt-en'] })
+    mockAllPairsEnabled(['pt-en'])
+    const wrapper = await mountPage()
+    try {
+      await themeOption(wrapper, 'Light').trigger('click')
+
+      expect(document.documentElement.getAttribute('data-theme')).toBe('light')
+      expect(localStorage.getItem('readmore_theme')).toBe('light')
+      expect(themeOption(wrapper, 'Light').classes()).toContain('selected')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  // The theme is independent of the language pair, so an account with no
+  // enabled pair at all (Save disabled, no flags selectable) must still be
+  // able to change it.
+  it('keeps the theme changeable when no language pair is enabled', async () => {
+    vi.mocked(api.getLanguages).mockResolvedValue({ languages: ['pt-en'] })
+    mockAllPairsEnabled([])
+    const wrapper = await mountPage()
+    try {
+      expect(wrapper.get('.settings-save-btn').attributes('disabled')).toBeDefined()
+
+      await themeOption(wrapper, 'Dark').trigger('click')
+
+      expect(document.documentElement.getAttribute('data-theme')).toBe('dark')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('reflects a previously stored theme on mount', async () => {
+    localStorage.setItem('readmore_theme', 'dark')
+    vi.mocked(api.getLanguages).mockResolvedValue({ languages: ['pt-en'] })
+    mockAllPairsEnabled(['pt-en'])
+    const wrapper = await mountPage()
+    try {
+      expect(themeOption(wrapper, 'Dark').classes()).toContain('selected')
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('hands control back to the OS when system is reselected', async () => {
+    localStorage.setItem('readmore_theme', 'light')
+    vi.mocked(api.getLanguages).mockResolvedValue({ languages: ['pt-en'] })
+    mockAllPairsEnabled(['pt-en'])
+    const wrapper = await mountPage()
+    try {
+      await themeOption(wrapper, 'System').trigger('click')
+
+      expect(document.documentElement.hasAttribute('data-theme')).toBe(false)
     } finally {
       wrapper.unmount()
     }
