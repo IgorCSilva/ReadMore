@@ -62,7 +62,7 @@
   {"id": "ko-sent-0139", "sentence": "그녀는 제 언니예요.", "word_ids": ["ko-wd-0047", "ko-wd-0026", "ko-wd-0017", "ko-wd-0035", "ko-wd-0019"]},
   {"id": "ko-sent-0140", "sentence": "그녀는 노래를 잘해요.", "word_ids": ["ko-wd-0047", "ko-wd-0026", "ko-wd-0011"]},
   {"id": "ko-sent-0141", "sentence": "그녀는 오후에 일해요.", "word_ids": ["ko-wd-0047", "ko-wd-0026", "ko-wd-0008"]},
-  {"id": "ko-sent-0142", "sentence": "이것은 언니의 가방이에요.", "word_ids": ["ko-wd-0048", "ko-wd-0035", "ko-wd-0025", "ko-wd-0018"]},
+  {"id": "ko-sent-0142", "sentence": "이것은 언니의 가방이에요.", "word_ids": ["ko-wd-0025", "ko-wd-0035", "ko-wd-0048", "ko-wd-0018"]},
   {"id": "ko-sent-0143", "sentence": "어머니의 이름은 수진이에요.", "word_ids": ["ko-wd-0029", "ko-wd-0048", "ko-wd-0016", "ko-wd-0025", "ko-wd-0018"]},
   {"id": "ko-sent-0144", "sentence": "당신의 이름은 어떻게 돼요?", "word_ids": ["ko-wd-0014", "ko-wd-0048", "ko-wd-0016", "ko-wd-0025", "ko-wd-0013"]},
   {"id": "ko-sent-0145", "sentence": "가족이 모두 집에 있어요.", "word_ids": ["ko-wd-0027", "ko-wd-0049"]},

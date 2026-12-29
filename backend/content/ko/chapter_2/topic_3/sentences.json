@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ko-sent-0535",
+    "sentence": "저는 그 사람을 처음 만나요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0153",
+      "ko-wd-0179",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0536",
+    "sentence": "오늘 처음 회사에 가요.",
+    "word_ids": [
+      "ko-wd-0132",
+      "ko-wd-0179",
+      "ko-wd-0187",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0537",
+    "sentence": "제 여동생은 처음 학교에 가요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0037",
+      "ko-wd-0025",
+      "ko-wd-0179",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0538",
+    "sentence": "이름이 뭐예요?",
+    "word_ids": [
+      "ko-wd-0016",
+      "ko-wd-0072",
+      "ko-wd-0180"
+    ]
+  },
+  {
+    "id": "ko-sent-0539",
+    "sentence": "그 사람의 직업이 뭐예요?",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0048",
+      "ko-wd-0184",
+      "ko-wd-0072",
+      "ko-wd-0180"
+    ]
+  },
+  {
+    "id": "ko-sent-0540",
+    "sentence": "오늘 뭐 먹어요?",
+    "word_ids": [
+      "ko-wd-0132",
+      "ko-wd-0180",
+      "ko-wd-0156"
+    ]
+  },
+  {
+    "id": "ko-sent-0541",
+    "sentence": "친구는 어디에 살아요?",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0026",
+      "ko-wd-0181",
+      "ko-wd-0071",
+      "ko-wd-0194"
+    ]
+  },
+  {
+    "id": "ko-sent-0542",
+    "sentence": "선생님의 회사는 어디예요?",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0048",
+      "ko-wd-0187",
+      "ko-wd-0026",
+      "ko-wd-0181"
+    ]
+  },
+  {
+    "id": "ko-sent-0543",
+    "sentence": "화장실은 어디예요?",
+    "word_ids": [
+      "ko-wd-0056",
+      "ko-wd-0025",
+      "ko-wd-0181"
+    ]
+  },
+  {
+    "id": "ko-sent-0544",
+    "sentence": "그 사람은 제 친구예요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0025",
+      "ko-wd-0017",
+      "ko-wd-0166",
+      "ko-wd-0019"
+    ]
+  },
+  {
+    "id": "ko-sent-0545",
+    "sentence": "이 사람은 학생이에요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0182",
+      "ko-wd-0025",
+      "ko-wd-0185",
+      "ko-wd-0018"
+    ]
+  },
+  {
+    "id": "ko-sent-0546",
+    "sentence": "그 사람은 회사에서 일해요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0025",
+      "ko-wd-0187",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0547",
+    "sentence": "그 사람의 나라는 어디예요?",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0048",
+      "ko-wd-0183",
+      "ko-wd-0026",
+      "ko-wd-0181"
+    ]
+  },
+  {
+    "id": "ko-sent-0548",
+    "sentence": "제 나라는 좋아요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0183",
+      "ko-wd-0026",
+      "ko-wd-0006"
+    ]
+  },
+  {
+    "id": "ko-sent-0549",
+    "sentence": "그 나라는 멀리 있어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0183",
+      "ko-wd-0026",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0550",
+    "sentence": "제 직업은 선생님이에요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0184",
+      "ko-wd-0025",
+      "ko-wd-0186",
+      "ko-wd-0018"
+    ]
+  },
+  {
+    "id": "ko-sent-0551",
+    "sentence": "아버지의 직업은 뭐예요?",
+    "word_ids": [
+      "ko-wd-0028",
+      "ko-wd-0048",
+      "ko-wd-0184",
+      "ko-wd-0025",
+      "ko-wd-0180"
+    ]
+  },
+  {
+    "id": "ko-sent-0552",
+    "sentence": "그 사람의 직업을 알아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0048",
+      "ko-wd-0184",
+      "ko-wd-0153",
+      "ko-wd-0193"
+    ]
+  },
+  {
+    "id": "ko-sent-0553",
+    "sentence": "제 여동생은 학생이에요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0037",
+      "ko-wd-0025",
+      "ko-wd-0185",
+      "ko-wd-0018"
+    ]
+  },
+  {
+    "id": "ko-sent-0554",
+    "sentence": "그 학생은 매일 공부해요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0185",
+      "ko-wd-0025",
+      "ko-wd-0146",
+      "ko-wd-0195"
+    ]
+  },
+  {
+    "id": "ko-sent-0555",
+    "sentence": "학생이 선생님을 만나요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0186",
+      "ko-wd-0153",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0556",
+    "sentence": "우리 선생님은 좋아요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0186",
+      "ko-wd-0025",
+      "ko-wd-0006"
+    ]
+  },
+  {
+    "id": "ko-sent-0557",
+    "sentence": "선생님이 천천히 대답해요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0072",
+      "ko-wd-0192"
+    ]
+  },
+  {
+    "id": "ko-sent-0558",
+    "sentence": "선생님은 학교에서 일해요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0025",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0559",
+    "sentence": "저는 회사에서 일해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0187",
+      "ko-wd-0157"
+    ]
+  },
+  {
+    "id": "ko-sent-0560",
+    "sentence": "형의 회사는 여기에 있어요.",
+    "word_ids": [
+      "ko-wd-0032",
+      "ko-wd-0048",
+      "ko-wd-0187",
+      "ko-wd-0026",
+      "ko-wd-0068",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0561",
+    "sentence": "그 회사에 사람이 많이 있어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0187",
+      "ko-wd-0071",
+      "ko-wd-0182",
+      "ko-wd-0072",
+      "ko-wd-0112",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0562",
+    "sentence": "저는 오후에 친구를 만나요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0008",
+      "ko-wd-0071",
+      "ko-wd-0166",
+      "ko-wd-0154",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0563",
+    "sentence": "우리는 회사에서 만나요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0187",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0564",
+    "sentence": "선생님이 학생을 만나요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0072",
+      "ko-wd-0185",
+      "ko-wd-0153",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0565",
+    "sentence": "저는 아침에 인사해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0189"
+    ]
+  },
+  {
+    "id": "ko-sent-0566",
+    "sentence": "학생이 먼저 인사해요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0148",
+      "ko-wd-0189"
+    ]
+  },
+  {
+    "id": "ko-sent-0567",
+    "sentence": "우리는 처음 만나요. 그리고 인사해요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0179",
+      "ko-wd-0188",
+      "ko-wd-0149",
+      "ko-wd-0189"
+    ]
+  },
+  {
+    "id": "ko-sent-0568",
+    "sentence": "저는 제 친구를 소개해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0017",
+      "ko-wd-0166",
+      "ko-wd-0154",
+      "ko-wd-0190"
+    ]
+  },
+  {
+    "id": "ko-sent-0569",
+    "sentence": "선생님이 새 학생을 소개해요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0072",
+      "ko-wd-0185",
+      "ko-wd-0153",
+      "ko-wd-0190"
+    ]
+  },
+  {
+    "id": "ko-sent-0570",
+    "sentence": "저는 제 가족을 소개해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0017",
+      "ko-wd-0027",
+      "ko-wd-0153",
+      "ko-wd-0190"
+    ]
+  },
+  {
+    "id": "ko-sent-0571",
+    "sentence": "그 사람이 제 이름을 물어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0072",
+      "ko-wd-0017",
+      "ko-wd-0016",
+      "ko-wd-0153",
+      "ko-wd-0191"
+    ]
+  },
+  {
+    "id": "ko-sent-0572",
+    "sentence": "학생이 직업을 물어요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0184",
+      "ko-wd-0153",
+      "ko-wd-0191"
+    ]
+  },
+  {
+    "id": "ko-sent-0573",
+    "sentence": "친구가 제 나라를 물어요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0017",
+      "ko-wd-0183",
+      "ko-wd-0154",
+      "ko-wd-0191"
+    ]
+  },
+  {
+    "id": "ko-sent-0574",
+    "sentence": "저는 천천히 대답해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0192"
+    ]
+  },
+  {
+    "id": "ko-sent-0575",
+    "sentence": "그 사람이 물어요. 그리고 저는 대답해요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0072",
+      "ko-wd-0191",
+      "ko-wd-0149",
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0192"
+    ]
+  },
+  {
+    "id": "ko-sent-0576",
+    "sentence": "학생이 잘 대답해요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0011",
+      "ko-wd-0192"
+    ]
+  },
+  {
+    "id": "ko-sent-0577",
+    "sentence": "저는 그 사람의 이름을 알아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0048",
+      "ko-wd-0016",
+      "ko-wd-0153",
+      "ko-wd-0193"
+    ]
+  },
+  {
+    "id": "ko-sent-0578",
+    "sentence": "선생님은 제 이름을 알아요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0025",
+      "ko-wd-0017",
+      "ko-wd-0016",
+      "ko-wd-0153",
+      "ko-wd-0193"
+    ]
+  },
+  {
+    "id": "ko-sent-0579",
+    "sentence": "저는 그 회사를 알아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0046",
+      "ko-wd-0187",
+      "ko-wd-0154",
+      "ko-wd-0193"
+    ]
+  },
+  {
+    "id": "ko-sent-0580",
+    "sentence": "제 가족은 여기에 살아요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0027",
+      "ko-wd-0025",
+      "ko-wd-0068",
+      "ko-wd-0071",
+      "ko-wd-0194"
+    ]
+  },
+  {
+    "id": "ko-sent-0581",
+    "sentence": "그 사람은 저기에 살아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0182",
+      "ko-wd-0025",
+      "ko-wd-0069",
+      "ko-wd-0071",
+      "ko-wd-0194"
+    ]
+  },
+  {
+    "id": "ko-sent-0582",
+    "sentence": "친구는 집에서 혼자 살아요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0026",
+      "ko-wd-0052",
+      "ko-wd-0194"
+    ]
+  },
+  {
+    "id": "ko-sent-0583",
+    "sentence": "저는 매일 공부해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0195"
+    ]
+  },
+  {
+    "id": "ko-sent-0584",
+    "sentence": "학생이 집에서 공부해요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0052",
+      "ko-wd-0195"
+    ]
+  },
+  {
+    "id": "ko-sent-0585",
+    "sentence": "우리는 저녁에 공부해요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0195"
+    ]
+  },
+  {
+    "id": "ko-sent-0586",
+    "sentence": "처음 만나요. 반가워요.",
+    "word_ids": [
+      "ko-wd-0179",
+      "ko-wd-0188",
+      "ko-wd-0196"
+    ]
+  },
+  {
+    "id": "ko-sent-0587",
+    "sentence": "저는 친구를 만나요. 그래서 반가워요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0166",
+      "ko-wd-0154",
+      "ko-wd-0188",
+      "ko-wd-0150",
+      "ko-wd-0196"
+    ]
+  },
+  {
+    "id": "ko-sent-0588",
+    "sentence": "선생님을 만나요. 반가워요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0153",
+      "ko-wd-0188",
+      "ko-wd-0196"
+    ]
+  }
+]

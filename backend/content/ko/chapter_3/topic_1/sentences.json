@@ -1,0 +1,609 @@
+[
+  {
+    "id": "ko-sent-0637",
+    "sentence": "이 길은 아주 커요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0213",
+      "ko-wd-0025",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0638",
+    "sentence": "저는 길에서 친구를 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0213",
+      "ko-wd-0166",
+      "ko-wd-0154",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0639",
+    "sentence": "그 길은 회사까지 가요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0213",
+      "ko-wd-0025",
+      "ko-wd-0187",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0640",
+    "sentence": "은행은 저 모퉁이에 있어요.",
+    "word_ids": [
+      "ko-wd-0215",
+      "ko-wd-0025",
+      "ko-wd-0214",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0641",
+    "sentence": "저는 모퉁이에서 선생님을 만나요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0214",
+      "ko-wd-0186",
+      "ko-wd-0153",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0642",
+    "sentence": "고양이가 모퉁이에 숨어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0214",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0643",
+    "sentence": "은행이 회사 앞에 있어요.",
+    "word_ids": [
+      "ko-wd-0215",
+      "ko-wd-0072",
+      "ko-wd-0187",
+      "ko-wd-0221",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0644",
+    "sentence": "저는 오늘 은행에 가요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0132",
+      "ko-wd-0215",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0645",
+    "sentence": "그 은행은 아주 커요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0215",
+      "ko-wd-0025",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0646",
+    "sentence": "신호등이 모퉁이에 있어요.",
+    "word_ids": [
+      "ko-wd-0216",
+      "ko-wd-0072",
+      "ko-wd-0214",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0647",
+    "sentence": "저는 신호등 앞에서 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0216",
+      "ko-wd-0221",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0648",
+    "sentence": "신호등은 길 가까이 있어요.",
+    "word_ids": [
+      "ko-wd-0216",
+      "ko-wd-0025",
+      "ko-wd-0213",
+      "ko-wd-0211",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0649",
+    "sentence": "저는 지도를 봐요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0217",
+      "ko-wd-0154",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0650",
+    "sentence": "그 지도가 아주 커요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0217",
+      "ko-wd-0073",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0651",
+    "sentence": "친구가 지도에서 길을 찾아요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0217",
+      "ko-wd-0213",
+      "ko-wd-0153",
+      "ko-wd-0230"
+    ]
+  },
+  {
+    "id": "ko-sent-0652",
+    "sentence": "회사는 왼쪽에 있어요.",
+    "word_ids": [
+      "ko-wd-0187",
+      "ko-wd-0026",
+      "ko-wd-0218",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0653",
+    "sentence": "저는 왼쪽으로 걸어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0218",
+      "ko-wd-0226",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0654",
+    "sentence": "고양이가 왼쪽에서 와요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0218",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0655",
+    "sentence": "은행은 오른쪽에 있어요.",
+    "word_ids": [
+      "ko-wd-0215",
+      "ko-wd-0025",
+      "ko-wd-0219",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0656",
+    "sentence": "저는 오른쪽으로 돌아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0219",
+      "ko-wd-0226",
+      "ko-wd-0228"
+    ]
+  },
+  {
+    "id": "ko-sent-0657",
+    "sentence": "강아지가 오른쪽으로 달려요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0219",
+      "ko-wd-0226",
+      "ko-wd-0203"
+    ]
+  },
+  {
+    "id": "ko-sent-0658",
+    "sentence": "저는 똑바로 가요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0220",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0659",
+    "sentence": "이 길로 똑바로 가요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0213",
+      "ko-wd-0225",
+      "ko-wd-0220",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0660",
+    "sentence": "친구가 똑바로 와요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0220",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0661",
+    "sentence": "강아지가 문 앞에 있어요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0057",
+      "ko-wd-0221",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0662",
+    "sentence": "저는 집 앞에서 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0052",
+      "ko-wd-0221",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0663",
+    "sentence": "신호등이 은행 앞에 있어요.",
+    "word_ids": [
+      "ko-wd-0216",
+      "ko-wd-0072",
+      "ko-wd-0215",
+      "ko-wd-0221",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0664",
+    "sentence": "고양이가 문 뒤에 숨어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0057",
+      "ko-wd-0222",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0665",
+    "sentence": "은행은 회사 뒤에 있어요.",
+    "word_ids": [
+      "ko-wd-0215",
+      "ko-wd-0025",
+      "ko-wd-0187",
+      "ko-wd-0222",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0666",
+    "sentence": "저는 뒤로 걸어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0222",
+      "ko-wd-0225",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0667",
+    "sentence": "의자는 테이블 옆에 있어요.",
+    "word_ids": [
+      "ko-wd-0060",
+      "ko-wd-0026",
+      "ko-wd-0059",
+      "ko-wd-0223",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0668",
+    "sentence": "저는 친구 옆에 있어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0166",
+      "ko-wd-0223",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0669",
+    "sentence": "새가 창문 옆에서 놀아요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0058",
+      "ko-wd-0223",
+      "ko-wd-0206"
+    ]
+  },
+  {
+    "id": "ko-sent-0670",
+    "sentence": "은행은 회사하고 집 사이에 있어요.",
+    "word_ids": [
+      "ko-wd-0215",
+      "ko-wd-0025",
+      "ko-wd-0187",
+      "ko-wd-0050",
+      "ko-wd-0052",
+      "ko-wd-0224",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0671",
+    "sentence": "고양이가 상자 사이에 숨어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0168",
+      "ko-wd-0224",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0672",
+    "sentence": "제 방은 거실하고 부엌 사이에 있어요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0053",
+      "ko-wd-0025",
+      "ko-wd-0054",
+      "ko-wd-0050",
+      "ko-wd-0055",
+      "ko-wd-0224",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0673",
+    "sentence": "저는 회사로 가요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0187",
+      "ko-wd-0225",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0674",
+    "sentence": "강아지가 뒤로 달려요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0222",
+      "ko-wd-0225",
+      "ko-wd-0203"
+    ]
+  },
+  {
+    "id": "ko-sent-0675",
+    "sentence": "우리는 길로 걸어요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0213",
+      "ko-wd-0225",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0676",
+    "sentence": "저는 집으로 가요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0052",
+      "ko-wd-0226",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0677",
+    "sentence": "친구가 은행으로 와요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0215",
+      "ko-wd-0226",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0678",
+    "sentence": "고양이가 앞으로 걸어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0221",
+      "ko-wd-0226",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0679",
+    "sentence": "저는 길을 건너요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0213",
+      "ko-wd-0153",
+      "ko-wd-0227"
+    ]
+  },
+  {
+    "id": "ko-sent-0680",
+    "sentence": "학생이 신호등에서 길을 건너요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0216",
+      "ko-wd-0213",
+      "ko-wd-0153",
+      "ko-wd-0227"
+    ]
+  },
+  {
+    "id": "ko-sent-0681",
+    "sentence": "사람들이 똑바로 건너요.",
+    "word_ids": [
+      "ko-wd-0182",
+      "ko-wd-0220",
+      "ko-wd-0227"
+    ]
+  },
+  {
+    "id": "ko-sent-0682",
+    "sentence": "저는 왼쪽으로 돌아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0218",
+      "ko-wd-0226",
+      "ko-wd-0228"
+    ]
+  },
+  {
+    "id": "ko-sent-0683",
+    "sentence": "친구가 모퉁이에서 돌아요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0214",
+      "ko-wd-0228"
+    ]
+  },
+  {
+    "id": "ko-sent-0684",
+    "sentence": "강아지가 오른쪽으로 돌아요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0219",
+      "ko-wd-0226",
+      "ko-wd-0228"
+    ]
+  },
+  {
+    "id": "ko-sent-0685",
+    "sentence": "저는 은행을 지나요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0215",
+      "ko-wd-0153",
+      "ko-wd-0229"
+    ]
+  },
+  {
+    "id": "ko-sent-0686",
+    "sentence": "친구가 신호등을 지나요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0216",
+      "ko-wd-0153",
+      "ko-wd-0229"
+    ]
+  },
+  {
+    "id": "ko-sent-0687",
+    "sentence": "강아지가 모퉁이를 지나요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0214",
+      "ko-wd-0154",
+      "ko-wd-0229"
+    ]
+  },
+  {
+    "id": "ko-sent-0688",
+    "sentence": "저는 은행을 찾아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0215",
+      "ko-wd-0153",
+      "ko-wd-0230"
+    ]
+  },
+  {
+    "id": "ko-sent-0689",
+    "sentence": "선생님이 지도에서 길을 찾아요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0072",
+      "ko-wd-0217",
+      "ko-wd-0213",
+      "ko-wd-0153",
+      "ko-wd-0230"
+    ]
+  },
+  {
+    "id": "ko-sent-0690",
+    "sentence": "학생이 모퉁이에서 신호등을 찾아요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0214",
+      "ko-wd-0216",
+      "ko-wd-0153",
+      "ko-wd-0230"
+    ]
+  }
+]

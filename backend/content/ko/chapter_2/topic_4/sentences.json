@@ -1,0 +1,497 @@
+[
+  {
+    "id": "ko-sent-0589",
+    "sentence": "공원에 동물이 많이 있어요.",
+    "word_ids": [
+      "ko-wd-0071",
+      "ko-wd-0197",
+      "ko-wd-0072",
+      "ko-wd-0112",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0590",
+    "sentence": "그 동물은 아주 커요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0197",
+      "ko-wd-0025",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0591",
+    "sentence": "저는 동물이 좋아요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0197",
+      "ko-wd-0072",
+      "ko-wd-0006"
+    ]
+  },
+  {
+    "id": "ko-sent-0592",
+    "sentence": "제 강아지는 아주 작아요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0198",
+      "ko-wd-0026",
+      "ko-wd-0201"
+    ]
+  },
+  {
+    "id": "ko-sent-0593",
+    "sentence": "강아지가 공원에서 달려요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0203"
+    ]
+  },
+  {
+    "id": "ko-sent-0594",
+    "sentence": "강아지가 문 앞에서 짖어요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0057",
+      "ko-wd-0207"
+    ]
+  },
+  {
+    "id": "ko-sent-0595",
+    "sentence": "고양이가 의자 위에서 자요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0060",
+      "ko-wd-0160"
+    ]
+  },
+  {
+    "id": "ko-sent-0596",
+    "sentence": "그 고양이는 침대 아래에 숨어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0199",
+      "ko-wd-0026",
+      "ko-wd-0061",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0597",
+    "sentence": "고양이가 새를 쫓아요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0200",
+      "ko-wd-0154",
+      "ko-wd-0209"
+    ]
+  },
+  {
+    "id": "ko-sent-0598",
+    "sentence": "새가 하늘을 날아요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0153",
+      "ko-wd-0208"
+    ]
+  },
+  {
+    "id": "ko-sent-0599",
+    "sentence": "창문 밖에 새가 있어요.",
+    "word_ids": [
+      "ko-wd-0058",
+      "ko-wd-0071",
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0600",
+    "sentence": "그 새는 아주 작아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0200",
+      "ko-wd-0026",
+      "ko-wd-0201"
+    ]
+  },
+  {
+    "id": "ko-sent-0601",
+    "sentence": "이 강아지는 아주 작아요.",
+    "word_ids": [
+      "ko-wd-0072",
+      "ko-wd-0198",
+      "ko-wd-0026",
+      "ko-wd-0201"
+    ]
+  },
+  {
+    "id": "ko-sent-0602",
+    "sentence": "고양이의 발이 작아요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0048",
+      "ko-wd-0072",
+      "ko-wd-0201"
+    ]
+  },
+  {
+    "id": "ko-sent-0603",
+    "sentence": "그 상자는 작아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0168",
+      "ko-wd-0026",
+      "ko-wd-0201"
+    ]
+  },
+  {
+    "id": "ko-sent-0604",
+    "sentence": "형의 강아지는 커요.",
+    "word_ids": [
+      "ko-wd-0032",
+      "ko-wd-0048",
+      "ko-wd-0198",
+      "ko-wd-0026",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0605",
+    "sentence": "그 나라는 아주 커요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0183",
+      "ko-wd-0026",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0606",
+    "sentence": "새의 날개가 커요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0048",
+      "ko-wd-0073",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0607",
+    "sentence": "저는 아침에 달려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0071",
+      "ko-wd-0203"
+    ]
+  },
+  {
+    "id": "ko-sent-0608",
+    "sentence": "그 동물이 아주 빨리 달려요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0197",
+      "ko-wd-0072",
+      "ko-wd-0203"
+    ]
+  },
+  {
+    "id": "ko-sent-0609",
+    "sentence": "아이가 집까지 달려요.",
+    "word_ids": [
+      "ko-wd-0073",
+      "ko-wd-0052",
+      "ko-wd-0203"
+    ]
+  },
+  {
+    "id": "ko-sent-0610",
+    "sentence": "고양이가 의자 위로 뛰어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0060",
+      "ko-wd-0204"
+    ]
+  },
+  {
+    "id": "ko-sent-0611",
+    "sentence": "강아지가 울타리 위로 뛰어요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0204"
+    ]
+  },
+  {
+    "id": "ko-sent-0612",
+    "sentence": "그 동물은 아주 높이 뛰어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0197",
+      "ko-wd-0025",
+      "ko-wd-0204"
+    ]
+  },
+  {
+    "id": "ko-sent-0613",
+    "sentence": "할머니가 천천히 걸어요.",
+    "word_ids": [
+      "ko-wd-0039",
+      "ko-wd-0073",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0614",
+    "sentence": "고양이가 담 위를 걸어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0154",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0615",
+    "sentence": "저는 학교까지 걸어요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0205"
+    ]
+  },
+  {
+    "id": "ko-sent-0616",
+    "sentence": "강아지가 마당에서 놀아요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0206"
+    ]
+  },
+  {
+    "id": "ko-sent-0617",
+    "sentence": "고양이가 혼자 놀아요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0206"
+    ]
+  },
+  {
+    "id": "ko-sent-0618",
+    "sentence": "우리는 저녁에 놀아요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0009",
+      "ko-wd-0071",
+      "ko-wd-0206"
+    ]
+  },
+  {
+    "id": "ko-sent-0619",
+    "sentence": "그 강아지는 밤에 짖어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0198",
+      "ko-wd-0026",
+      "ko-wd-0010",
+      "ko-wd-0071",
+      "ko-wd-0207"
+    ]
+  },
+  {
+    "id": "ko-sent-0620",
+    "sentence": "강아지가 고양이를 보고 짖어요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0199",
+      "ko-wd-0154",
+      "ko-wd-0207"
+    ]
+  },
+  {
+    "id": "ko-sent-0621",
+    "sentence": "우리 강아지는 많이 짖어요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0198",
+      "ko-wd-0026",
+      "ko-wd-0112",
+      "ko-wd-0207"
+    ]
+  },
+  {
+    "id": "ko-sent-0622",
+    "sentence": "새가 아주 높이 날아요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0208"
+    ]
+  },
+  {
+    "id": "ko-sent-0623",
+    "sentence": "그 새는 멀리 날아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0200",
+      "ko-wd-0026",
+      "ko-wd-0212",
+      "ko-wd-0208"
+    ]
+  },
+  {
+    "id": "ko-sent-0624",
+    "sentence": "새가 창문 앞으로 날아요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0058",
+      "ko-wd-0208"
+    ]
+  },
+  {
+    "id": "ko-sent-0625",
+    "sentence": "강아지가 고양이를 쫓아요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0199",
+      "ko-wd-0154",
+      "ko-wd-0209"
+    ]
+  },
+  {
+    "id": "ko-sent-0626",
+    "sentence": "그 동물이 공을 쫓아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0197",
+      "ko-wd-0072",
+      "ko-wd-0153",
+      "ko-wd-0209"
+    ]
+  },
+  {
+    "id": "ko-sent-0627",
+    "sentence": "강아지가 저를 쫓아요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0020",
+      "ko-wd-0154",
+      "ko-wd-0209"
+    ]
+  },
+  {
+    "id": "ko-sent-0628",
+    "sentence": "고양이가 상자 안에 숨어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0168",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0629",
+    "sentence": "강아지가 테이블 아래에 숨어요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0059",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0630",
+    "sentence": "새가 나무 안에 숨어요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0071",
+      "ko-wd-0210"
+    ]
+  },
+  {
+    "id": "ko-sent-0631",
+    "sentence": "강아지가 저에게 가까이 와요.",
+    "word_ids": [
+      "ko-wd-0198",
+      "ko-wd-0073",
+      "ko-wd-0020",
+      "ko-wd-0211",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0632",
+    "sentence": "고양이가 문 가까이 있어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0057",
+      "ko-wd-0211",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0633",
+    "sentence": "새가 집 가까이 날아요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0052",
+      "ko-wd-0211",
+      "ko-wd-0208"
+    ]
+  },
+  {
+    "id": "ko-sent-0634",
+    "sentence": "새가 아주 멀리 날아요.",
+    "word_ids": [
+      "ko-wd-0200",
+      "ko-wd-0073",
+      "ko-wd-0212",
+      "ko-wd-0208"
+    ]
+  },
+  {
+    "id": "ko-sent-0635",
+    "sentence": "그 동물은 멀리 있어요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0197",
+      "ko-wd-0025",
+      "ko-wd-0212",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0636",
+    "sentence": "고양이가 멀리 걸어요.",
+    "word_ids": [
+      "ko-wd-0199",
+      "ko-wd-0073",
+      "ko-wd-0212",
+      "ko-wd-0205"
+    ]
+  }
+]

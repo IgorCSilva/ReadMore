@@ -1,0 +1,598 @@
+[
+  {
+    "id": "ko-sent-0691",
+    "sentence": "저는 매일 버스를 타요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0231",
+      "ko-wd-0154",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0692",
+    "sentence": "버스가 정류장에 도착해요.",
+    "word_ids": [
+      "ko-wd-0231",
+      "ko-wd-0073",
+      "ko-wd-0239",
+      "ko-wd-0071",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0693",
+    "sentence": "그 버스는 아주 커요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0231",
+      "ko-wd-0026",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0694",
+    "sentence": "제 자동차가 집 앞에 있어요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0232",
+      "ko-wd-0073",
+      "ko-wd-0052",
+      "ko-wd-0221",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0695",
+    "sentence": "운전사가 자동차를 운전해요.",
+    "word_ids": [
+      "ko-wd-0241",
+      "ko-wd-0073",
+      "ko-wd-0232",
+      "ko-wd-0154",
+      "ko-wd-0248"
+    ]
+  },
+  {
+    "id": "ko-sent-0696",
+    "sentence": "그 자동차는 작아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0232",
+      "ko-wd-0026",
+      "ko-wd-0201"
+    ]
+  },
+  {
+    "id": "ko-sent-0697",
+    "sentence": "저는 길에서 택시를 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0213",
+      "ko-wd-0233",
+      "ko-wd-0154",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0698",
+    "sentence": "택시가 회사 앞에 도착해요.",
+    "word_ids": [
+      "ko-wd-0233",
+      "ko-wd-0073",
+      "ko-wd-0187",
+      "ko-wd-0221",
+      "ko-wd-0071",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0699",
+    "sentence": "친구가 택시로 와요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0233",
+      "ko-wd-0225",
+      "ko-wd-0170"
+    ]
+  },
+  {
+    "id": "ko-sent-0700",
+    "sentence": "기차가 역에서 출발해요.",
+    "word_ids": [
+      "ko-wd-0234",
+      "ko-wd-0073",
+      "ko-wd-0238",
+      "ko-wd-0246"
+    ]
+  },
+  {
+    "id": "ko-sent-0701",
+    "sentence": "저는 기차를 타요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0234",
+      "ko-wd-0154",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0702",
+    "sentence": "기차가 모퉁이를 지나요.",
+    "word_ids": [
+      "ko-wd-0234",
+      "ko-wd-0073",
+      "ko-wd-0214",
+      "ko-wd-0154",
+      "ko-wd-0229"
+    ]
+  },
+  {
+    "id": "ko-sent-0703",
+    "sentence": "저는 아침에 지하철을 타요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0235",
+      "ko-wd-0153",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0704",
+    "sentence": "지하철이 지금 도착해요.",
+    "word_ids": [
+      "ko-wd-0235",
+      "ko-wd-0072",
+      "ko-wd-0131",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0705",
+    "sentence": "우리는 지하철로 회사에 가요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0235",
+      "ko-wd-0225",
+      "ko-wd-0187",
+      "ko-wd-0071",
+      "ko-wd-0155"
+    ]
+  },
+  {
+    "id": "ko-sent-0706",
+    "sentence": "비행기가 아주 커요.",
+    "word_ids": [
+      "ko-wd-0236",
+      "ko-wd-0073",
+      "ko-wd-0202"
+    ]
+  },
+  {
+    "id": "ko-sent-0707",
+    "sentence": "저는 비행기를 타요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0236",
+      "ko-wd-0154",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0708",
+    "sentence": "비행기가 밤에 출발해요.",
+    "word_ids": [
+      "ko-wd-0236",
+      "ko-wd-0073",
+      "ko-wd-0010",
+      "ko-wd-0246"
+    ]
+  },
+  {
+    "id": "ko-sent-0709",
+    "sentence": "제 자전거는 문 뒤에 있어요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0237",
+      "ko-wd-0026",
+      "ko-wd-0057",
+      "ko-wd-0222",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0710",
+    "sentence": "학생이 자전거를 타요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0237",
+      "ko-wd-0154",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0711",
+    "sentence": "저는 자전거로 길을 건너요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0237",
+      "ko-wd-0225",
+      "ko-wd-0213",
+      "ko-wd-0153",
+      "ko-wd-0227"
+    ]
+  },
+  {
+    "id": "ko-sent-0712",
+    "sentence": "역이 은행 옆에 있어요.",
+    "word_ids": [
+      "ko-wd-0238",
+      "ko-wd-0072",
+      "ko-wd-0215",
+      "ko-wd-0223",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0713",
+    "sentence": "저는 역에서 친구를 만나요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0238",
+      "ko-wd-0166",
+      "ko-wd-0154",
+      "ko-wd-0188"
+    ]
+  },
+  {
+    "id": "ko-sent-0714",
+    "sentence": "승객이 역에 도착해요.",
+    "word_ids": [
+      "ko-wd-0240",
+      "ko-wd-0072",
+      "ko-wd-0238",
+      "ko-wd-0071",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0715",
+    "sentence": "정류장이 모퉁이에 있어요.",
+    "word_ids": [
+      "ko-wd-0239",
+      "ko-wd-0072",
+      "ko-wd-0214",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0716",
+    "sentence": "저는 정류장에서 버스를 기다려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0239",
+      "ko-wd-0231",
+      "ko-wd-0154",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0717",
+    "sentence": "정류장은 신호등 앞에 있어요.",
+    "word_ids": [
+      "ko-wd-0239",
+      "ko-wd-0025",
+      "ko-wd-0216",
+      "ko-wd-0221",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0718",
+    "sentence": "승객이 버스에서 내려요.",
+    "word_ids": [
+      "ko-wd-0240",
+      "ko-wd-0072",
+      "ko-wd-0231",
+      "ko-wd-0244"
+    ]
+  },
+  {
+    "id": "ko-sent-0719",
+    "sentence": "그 승객은 표를 봐요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0240",
+      "ko-wd-0025",
+      "ko-wd-0242",
+      "ko-wd-0154",
+      "ko-wd-0171"
+    ]
+  },
+  {
+    "id": "ko-sent-0720",
+    "sentence": "승객이 정류장에서 기다려요.",
+    "word_ids": [
+      "ko-wd-0240",
+      "ko-wd-0072",
+      "ko-wd-0239",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0721",
+    "sentence": "운전사가 버스를 운전해요.",
+    "word_ids": [
+      "ko-wd-0241",
+      "ko-wd-0073",
+      "ko-wd-0231",
+      "ko-wd-0154",
+      "ko-wd-0248"
+    ]
+  },
+  {
+    "id": "ko-sent-0722",
+    "sentence": "그 운전사는 길을 알아요.",
+    "word_ids": [
+      "ko-wd-0046",
+      "ko-wd-0241",
+      "ko-wd-0026",
+      "ko-wd-0213",
+      "ko-wd-0153",
+      "ko-wd-0193"
+    ]
+  },
+  {
+    "id": "ko-sent-0723",
+    "sentence": "운전사가 신호등 앞에서 기다려요.",
+    "word_ids": [
+      "ko-wd-0241",
+      "ko-wd-0073",
+      "ko-wd-0216",
+      "ko-wd-0221",
+      "ko-wd-0178"
+    ]
+  },
+  {
+    "id": "ko-sent-0724",
+    "sentence": "제 표는 여기에 있어요.",
+    "word_ids": [
+      "ko-wd-0017",
+      "ko-wd-0242",
+      "ko-wd-0026",
+      "ko-wd-0068",
+      "ko-wd-0071",
+      "ko-wd-0070"
+    ]
+  },
+  {
+    "id": "ko-sent-0725",
+    "sentence": "승객이 표를 찾아요.",
+    "word_ids": [
+      "ko-wd-0240",
+      "ko-wd-0072",
+      "ko-wd-0242",
+      "ko-wd-0154",
+      "ko-wd-0230"
+    ]
+  },
+  {
+    "id": "ko-sent-0726",
+    "sentence": "선생님이 표를 줘요.",
+    "word_ids": [
+      "ko-wd-0186",
+      "ko-wd-0072",
+      "ko-wd-0242",
+      "ko-wd-0154",
+      "ko-wd-0173"
+    ]
+  },
+  {
+    "id": "ko-sent-0727",
+    "sentence": "학생이 지하철을 타요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0235",
+      "ko-wd-0153",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0728",
+    "sentence": "우리는 기차를 타요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0234",
+      "ko-wd-0154",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0729",
+    "sentence": "친구가 택시를 타요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0233",
+      "ko-wd-0154",
+      "ko-wd-0243"
+    ]
+  },
+  {
+    "id": "ko-sent-0730",
+    "sentence": "승객이 지하철에서 내려요.",
+    "word_ids": [
+      "ko-wd-0240",
+      "ko-wd-0072",
+      "ko-wd-0235",
+      "ko-wd-0244"
+    ]
+  },
+  {
+    "id": "ko-sent-0731",
+    "sentence": "저는 정류장에서 내려요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0239",
+      "ko-wd-0244"
+    ]
+  },
+  {
+    "id": "ko-sent-0732",
+    "sentence": "학생이 버스에서 내려요.",
+    "word_ids": [
+      "ko-wd-0185",
+      "ko-wd-0072",
+      "ko-wd-0231",
+      "ko-wd-0244"
+    ]
+  },
+  {
+    "id": "ko-sent-0733",
+    "sentence": "버스가 지금 도착해요.",
+    "word_ids": [
+      "ko-wd-0231",
+      "ko-wd-0073",
+      "ko-wd-0131",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0734",
+    "sentence": "저는 저녁에 집에 도착해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0009",
+      "ko-wd-0052",
+      "ko-wd-0071",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0735",
+    "sentence": "친구가 정류장에 도착해요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0239",
+      "ko-wd-0071",
+      "ko-wd-0245"
+    ]
+  },
+  {
+    "id": "ko-sent-0736",
+    "sentence": "기차가 지금 출발해요.",
+    "word_ids": [
+      "ko-wd-0234",
+      "ko-wd-0073",
+      "ko-wd-0131",
+      "ko-wd-0246"
+    ]
+  },
+  {
+    "id": "ko-sent-0737",
+    "sentence": "버스가 정류장에서 출발해요.",
+    "word_ids": [
+      "ko-wd-0231",
+      "ko-wd-0073",
+      "ko-wd-0239",
+      "ko-wd-0246"
+    ]
+  },
+  {
+    "id": "ko-sent-0738",
+    "sentence": "우리는 아침에 출발해요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0007",
+      "ko-wd-0246"
+    ]
+  },
+  {
+    "id": "ko-sent-0739",
+    "sentence": "저는 기차로 여행해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0234",
+      "ko-wd-0225",
+      "ko-wd-0247"
+    ]
+  },
+  {
+    "id": "ko-sent-0740",
+    "sentence": "우리는 비행기로 여행해요.",
+    "word_ids": [
+      "ko-wd-0045",
+      "ko-wd-0026",
+      "ko-wd-0236",
+      "ko-wd-0225",
+      "ko-wd-0247"
+    ]
+  },
+  {
+    "id": "ko-sent-0741",
+    "sentence": "친구가 자동차로 여행해요.",
+    "word_ids": [
+      "ko-wd-0166",
+      "ko-wd-0073",
+      "ko-wd-0232",
+      "ko-wd-0225",
+      "ko-wd-0247"
+    ]
+  },
+  {
+    "id": "ko-sent-0742",
+    "sentence": "아버지가 자동차를 운전해요.",
+    "word_ids": [
+      "ko-wd-0028",
+      "ko-wd-0073",
+      "ko-wd-0232",
+      "ko-wd-0154",
+      "ko-wd-0248"
+    ]
+  },
+  {
+    "id": "ko-sent-0743",
+    "sentence": "운전사가 똑바로 운전해요.",
+    "word_ids": [
+      "ko-wd-0241",
+      "ko-wd-0073",
+      "ko-wd-0220",
+      "ko-wd-0248"
+    ]
+  },
+  {
+    "id": "ko-sent-0744",
+    "sentence": "저는 매일 운전해요.",
+    "word_ids": [
+      "ko-wd-0020",
+      "ko-wd-0026",
+      "ko-wd-0146",
+      "ko-wd-0248"
+    ]
+  }
+]
