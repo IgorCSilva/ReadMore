@@ -29,11 +29,11 @@
   },
   {
     "sentence_number": 8,
-    "content": "Sofia **건너요** o **길** nesse **신호등**."
+    "content": "Nesse **신호등**, Sofia o **길** **건너요**."
   },
   {
     "sentence_number": 9,
-    "content": "Mariana **물어요** **어떻게** **가요** até a praça."
+    "content": "Mariana **물어요**: **어떻게** até a praça **가요**?"
   },
   {
     "sentence_number": 10,
@@ -41,7 +41,7 @@
   },
   {
     "sentence_number": 11,
-    "content": "O **은행** novo fica **뒤** do hospital."
+    "content": "Do hospital, o novo **은행** fica **뒤**."
   },
   {
     "sentence_number": 12,
@@ -49,15 +49,15 @@
   },
   {
     "sentence_number": 13,
-    "content": "O ônibus **지나요** **앞** do **은행**."
+    "content": "Do **은행** **앞**, o ônibus **지나요**."
   },
   {
     "sentence_number": 14,
-    "content": "O mercado fica **뒤** do **은행**."
+    "content": "Do **은행**, o mercado fica **뒤**."
   },
   {
     "sentence_number": 15,
-    "content": "Lucas **지나요** pelo **신호등** rapidamente."
+    "content": "Rapidamente, pelo **신호등**, Lucas **지나요**."
   },
   {
     "sentence_number": 16,
@@ -65,19 +65,19 @@
   },
   {
     "sentence_number": 17,
-    "content": "Mariana **찾아요** o **은행** nesse bairro."
+    "content": "Nesse bairro, Mariana o **은행** **찾아요**."
   },
   {
     "sentence_number": 18,
-    "content": "O turista **봐요** o **지도** antes de **건너요** o **길**."
+    "content": "Antes de o **길** **건너요**, o turista o **지도** **봐요**."
   },
   {
     "sentence_number": 19,
-    "content": "O carro **지나요** pelo **모퉁이** devagar."
+    "content": "Devagar, pelo **모퉁이**, o carro **지나요**."
   },
   {
     "sentence_number": 20,
-    "content": "Mariana **건너요** o **길** **앞** da escola."
+    "content": "Da escola **앞**, Mariana o **길** **건너요**."
   },
   {
     "sentence_number": 21,
@@ -85,7 +85,7 @@
   },
   {
     "sentence_number": 22,
-    "content": "O turista **찾아요** a praça **멀리** daqui."
+    "content": "Daqui **멀리**, o turista a praça **찾아요**."
   },
   {
     "sentence_number": 23,
@@ -93,15 +93,15 @@
   },
   {
     "sentence_number": 24,
-    "content": "Sofia **돌아요** nesse **모퉁이**."
+    "content": "Nesse **모퉁이**, Sofia **돌아요**."
   },
   {
     "sentence_number": 25,
-    "content": "O **길** novo fica **옆** da praça."
+    "content": "Da praça, o novo **길** fica **옆**."
   },
   {
     "sentence_number": 26,
-    "content": "Lucas **봐요** o **지도**, **그리고** **찾아요** o **모퉁이**."
+    "content": "Lucas o **지도** **봐요**, **그리고** o **모퉁이** **찾아요**."
   },
   {
     "sentence_number": 27,
@@ -109,7 +109,7 @@
   },
   {
     "sentence_number": 28,
-    "content": "Mariana **기다려요** **뒤** do **신호등**."
+    "content": "Do **신호등** **뒤**, Mariana **기다려요**."
   },
   {
     "sentence_number": 29,
@@ -117,7 +117,7 @@
   },
   {
     "sentence_number": 30,
-    "content": "Esse **신호등** fica **가까이** do **은행**."
+    "content": "Do **은행**, esse **신호등** fica **가까이**."
   },
   {
     "sentence_number": 31,
@@ -125,11 +125,11 @@
   },
   {
     "sentence_number": 32,
-    "content": "Sofia **찾아요** o **은행**, **그래서** **봐요** o **지도**."
+    "content": "Sofia o **은행** **찾아요**, **그래서** o **지도** **봐요**."
   },
   {
     "sentence_number": 33,
-    "content": "Mariana **걸어요** por esse **길** cedo."
+    "content": "Cedo, por esse **길**, Mariana **걸어요**."
   },
   {
     "sentence_number": 34,
@@ -137,7 +137,7 @@
   },
   {
     "sentence_number": 35,
-    "content": "Sofia **걸어요** **옆** do **길**."
+    "content": "Do **길** **옆**, Sofia **걸어요**."
   },
   {
     "sentence_number": 36,
@@ -149,11 +149,11 @@
   },
   {
     "sentence_number": 38,
-    "content": "O **신호등** novo fica **옆** da farmácia."
+    "content": "Da farmácia, o novo **신호등** fica **옆**."
   },
   {
     "sentence_number": 39,
-    "content": "Mariana **봐요** o **지도** da cidade."
+    "content": "Mariana o **지도** da cidade **봐요**."
   },
   {
     "sentence_number": 40,
@@ -169,7 +169,7 @@
   },
   {
     "sentence_number": 43,
-    "content": "Mariana **찾아요** o **지도** da cidade inteira."
+    "content": "Mariana o **지도** da cidade inteira **찾아요**."
   },
   {
     "sentence_number": 44,
@@ -181,7 +181,7 @@
   },
   {
     "sentence_number": 46,
-    "content": "Esse **지도** antigo fica **작아요**."
+    "content": "Esse antigo **지도** fica **작아요**."
   },
   {
     "sentence_number": 47,
@@ -193,11 +193,11 @@
   },
   {
     "sentence_number": 49,
-    "content": "Lucas **찾아요** a padaria **오른쪽** da praça."
+    "content": "Da praça **오른쪽**, Lucas a padaria **찾아요**."
   },
   {
     "sentence_number": 50,
-    "content": "Lucas **지나요** pelo **길** principal."
+    "content": "Pelo **길** principal, Lucas **지나요**."
   },
   {
     "sentence_number": 51,
@@ -213,7 +213,7 @@
   },
   {
     "sentence_number": 54,
-    "content": "Sofia **알아요** esse **모퉁이** **랑** esse **길**."
+    "content": "Sofia esse **모퉁이** **랑** esse **길** **알아요**."
   },
   {
     "sentence_number": 55,
@@ -229,7 +229,7 @@
   },
   {
     "sentence_number": 58,
-    "content": "O **학생** **찾아요** o **길** da escola nesse **지도**."
+    "content": "Nesse **지도**, o **학생** o **길** da escola **찾아요**."
   },
   {
     "sentence_number": 59,
@@ -237,7 +237,7 @@
   },
   {
     "sentence_number": 60,
-    "content": "Lucas **가요** até o **은행** a pé."
+    "content": "A pé, até o **은행**, Lucas **가요**."
   },
   {
     "sentence_number": 61,
@@ -257,7 +257,7 @@
   },
   {
     "sentence_number": 65,
-    "content": "Sofia **찾아요** o **길** nesse **지도**."
+    "content": "Nesse **지도**, Sofia o **길** **찾아요**."
   },
   {
     "sentence_number": 66,
@@ -269,15 +269,15 @@
   },
   {
     "sentence_number": 68,
-    "content": "Esse **지도** fica **커요** demais."
+    "content": "Esse **지도** fica bastante **커요**."
   },
   {
     "sentence_number": 69,
-    "content": "Lucas **건너요** o **길**, **그리고** **돌아요** **왼쪽****으로**."
+    "content": "Lucas o **길** **건너요**, **그리고** **왼쪽****으로** **돌아요**."
   },
   {
     "sentence_number": 70,
-    "content": "A padaria fica **앞** do **은행**."
+    "content": "Do **은행**, a padaria fica **앞**."
   },
   {
     "sentence_number": 71,
@@ -285,7 +285,7 @@
   },
   {
     "sentence_number": 72,
-    "content": "O **강아지** **달려요** até o **모퉁이**."
+    "content": "Até o **모퉁이**, o **강아지** **달려요**."
   },
   {
     "sentence_number": 73,
@@ -301,7 +301,7 @@
   },
   {
     "sentence_number": 76,
-    "content": "O turista **봐요** o **지도** antes de **돌아요**."
+    "content": "Antes de **돌아요**, o turista o **지도** **봐요**."
   },
   {
     "sentence_number": 77,
@@ -313,11 +313,11 @@
   },
   {
     "sentence_number": 79,
-    "content": "Lucas **기다려요** nesse **모퉁이**."
+    "content": "Nesse **모퉁이**, Lucas **기다려요**."
   },
   {
     "sentence_number": 80,
-    "content": "Sofia **찾아요** o **은행** nesse **길**."
+    "content": "Nesse **길**, Sofia o **은행** **찾아요**."
   },
   {
     "sentence_number": 81,
@@ -325,11 +325,11 @@
   },
   {
     "sentence_number": 82,
-    "content": "Lucas **건너요** a ponte devagar."
+    "content": "Devagar, Lucas a ponte **건너요**."
   },
   {
     "sentence_number": 83,
-    "content": "Sofia **기다려요** o **신호등** antes de **건너요**."
+    "content": "Antes de **건너요**, Sofia o **신호등** **기다려요**."
   },
   {
     "sentence_number": 84,
@@ -337,7 +337,7 @@
   },
   {
     "sentence_number": 85,
-    "content": "O turista **지나요** **모퉁이****로**, **그리고** **건너요** o **길**."
+    "content": "O turista **모퉁이****로** **지나요**, **그리고** o **길** **건너요**."
   },
   {
     "sentence_number": 86,
@@ -365,7 +365,7 @@
   },
   {
     "sentence_number": 92,
-    "content": "O turista **건너요** a praça **똑바로**."
+    "content": "O turista a praça **똑바로** **건너요**."
   },
   {
     "sentence_number": 93,
@@ -373,19 +373,19 @@
   },
   {
     "sentence_number": 94,
-    "content": "Lucas **알아요** esse **지도** inteiro."
+    "content": "Lucas esse **지도** inteiro **알아요**."
   },
   {
     "sentence_number": 95,
-    "content": "Sofia **찾아요** o **신호등** nesse **지도**."
+    "content": "Nesse **지도**, Sofia o **신호등** **찾아요**."
   },
   {
     "sentence_number": 96,
-    "content": "A escola fica **오른쪽** do **은행**."
+    "content": "Do **은행**, a escola fica **오른쪽**."
   },
   {
     "sentence_number": 97,
-    "content": "Lucas **봐요** o **지도** **앞** da farmácia."
+    "content": "Da farmácia **앞**, Lucas o **지도** **봐요**."
   },
   {
     "sentence_number": 98,
