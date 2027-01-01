@@ -8,6 +8,7 @@ Run the prompts in files below, one after another, in sequence:
 - ./introduce_content/4_add_mixed_sentences.md
 - ./introduce_content/5_add_auxiliar_sentences.md
 - ./introduce_content/6_add_target_idiom_sentences.md
+- ./introduce_content/10_add_phrase_structures.md
 - ./introduce_content/7_add_texts.md
 
 Now run the /compact command, then follow:

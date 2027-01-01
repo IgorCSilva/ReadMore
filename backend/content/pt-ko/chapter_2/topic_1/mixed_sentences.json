@@ -5,7 +5,7 @@
   },
   {
     "sentence_number": 2,
-    "content": "**마지막으로** ele **가요** ao quintal regar as plantas."
+    "content": "**마지막으로**, para regar as plantas do quintal, ele **가요**."
   },
   {
     "sentence_number": 3,
@@ -21,15 +21,15 @@
   },
   {
     "sentence_number": 6,
-    "content": "**그들** **일해요** juntos para a mesma empresa."
+    "content": "Juntos, pela mesma empresa, **그들** **일해요**."
   },
   {
     "sentence_number": 7,
-    "content": "**그들** **돌아와요** de ônibus toda **오후**."
+    "content": "Toda **오후**, de ônibus, **그들** **돌아와요**."
   },
   {
     "sentence_number": 8,
-    "content": "Sofia **돌아와요** cansada **그래서** **쉬어요** bastante."
+    "content": "Cansada, Sofia **돌아와요**, **그래서** bastante **쉬어요**."
   },
   {
     "sentence_number": 9,
@@ -49,15 +49,15 @@
   },
   {
     "sentence_number": 13,
-    "content": "**마지막으로** ele **쉬어요** ouvindo música."
+    "content": "**마지막으로**, ouvindo música, ele **쉬어요**."
   },
   {
     "sentence_number": 14,
-    "content": "**그들** **가요** à academia **매일**."
+    "content": "**매일**, à academia, **그들** **가요**."
   },
   {
     "sentence_number": 15,
-    "content": "**그들** **쉬어요** enquanto o professor organiza a turma."
+    "content": "Enquanto o professor organiza a turma, **그들** **쉬어요**."
   },
   {
     "sentence_number": 16,
@@ -69,7 +69,7 @@
   },
   {
     "sentence_number": 18,
-    "content": "Ele **매일** **가요** para o escritório cedo."
+    "content": "**매일** cedo, para o escritório, ele **가요**."
   },
   {
     "sentence_number": 19,
@@ -77,7 +77,7 @@
   },
   {
     "sentence_number": 20,
-    "content": "Ele **자요** cedo porque acorda cedo."
+    "content": "Ele cedo **자요**, porque acorda cedo."
   },
   {
     "sentence_number": 21,
@@ -93,7 +93,7 @@
   },
   {
     "sentence_number": 24,
-    "content": "Mariana **돌아와요** da academia suada."
+    "content": "Suada, da academia, Mariana **돌아와요**."
   },
   {
     "sentence_number": 25,
@@ -105,11 +105,11 @@
   },
   {
     "sentence_number": 27,
-    "content": "**보통** ela **돌아와요** antes do anoitecer."
+    "content": "**보통**, antes do anoitecer, ela **돌아와요**."
   },
   {
     "sentence_number": 28,
-    "content": "Mariana **가요** à escola **그리고** estuda bastante."
+    "content": "Mariana à escola **가요** **그리고** estuda bastante."
   },
   {
     "sentence_number": 29,
@@ -117,7 +117,7 @@
   },
   {
     "sentence_number": 30,
-    "content": "Lucas **가요** ao mercado **그리고** **돌아와요** correndo."
+    "content": "Lucas ao mercado **가요** **그리고** correndo **돌아와요**."
   },
   {
     "sentence_number": 31,
@@ -125,7 +125,7 @@
   },
   {
     "sentence_number": 32,
-    "content": "**매일** ele **자요** após algumas páginas do livro."
+    "content": "**매일**, após algumas páginas do livro, ele **자요**."
   },
   {
     "sentence_number": 33,
@@ -149,7 +149,7 @@
   },
   {
     "sentence_number": 38,
-    "content": "Lucas **일해요** **많이** **그래서** **쉬어요** aos domingos."
+    "content": "Lucas **많이** **일해요** **그래서** aos domingos **쉬어요**."
   },
   {
     "sentence_number": 39,
@@ -157,7 +157,7 @@
   },
   {
     "sentence_number": 40,
-    "content": "**보통** ela **일해요** de manhã **그리고** estuda à **오후**."
+    "content": "**보통** ela de manhã **일해요** **그리고** estuda à **오후**."
   },
   {
     "sentence_number": 41,
@@ -193,15 +193,15 @@
   },
   {
     "sentence_number": 49,
-    "content": "**그들** **돌아와요** juntos **매일**."
+    "content": "**매일**, juntos, **그들** **돌아와요**."
   },
   {
     "sentence_number": 50,
-    "content": "Ele **쉬어요** pelo **거실** da empresa."
+    "content": "Pelo **거실** da empresa, ele **쉬어요**."
   },
   {
     "sentence_number": 51,
-    "content": "Após a reunião ele **가요** direto para o jardim."
+    "content": "Após a reunião, direto para o jardim, ele **가요**."
   },
   {
     "sentence_number": 52,
@@ -209,11 +209,11 @@
   },
   {
     "sentence_number": 53,
-    "content": "**그들** **쉬어요** após **일해요** a **하루** inteira."
+    "content": "Após a **하루** inteira **일해요**, **그들** **쉬어요**."
   },
   {
     "sentence_number": 54,
-    "content": "Ela **일해요** pelo jardim quando faz sol."
+    "content": "Quando faz sol, pelo jardim, ela **일해요**."
   },
   {
     "sentence_number": 55,
@@ -225,11 +225,11 @@
   },
   {
     "sentence_number": 57,
-    "content": "Ele **돌아와요** para o escritório logo após o almoço."
+    "content": "Logo após o almoço, para o escritório, ele **돌아와요**."
   },
   {
     "sentence_number": 58,
-    "content": "Ele **일해요** bastante durante a **하루** inteira."
+    "content": "Durante a **하루** inteira, ele bastante **일해요**."
   },
   {
     "sentence_number": 59,
@@ -237,11 +237,11 @@
   },
   {
     "sentence_number": 60,
-    "content": "**그들** **자요** de **창문** aberta."
+    "content": "De **창문** aberta, **그들** **자요**."
   },
   {
     "sentence_number": 61,
-    "content": "**그들** **가요** ao parque logo cedo."
+    "content": "Logo cedo, ao parque, **그들** **가요**."
   },
   {
     "sentence_number": 62,
@@ -249,7 +249,7 @@
   },
   {
     "sentence_number": 63,
-    "content": "Sofia **일해요** rápido **그래서** termina cedo."
+    "content": "Sofia rápido **일해요** **그래서** termina cedo."
   },
   {
     "sentence_number": 64,
@@ -257,11 +257,11 @@
   },
   {
     "sentence_number": 65,
-    "content": "**보통** ela **쉬어요** vinte minutos ao meio do expediente."
+    "content": "**보통**, ao meio do expediente, por vinte minutos, ela **쉬어요**."
   },
   {
     "sentence_number": 66,
-    "content": "**그들** **일해요** demais **그래서** ficam cansados."
+    "content": "**그들** demais **일해요** **그래서** ficam cansados."
   },
   {
     "sentence_number": 67,
@@ -297,7 +297,7 @@
   },
   {
     "sentence_number": 75,
-    "content": "**보통** ela **가요** de ônibus para a empresa."
+    "content": "**보통**, de ônibus, para a empresa, ela **가요**."
   },
   {
     "sentence_number": 76,
@@ -309,7 +309,7 @@
   },
   {
     "sentence_number": 78,
-    "content": "Mariana **쉬어요** pelo jardim lendo o livro."
+    "content": "Pelo jardim, lendo o livro, Mariana **쉬어요**."
   },
   {
     "sentence_number": 79,
@@ -317,7 +317,7 @@
   },
   {
     "sentence_number": 80,
-    "content": "Mariana **일해요** bastante **그래서** **자요** rápido."
+    "content": "Mariana bastante **일해요** **그래서** rápido **자요**."
   },
   {
     "sentence_number": 81,
@@ -333,11 +333,11 @@
   },
   {
     "sentence_number": 84,
-    "content": "Ela **가요** ao mercado **그리고** **돌아와요** rápido."
+    "content": "Ela ao mercado **가요** **그리고** rápido **돌아와요**."
   },
   {
     "sentence_number": 85,
-    "content": "Lucas **먼저** **가요** à padaria da esquina."
+    "content": "Lucas **먼저**, à padaria da esquina, **가요**."
   },
   {
     "sentence_number": 86,
@@ -365,7 +365,7 @@
   },
   {
     "sentence_number": 92,
-    "content": "Quando chove, Sofia **가요** de carro."
+    "content": "Quando chove, de carro, Sofia **가요**."
   },
   {
     "sentence_number": 93,
@@ -397,6 +397,6 @@
   },
   {
     "sentence_number": 100,
-    "content": "**마지막으로** Sofia **자요** tranquila."
+    "content": "**마지막으로**, tranquila, Sofia **자요**."
   }
 ]
