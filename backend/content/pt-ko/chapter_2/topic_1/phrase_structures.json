@@ -1,0 +1,272 @@
+[
+  {
+    "structure_number": 1,
+    "description": "Só o predicado — o coreano dispensa o sujeito.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**일해요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**쉬어요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**자요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**돌아와요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 2,
+    "description": "Sujeito, tópico e ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**그들****은** **일해요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**저****는** **쉬어요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그****는** **자요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **돌아와요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 3,
+    "description": "Sujeito, objeto e ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **밥****을** **먹어요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **빵****을** **먹어요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그녀****는** **커피****를** **원해요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **과일****을** **원해요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 4,
+    "description": "Sujeito, frequência, objeto e ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **매일** **계란****을** **먹어요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **보통** **고기****를** **먹어요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그녀****는** **매일** **물****을** **원해요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **보통** **사과****를** **먹어요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 5,
+    "description": "Sujeito, frequência, momento do dia e ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **매일** **아침****에** **일어나요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **보통** **저녁****에** **돌아와요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그****는** **매일** **밤****에** **자요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **보통** **오후****에** **쉬어요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 6,
+    "description": "Sujeito, frequência, hora do relógio e ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **보통** **일곱** **시****에** **일어나요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **매일** **여덟** **시****에** **일해요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그녀****는** **보통** **열** **시****에** **자요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **매일** **여섯** **시****에** **돌아와요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 7,
+    "description": "Sujeito, momento do dia, lugar e ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **아침****에** **부엌****에** **가요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **저녁****에** **집****에** **돌아와요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그녀****는** **오후****에** **거실****에** **있어요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **밤****에** **방****에** **있어요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 8,
+    "description": "Negação da ação, com \"안\" antes do verbo.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **오늘** **안** **일해요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **오후****에** **안** **쉬어요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그녀****는** **밤****에** **안** **자요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**우리****는** **고기****를** **안** **먹어요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 9,
+    "description": "Duas ações em sequência: primeiro uma, e depois outra.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**먼저** **일어나요**. **그리고** **일해요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**저****는** **먼저** **밥****을** **먹어요**. **그리고** **집****에** **가요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그들****은** **먼저** **일해요**. **그리고** **쉬어요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 10,
+    "description": "Consequência e ação final da sequência.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**그들****은** **많이** **일해요**. **그래서** **저녁****에** **쉬어요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**우리****는** **매일** **일해요**. **그래서** **일요일****에** **쉬어요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**마지막으로** **그****는** **밤****에** **자요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**마지막으로** **우리****는** **집****에** **돌아와요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 11,
+    "description": "O dia como sujeito, com tópico e característica.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**하루****가** **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**제** **하루****는** **좋아요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**우리****의** **하루****는** **매일** **좋아요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 12,
+    "description": "Pergunta de sim ou não sobre a ação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**일해요**?"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그들****은** **매일** **일해요**?"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**당신****은** **아침****에** **밥****을** **먹어요**?"
+      }
+    ]
+  },
+  {
+    "structure_number": 13,
+    "description": "Pergunta com a palavra interrogativa \"como\".",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**어떻게** **가요**?"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**당신****은** **어떻게** **집****에** **가요**?"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그들****은** **어떻게** **지내요**?"
+      }
+    ]
+  }
+]
