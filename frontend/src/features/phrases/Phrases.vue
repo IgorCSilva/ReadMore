@@ -29,7 +29,9 @@
 
 <script setup>
 import { onMounted } from 'vue'
-import { ttsUrl } from '../../shared/api'
+import { getWords, ttsUrl } from '../../shared/api'
+import { cacheKey, writeCache } from '../../shared/cache'
+import { readStale } from '../../shared/dataSync'
 import { getGender } from '../../shared/genders'
 import { speechLocaleFor } from '../../shared/languages'
 import { escapeHtml } from '../../shared/text'
@@ -260,6 +262,46 @@ onMounted(() => {
     return null;
   }
 
+  // A phrase tags word_ids from WHEREVER each word was first taught, not
+  // just the topic being played — a Korean particle like 은/가 is introduced
+  // in chapter 1 topic 1/3 but keeps showing up in every later topic's
+  // sentences. rawWords only covers topics currently enabled for this user
+  // (see GetUserWords), so resolving a tagged id against it alone silently
+  // dropped any word from a topic that isn't enabled, and a dropped id is
+  // invisible twice over: it never gets blanked, and — because Korean glues
+  // a particle onto its host with no space — walkSentenceWords can't find a
+  // split point either, so "사람들" + "은" collapses into one image square
+  // reading "사람들은". The catalog is the complete, enablement-independent
+  // spelling source, so it backs the lookup up. Lazily fetched per lang and
+  // memoized, with the same "decorative, degrade quietly" catch as
+  // Sentences.vue's ensureWordStyleMap — a failed fetch just restores the
+  // old rawWords-only behavior for this session.
+  let catalogById = new Map();
+  let catalogLang = null;
+
+  async function ensureCatalog(lang) {
+    if (catalogLang === lang) return;
+    // Same cache "kind" HomePage.vue's own loadWords() writes to — the
+    // catalog is per-lang, not per-user, so landing on Home (which every
+    // route into this drill passes through) normally leaves this a plain
+    // memory read rather than a second round trip before the first round
+    // can render. No background refresh on top: re-resolving mid-drill
+    // would rebuild ROUNDS under the round the user is already playing,
+    // and a stale catalog still spells every shipped word correctly.
+    const key = cacheKey('words', lang);
+    try {
+      // Only a real fetch writes back — re-writing a cache hit would reset
+      // its timestamp and hide the staleness HomePage.vue refreshes on.
+      const cached = readStale(key);
+      const data = cached?.data || (await getWords(lang));
+      if (!cached) writeCache(key, data);
+      catalogById = new Map(data.words.map((w) => [w.word_id, w]));
+      catalogLang = lang;
+    } catch {
+      catalogById = new Map();
+    }
+  }
+
   function buildRounds(rawWords) {
     const byId = new Map(rawWords.map((w) => [w.word_id, w]));
     const reinforcementSet = new Set(REINFORCEMENT_WORD_IDS);
@@ -269,7 +311,7 @@ onMounted(() => {
     function addRound(phrase) {
       if (!phrase || seenPhraseIds.has(phrase.id)) return;
       const correctWords = phrase.word_ids
-        .map((id) => byId.get(id))
+        .map((id) => byId.get(id) || catalogById.get(id))
         .filter((w) => w)
         .map((w) => ({
           wordId: w.word_id,
@@ -591,9 +633,12 @@ onMounted(() => {
   async function loadAndStart(freshMount) {
     setLoading(true);
     try {
-      const rawWords = freshMount
-        ? await loadFreshUserWords(USER_EMAIL, LANG, SENTENCE_LANG, CUE_LANG)
-        : await loadUserWords(USER_EMAIL, LANG, SENTENCE_LANG, CUE_LANG);
+      const [rawWords] = await Promise.all([
+        freshMount
+          ? loadFreshUserWords(USER_EMAIL, LANG, SENTENCE_LANG, CUE_LANG)
+          : loadUserWords(USER_EMAIL, LANG, SENTENCE_LANG, CUE_LANG),
+        ensureCatalog(LANG),
+      ]);
       applyWords(rawWords);
       renderStage();
     } finally {

@@ -1,10 +1,10 @@
 <template>
   <nav class="bottom-bar">
-    <RouterLink to="/review-words" class="bottom-bar-item" active-class="active" exact-active-class="active" aria-label="Review words">
-      <span class="bottom-bar-icon icon-review"></span>
-    </RouterLink>
     <RouterLink to="/home" class="bottom-bar-item" active-class="active" exact-active-class="active">
       <span class="bottom-bar-icon icon-home"></span>
+    </RouterLink>
+    <RouterLink to="/phrases-structures" class="bottom-bar-item" active-class="active" exact-active-class="active" aria-label="Phrase structures">
+      <span class="bottom-bar-icon icon-review"></span>
     </RouterLink>
     <RouterLink to="/shadowing" class="bottom-bar-item" active-class="active" exact-active-class="active" aria-label="Shadowing">
       <span class="bottom-bar-icon icon-shadowing"></span>

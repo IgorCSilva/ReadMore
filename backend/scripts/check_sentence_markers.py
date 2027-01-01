@@ -49,6 +49,8 @@ from pathlib import Path
 CONTENT_DIR = Path("backend/content")
 WORDS_DIR = Path("backend/words")
 
+DEFAULT_FILENAME = "mixed_sentences.json"
+
 BOLD_SPLIT = re.compile(r"(\*\*.*?\*\*)")
 
 # No-space languages where a taught word/particle can glue directly onto
@@ -111,13 +113,29 @@ def get_learned_word_ids(pair_dir, current_chapter, current_topic):
     return learned
 
 
-def get_topic_sentences(pair_dir, current_chapter, current_topic):
-    path = pair_dir / f"chapter_{current_chapter}" / f"topic_{current_topic}" / "mixed_sentences.json"
+def get_topic_sentences(pair_dir, current_chapter, current_topic, filename=DEFAULT_FILENAME):
+    path = pair_dir / f"chapter_{current_chapter}" / f"topic_{current_topic}" / filename
 
     if not path.exists():
         raise ValueError(f"chapter {current_chapter} topic {current_topic} not found")
 
-    return load_json(path)
+    data = load_json(path)
+
+    # phrase_structures.json groups its sentences one level deeper -- a list
+    # of structures, each with its own `phrases` list -- while the unmarked
+    # word check itself only ever looks at one `content` string at a time.
+    # Flattening here keeps that check (and everything downstream of it)
+    # identical for both files, with the structure number carried along only
+    # so a problem can be reported where the author will find it.
+    flattened = []
+    for entry in data:
+        if "phrases" not in entry:
+            flattened.append(entry)
+            continue
+        for phrase in entry["phrases"]:
+            flattened.append({**phrase, "structure_number": entry.get("structure_number")})
+
+    return flattened
 
 
 def get_learned_words(words_data, learned_word_ids):
@@ -161,7 +179,7 @@ class UnreliableLanguage(Exception):
     pass
 
 
-def check(pair, chapter, topic):
+def check(pair, chapter, topic, filename=DEFAULT_FILENAME):
     target_lang = target_language(pair)
 
     if target_lang not in _RELIABLE_LANGUAGES:
@@ -177,7 +195,7 @@ def check(pair, chapter, topic):
 
     learned_word_ids = get_learned_word_ids(pair_dir, chapter, topic)
     learned_words = get_learned_words(words_data, learned_word_ids)
-    sentences = get_topic_sentences(pair_dir, chapter, topic)
+    sentences = get_topic_sentences(pair_dir, chapter, topic, filename)
 
     problems = []
 
@@ -187,6 +205,7 @@ def check(pair, chapter, topic):
 
         if offenders:
             problems.append({
+                "structure_number": sentence.get("structure_number"),
                 "sentence_number": sentence.get("sentence_number"),
                 "content": content,
                 "unmarked": offenders,
@@ -200,20 +219,28 @@ if __name__ == "__main__":
     parser.add_argument("pair", help="content pair, e.g. pt-ko")
     parser.add_argument("chapter", type=int)
     parser.add_argument("topic", type=int)
+    parser.add_argument(
+        "--file",
+        default=DEFAULT_FILENAME,
+        help=f"topic file to check (default: {DEFAULT_FILENAME}); e.g. phrase_structures.json",
+    )
     args = parser.parse_args()
 
     try:
-        problems = check(args.pair, args.chapter, args.topic)
+        problems = check(args.pair, args.chapter, args.topic, args.file)
     except UnreliableLanguage as error:
         print(error)
         sys.exit(0)
 
     if not problems:
-        print(f"No unmarked words found in {args.pair} ch {args.chapter} topic {args.topic}.")
+        print(f"No unmarked words found in {args.pair} ch {args.chapter} topic {args.topic} ({args.file}).")
         sys.exit(0)
 
     for problem in problems:
-        print(f"sentence {problem['sentence_number']}")
+        if problem["structure_number"] is not None:
+            print(f"structure {problem['structure_number']}, phrase {problem['sentence_number']}")
+        else:
+            print(f"sentence {problem['sentence_number']}")
         print(f"  content: {problem['content']}")
         print(f"  unmarked: {', '.join(problem['unmarked'])}")
         print()
