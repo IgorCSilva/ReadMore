@@ -5,7 +5,7 @@
   },
   {
     "sentence_number": 2,
-    "content": "**처음** Sofia **물어요** sobre a prova."
+    "content": "**처음**, sobre a prova, Sofia **물어요**."
   },
   {
     "sentence_number": 3,
@@ -13,11 +13,11 @@
   },
   {
     "sentence_number": 4,
-    "content": "Lucas **인사해요** **그리고** **소개해요** o colega."
+    "content": "Lucas **인사해요** **그리고** o colega **소개해요**."
   },
   {
     "sentence_number": 5,
-    "content": "O **사람** da loja **대답해요** rapidamente."
+    "content": "O **사람** da loja rapidamente **대답해요**."
   },
   {
     "sentence_number": 6,
@@ -29,19 +29,19 @@
   },
   {
     "sentence_number": 8,
-    "content": "Mariana fica **반가워요** logo após a apresentação."
+    "content": "Logo após a apresentação, Mariana fica **반가워요**."
   },
   {
     "sentence_number": 9,
-    "content": "Mariana **알아요** o **직업**, **그리고** **물어요** sobre a **회사**."
+    "content": "Mariana o **직업** **알아요**, **그리고** sobre a **회사** **물어요**."
   },
   {
     "sentence_number": 10,
-    "content": "Sofia **소개해요** o **학생** para o **선생님**."
+    "content": "Para o **선생님**, Sofia o **학생** **소개해요**."
   },
   {
     "sentence_number": 11,
-    "content": "O **사람** da **회사** **인사해요** rapidamente."
+    "content": "O **회사** **사람** rapidamente **인사해요**."
   },
   {
     "sentence_number": 12,
@@ -49,27 +49,27 @@
   },
   {
     "sentence_number": 13,
-    "content": "Cada **사람** da turma **소개해요** o colega."
+    "content": "Cada **사람** da turma o colega **소개해요**."
   },
   {
     "sentence_number": 14,
-    "content": "O **학생** **살아요** perto do portão."
+    "content": "Perto do portão, o **학생** **살아요**."
   },
   {
     "sentence_number": 15,
-    "content": "Sofia **인사해요** antes do almoço."
+    "content": "Antes do almoço, Sofia **인사해요**."
   },
   {
     "sentence_number": 16,
-    "content": "O **선생님** **소개해요** o **학생** novo."
+    "content": "O **선생님** o novo **학생** **소개해요**."
   },
   {
     "sentence_number": 17,
-    "content": "Sofia fica **반가워요** durante o encontro."
+    "content": "Durante o encontro, Sofia fica **반가워요**."
   },
   {
     "sentence_number": 18,
-    "content": "A turma fica **반가워요** quando o **선생님** chega."
+    "content": "Quando o **선생님** chega, a turma fica **반가워요**."
   },
   {
     "sentence_number": 19,
@@ -77,15 +77,15 @@
   },
   {
     "sentence_number": 20,
-    "content": "O **사람** novo **대답해요** baixinho."
+    "content": "O novo **사람** baixinho **대답해요**."
   },
   {
     "sentence_number": 21,
-    "content": "Mariana **만나요** o **학생** pela academia."
+    "content": "Pela academia, Mariana o **학생** **만나요**."
   },
   {
     "sentence_number": 22,
-    "content": "Mariana **공부해요** a história desse **나라**."
+    "content": "Mariana a história desse **나라** **공부해요**."
   },
   {
     "sentence_number": 23,
@@ -93,15 +93,15 @@
   },
   {
     "sentence_number": 24,
-    "content": "Lucas **만나요** Sofia durante o almoço."
+    "content": "Durante o almoço, Lucas Sofia **만나요**."
   },
   {
     "sentence_number": 25,
-    "content": "Ninguém **알아요** o **나라** desse **사람**."
+    "content": "Ninguém o **나라** desse **사람** **알아요**."
   },
   {
     "sentence_number": 26,
-    "content": "Mariana **알아요** o **직업** desse **사람**."
+    "content": "Mariana o **직업** desse **사람** **알아요**."
   },
   {
     "sentence_number": 27,
@@ -113,7 +113,7 @@
   },
   {
     "sentence_number": 29,
-    "content": "Esse **선생님** **살아요** perto da escola."
+    "content": "Perto da escola, esse **선생님** **살아요**."
   },
   {
     "sentence_number": 30,
@@ -121,27 +121,27 @@
   },
   {
     "sentence_number": 31,
-    "content": "O **선생님** **알아요** o **이름** de cada **학생**."
+    "content": "O **선생님** o **이름** de cada **학생** **알아요**."
   },
   {
     "sentence_number": 32,
-    "content": "Mariana **대답해요** devagar durante a reunião."
+    "content": "Durante a reunião, Mariana devagar **대답해요**."
   },
   {
     "sentence_number": 33,
-    "content": "**처음** o **사람** novo fica calado."
+    "content": "**처음** o novo **사람** fica calado."
   },
   {
     "sentence_number": 34,
-    "content": "Lucas **물어요** sobre o **나라** desse **사람**."
+    "content": "Sobre o **나라** desse **사람**, Lucas **물어요**."
   },
   {
     "sentence_number": 35,
-    "content": "O **선생님** **만나요** os pais durante a reunião."
+    "content": "Durante a reunião, o **선생님** os pais **만나요**."
   },
   {
     "sentence_number": 36,
-    "content": "O **학생** **인사해요** devagar."
+    "content": "O **학생** devagar **인사해요**."
   },
   {
     "sentence_number": 37,
@@ -149,35 +149,35 @@
   },
   {
     "sentence_number": 38,
-    "content": "Sofia **공부해요** pela biblioteca."
+    "content": "Pela biblioteca, Sofia **공부해요**."
   },
   {
     "sentence_number": 39,
-    "content": "Esse **학생** **공부해요** bastante."
+    "content": "Esse **학생** bastante **공부해요**."
   },
   {
     "sentence_number": 40,
-    "content": "Esse **사람** **공부해요** pela manhã."
+    "content": "Pela manhã, esse **사람** **공부해요**."
   },
   {
     "sentence_number": 41,
-    "content": "Sofia **물어요** bastante, **하지만** Lucas **대답해요** baixinho."
+    "content": "Sofia bastante **물어요**, **하지만** Lucas baixinho **대답해요**."
   },
   {
     "sentence_number": 42,
-    "content": "Esse **사람** **살아요** sozinho."
+    "content": "Esse **사람** sozinho **살아요**."
   },
   {
     "sentence_number": 43,
-    "content": "A turma **만나요** o **선생님** novo."
+    "content": "A turma o novo **선생님** **만나요**."
   },
   {
     "sentence_number": 44,
-    "content": "Sofia **물어요** sobre a **회사**."
+    "content": "Sobre a **회사**, Sofia **물어요**."
   },
   {
     "sentence_number": 45,
-    "content": "Lucas **소개해요** o **학생** para Sofia."
+    "content": "Para Sofia, Lucas o **학생** **소개해요**."
   },
   {
     "sentence_number": 46,
@@ -185,15 +185,15 @@
   },
   {
     "sentence_number": 47,
-    "content": "Aquele **사람** **알아요** bastante sobre plantas."
+    "content": "Sobre plantas, aquele **사람** bastante **알아요**."
   },
   {
     "sentence_number": 48,
-    "content": "Mariana **만나요** o vizinho pela escada."
+    "content": "Pela escada, Mariana o vizinho **만나요**."
   },
   {
     "sentence_number": 49,
-    "content": "**처음** Lucas **인사해요** para a turma."
+    "content": "**처음**, para a turma, Lucas **인사해요**."
   },
   {
     "sentence_number": 50,
@@ -201,11 +201,11 @@
   },
   {
     "sentence_number": 51,
-    "content": "Lucas **알아요** o **직업** do vizinho."
+    "content": "Lucas o **직업** do vizinho **알아요**."
   },
   {
     "sentence_number": 52,
-    "content": "Sofia **대답해요** o **나라** dela."
+    "content": "Sofia o **나라** dela **대답해요**."
   },
   {
     "sentence_number": 53,
@@ -213,31 +213,31 @@
   },
   {
     "sentence_number": 54,
-    "content": "A **가족** dela **살아요** longe daqui."
+    "content": "Longe daqui, a **가족** dela **살아요**."
   },
   {
     "sentence_number": 55,
-    "content": "Lucas **일해요** pela **회사** da **가족**."
+    "content": "Pela **가족** **회사**, Lucas **일해요**."
   },
   {
     "sentence_number": 56,
-    "content": "Lucas fica **반가워요** de verdade."
+    "content": "De verdade, Lucas fica **반가워요**."
   },
   {
     "sentence_number": 57,
-    "content": "Mariana **살아요** pela rua da padaria."
+    "content": "Pela rua da padaria, Mariana **살아요**."
   },
   {
     "sentence_number": 58,
-    "content": "Esse **학생** **만나요** o **선생님** pela escada."
+    "content": "Pela escada, esse **학생** o **선생님** **만나요**."
   },
   {
     "sentence_number": 59,
-    "content": "O **사람** ao lado **인사해요** devagar."
+    "content": "O **사람** ao lado devagar **인사해요**."
   },
   {
     "sentence_number": 60,
-    "content": "Lucas **살아요** pela rua de cima."
+    "content": "Pela rua de cima, Lucas **살아요**."
   },
   {
     "sentence_number": 61,
@@ -245,11 +245,11 @@
   },
   {
     "sentence_number": 62,
-    "content": "O **학생** novo **인사해요** durante a aula."
+    "content": "Durante a aula, o novo **학생** **인사해요**."
   },
   {
     "sentence_number": 63,
-    "content": "O **사람** novo **물어요** **어디** fica a padaria."
+    "content": "O novo **사람** **물어요**: **어디** fica a padaria?"
   },
   {
     "sentence_number": 64,
@@ -257,19 +257,19 @@
   },
   {
     "sentence_number": 65,
-    "content": "O **선생님** **대답해요** devagar."
+    "content": "O **선생님** devagar **대답해요**."
   },
   {
     "sentence_number": 66,
-    "content": "O **선생님** **공부해요** durante o expediente."
+    "content": "Durante o expediente, o **선생님** **공부해요**."
   },
   {
     "sentence_number": 67,
-    "content": "Sofia **처음** **알아요** o sobrenome de Lucas."
+    "content": "Sofia **처음** o sobrenome de Lucas **알아요**."
   },
   {
     "sentence_number": 68,
-    "content": "Sofia **소개해요** o **아버지** para o **선생님**."
+    "content": "Para o **선생님**, Sofia o **아버지** **소개해요**."
   },
   {
     "sentence_number": 69,
@@ -281,11 +281,11 @@
   },
   {
     "sentence_number": 71,
-    "content": "**처음** Sofia **소개해요** o colega."
+    "content": "**처음** Sofia o colega **소개해요**."
   },
   {
     "sentence_number": 72,
-    "content": "**처음** Lucas **물어요** o **직업** dela."
+    "content": "**처음** Lucas o **직업** dela **물어요**."
   },
   {
     "sentence_number": 73,
@@ -293,7 +293,7 @@
   },
   {
     "sentence_number": 74,
-    "content": "Cada **학생** **대답해요** devagar."
+    "content": "Cada **학생** devagar **대답해요**."
   },
   {
     "sentence_number": 75,
@@ -305,11 +305,11 @@
   },
   {
     "sentence_number": 77,
-    "content": "Lucas **만나요** o **학생**, **그리고** **인사해요** devagar."
+    "content": "Lucas o **학생** **만나요**, **그리고** devagar **인사해요**."
   },
   {
     "sentence_number": 78,
-    "content": "O **학생** fica **반가워요** quando **만나요** a turma."
+    "content": "Quando a turma **만나요**, o **학생** fica **반가워요**."
   },
   {
     "sentence_number": 79,
@@ -317,11 +317,11 @@
   },
   {
     "sentence_number": 80,
-    "content": "O **학생** **물어요** sobre a prova."
+    "content": "Sobre a prova, o **학생** **물어요**."
   },
   {
     "sentence_number": 81,
-    "content": "Esse **사람** **일해요** pela padaria."
+    "content": "Pela padaria, esse **사람** **일해요**."
   },
   {
     "sentence_number": 82,
@@ -329,27 +329,27 @@
   },
   {
     "sentence_number": 83,
-    "content": "Sofia **살아요** perto da praça."
+    "content": "Perto da praça, Sofia **살아요**."
   },
   {
     "sentence_number": 84,
-    "content": "Mariana **소개해요** o colega do corredor."
+    "content": "Mariana o colega do corredor **소개해요**."
   },
   {
     "sentence_number": 85,
-    "content": "Lucas **물어요** sobre o **나라** dela."
+    "content": "Sobre o **나라** dela, Lucas **물어요**."
   },
   {
     "sentence_number": 86,
-    "content": "Esse **선생님** **알아요** bastante sobre história."
+    "content": "Sobre história, esse **선생님** bastante **알아요**."
   },
   {
     "sentence_number": 87,
-    "content": "Lucas **물어요** sobre o **직업** de Sofia."
+    "content": "Sobre o **직업** de Sofia, Lucas **물어요**."
   },
   {
     "sentence_number": 88,
-    "content": "Sofia **대답해요** o **직업** do **아버지**."
+    "content": "Sofia o **아버지** **직업** **대답해요**."
   },
   {
     "sentence_number": 89,
@@ -357,15 +357,15 @@
   },
   {
     "sentence_number": 90,
-    "content": "Sofia **만나요** o **사람** da loja."
+    "content": "Sofia o **사람** da loja **만나요**."
   },
   {
     "sentence_number": 91,
-    "content": "Sofia **대답해요** sobre a **회사** dela."
+    "content": "Sobre a **회사** dela, Sofia **대답해요**."
   },
   {
     "sentence_number": 92,
-    "content": "Mariana fica **반가워요** quando **만나요** o **선생님**."
+    "content": "Quando o **선생님** **만나요**, Mariana fica **반가워요**."
   },
   {
     "sentence_number": 93,
@@ -373,19 +373,19 @@
   },
   {
     "sentence_number": 94,
-    "content": "Lucas **소개해요** a **누나** para a turma."
+    "content": "Para a turma, Lucas a **누나** **소개해요**."
   },
   {
     "sentence_number": 95,
-    "content": "Lucas **공부해요** durante a madrugada."
+    "content": "Durante a madrugada, Lucas **공부해요**."
   },
   {
     "sentence_number": 96,
-    "content": "**처음** Mariana **만나요** Lucas durante a reunião."
+    "content": "**처음**, durante a reunião, Mariana Lucas **만나요**."
   },
   {
     "sentence_number": 97,
-    "content": "O **사람** do jardim **만나요** a vizinha."
+    "content": "O **사람** do jardim a vizinha **만나요**."
   },
   {
     "sentence_number": 98,

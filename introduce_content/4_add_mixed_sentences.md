@@ -11,6 +11,38 @@ Whenever a sentence would otherwise contain a <native> word that has a <target> 
 - If <target> is es: la → el before a stressed-a feminine noun like agua; y → e only when the word immediately following starts with an i-/hi- sound, not just anywhere nearby in the sentence.
 - If <target> is fr: elision is mandatory, not optional house style — le/la/de/que/ne/se/me/te/ce/je always collapse to l'/d'/qu'/n'/s'/m'/t'/c'/j' before a vowel sound or mute h (e.g. never bold "**le** ami", always "**l'**ami"); this applies even when the un-elided word is the one actually taught, since elision is an orthographic rule of French, not a separate vocabulary item. Contractions (à+le→au, à+les→aux, de+le→du, de+les→des) are NOT automatic the same way — treat them like es's al/del under the next rule: only use one if au/du/aux/des has itself already been taught as vocabulary, otherwise rephrase around it (e.g. keep "de le" apart as separate taught words, or restructure the sentence) rather than contracting into an untaught form.
 - If <target> is ja: this is a grammar restructuring, not a word-for-word swap — Japanese is SOV, so the taught verb/adjective+です always moves to the end of the sentence, and any Portuguese word it displaces (typically the copula) is dropped rather than left stranded. Every particle (は/が/を/に/で/と/も) required by the Japanese portion must be present in its one invariant written form (no allomorphy to choose, unlike Korean's batchim particles) and glued directly onto its host with no space — Japanese has no spaces between words at all, same handling as Chinese. A counted noun takes its counter (人/匹/冊/個/...) between the number and the noun, chosen from the host word's Japanese form recorded in pt-ja-relations.json, never guessed from the Portuguese spelling or omitted even when the host noun isn't taught yet. Write the Japanese portion in hiragana/katakana only — no kanji, per the kana-only decision in "Add target idiom natural sentences".
+- If <target> is ko: same SOV restructuring as ja above, and for the same reason — a literal
+  swap leaves every word where Portuguese put it, so the vocabulary looks right while the
+  structure teaches Portuguese grammar wearing Korean clothes. Three Korean rules govern
+  where a word goes, and all three must survive the swap:
+  1. **Predicate last.** A taught 해요-form verb/adjective (and the copula 이에요/예요) ends its
+     clause, so it must never sit mid-clause with Portuguese complements trailing after it.
+     "**마지막으로** ele **가요** ao quintal regar as plantas" → "**마지막으로**, para regar as
+     plantas do quintal, ele **가요**". Fronting the adjunct is usually the most natural fix
+     ("O **버스** **도착해요** nesse **정류장**" → "Nesse **정류장**, o **버스** **도착해요**"); where a
+     bolded object is involved, prefer making the Korean tokens contiguous in Korean order
+     (object+particle, then verb) rather than stranding the object after the verb, the same
+     way the ja sentences keep the Japanese portion as one coherent chunk. Note
+     "clause-final", not "sentence-final": a predicate immediately before 그리고/그래서/하지만/
+     왜냐하면/그런데/그다음에 already ends its clause, and a detached trailing clause set off by a
+     comma ("**저****는** **잘** **지내요**, segundo ele") leaves the Korean clause intact — both
+     are correct as-is.
+  2. **Modifier before head.** Korean puts the dependent first, inverting two Portuguese
+     patterns: positional nouns take their reference noun first (은행 앞 — "O ônibus **지나요**
+     **앞** do **은행**" → "O ônibus **지나요** **은행** **앞**", same for 뒤/옆/위/아래/사이/오른쪽/
+     왼쪽/가까이/멀리), and a possessor precedes what it possesses ("o **가격** do **커피**" →
+     "o **커피** **가격**"). Watch out for quantity words, which take a "de" complement without
+     being possessed by it — "**조금** de **우유**" is "a little milk" and is already correct.
+  3. **Adjective before noun.** "a **텔레비전** nova" → "a nova **텔레비전**". The adjective stays
+     Portuguese either way, so this costs nothing: both orders are grammatical Portuguese,
+     only one matches Korean.
+
+  Particles stay glued to their host with no space, each bolded as its own span, in the
+  batchim-correct allomorph (은/는, 이/가, 을/를, 와/과, 랑/이랑, 로/으로) — remember 로/으로 takes
+  로 after ㄹ as well as after a vowel (길로, 지하철로, never 길으로). Leaving a bare target noun
+  inside a Portuguese prepositional phrase ("durante a **밤**", "de **아침**") is fine and needs
+  no particle: the Portuguese preposition is doing that work and the noun belongs to the
+  Portuguese frame, not to a Korean clause — the ja content does the same.
 Never introduce <target> forms that aren't in the taught vocabulary (e.g. no al, las, los if only singular el/la have been taught for es; no au/du/aux/des if only the uncontracted articles have been taught for fr; no untaught ja particle/counter/verb ending) — rephrase instead of contracting.
 
 Reflexive verbs: a word taught as a bare infinitive without its own pronoun (per
@@ -64,6 +96,16 @@ every bolded French word/phrase instead: confirm each elidable word before a vow
 actually written elided (l'/d'/qu'/...), and that no untaught au/du/aux/des contraction
 slipped in. Flag to the user if this manual pass turns up enough recurring mistakes to be
 worth building a dedicated script for.
+
+If <target> is ko (or ja), also run backend/scripts/check_ko_phrase_structure.py to verify the
+three SOV structure rules above actually survived the swap, rather than the sentences having
+been written as Portuguese with Korean words dropped in place — it reports a predicate left
+mid-clause, a positional/possessor noun on the wrong side of its head, and a Portuguese
+adjective trailing a target noun:
+`python backend/scripts/check_ko_phrase_structure.py <native>-ko {chapter number} {topic number}`
+It does NOT check particle allomorphs (already correct throughout, and a naive batchim test
+produces false positives on 로/으로) nor bare nouns inside Portuguese prepositional phrases
+(not a defect — see the ko note above); both exclusions are documented in its module docstring.
 
 If <target> is ja (or zh), also run backend/scripts/check_sentence_markers.py — `ja` is
 already registered in its `_NO_SPACE_LANGUAGES`/`_RELIABLE_LANGUAGES` sets, so no script

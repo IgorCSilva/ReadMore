@@ -1,0 +1,246 @@
+[
+  {
+    "structure_number": 1,
+    "description": "Apenas o sujeito: um membro da família.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**가족**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**아버지**"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**여동생**"
+      },
+      {
+        "sentence_number": 4,
+        "content": "**남동생**"
+      }
+    ]
+  },
+  {
+    "structure_number": 2,
+    "description": "Sujeito com a partícula de tópico.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**가족****은**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**아버지****는**"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**남동생****은**"
+      },
+      {
+        "sentence_number": 4,
+        "content": "**이모****는**"
+      }
+    ]
+  },
+  {
+    "structure_number": 3,
+    "description": "Sujeito, tópico e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**아버지****는** **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**누나****는** **좋아요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**할아버지****는** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**삼촌****은** **잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 4,
+    "description": "Sujeito, tópico, totalidade e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**가족****은** **다** **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**사촌****은** **모두** **좋아요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**우리****는** **모두** **잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 5,
+    "description": "Possuidor, partícula de posse e possuído.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**아버지****의** **이름**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그녀****의** **딸**"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**언니****의** **가족**"
+      },
+      {
+        "sentence_number": 4,
+        "content": "**할머니****의** **아들**"
+      }
+    ]
+  },
+  {
+    "structure_number": 6,
+    "description": "Posse como sujeito, tópico e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**그****의** **아들****은** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**언니****의** **가족****은** **좋아요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**이모****의** **딸****은** **잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 7,
+    "description": "\"우리\" e o substantivo: a posse coletiva.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**우리** **가족**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**우리** **어머니**"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**우리** **할아버지**"
+      }
+    ]
+  },
+  {
+    "structure_number": 8,
+    "description": "Posse coletiva, tópico e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**우리** **가족****은** **다** **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**우리** **어머니****는** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**우리** **할머니****는** **좋아요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 9,
+    "description": "Sujeito, tópico e identificação com o verbo \"ser\".",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**그****는** **제** **형****이에요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그녀****는** **제** **언니****예요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그녀****는** **제** **어머니****예요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**그****는** **제** **남동생****이에요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 10,
+    "description": "Dois membros unidos, tópico e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**아버지****하고** **어머니****는** **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**할머니****하고** **할아버지****는** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**형****이랑** **누나****는** **좋아요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**딸****이랑** **아들****은** **잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 11,
+    "description": "Sujeito, ausência de alguém e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**그녀****는** **남편** **없이** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**남동생****은** **누나** **없이** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**그****는** **아내** **없이** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**저****는** **가족** **없이** **잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 12,
+    "description": "Pergunta de sim ou não sobre a identificação.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**그****는** **당신****의** **오빠****예요**?"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**그녀****는** **당신****의** **어머니****예요**?"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**이모****는** **당신****의** **가족****이에요**?"
+      }
+    ]
+  }
+]

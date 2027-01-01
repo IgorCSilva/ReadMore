@@ -1,11 +1,11 @@
 [
   {
     "sentence_number": 1,
-    "content": "A turma inteira **웃어요** durante o filme."
+    "content": "Durante o filme, a turma inteira **웃어요**."
   },
   {
     "sentence_number": 2,
-    "content": "**그때** Sofia **울어요** de alegria."
+    "content": "**그때**, de alegria, Sofia **울어요**."
   },
   {
     "sentence_number": 3,
@@ -13,11 +13,11 @@
   },
   {
     "sentence_number": 4,
-    "content": "**친구****가** **와요** cedo, **하지만** a loja permanece fechada."
+    "content": "**친구****가** cedo **와요**, **하지만** a loja permanece fechada."
   },
   {
     "sentence_number": 5,
-    "content": "**갑자기** Sofia **놀라요** por causa do barulho."
+    "content": "**갑자기**, por causa do barulho, Sofia **놀라요**."
   },
   {
     "sentence_number": 6,
@@ -25,7 +25,7 @@
   },
   {
     "sentence_number": 7,
-    "content": "**그때** Lucas **놀라요** de verdade."
+    "content": "**그때**, de verdade, Lucas **놀라요**."
   },
   {
     "sentence_number": 8,
@@ -41,19 +41,19 @@
   },
   {
     "sentence_number": 11,
-    "content": "O médico **줘요** o laudo para o paciente."
+    "content": "Para o paciente, o médico o laudo **줘요**."
   },
   {
     "sentence_number": 12,
-    "content": "**그때** o vizinho **줘요** o laudo para Mariana."
+    "content": "**그때**, para Mariana, o vizinho o laudo **줘요**."
   },
   {
     "sentence_number": 13,
-    "content": "**갑자기** Lucas **말해요** a verdade para o médico."
+    "content": "**갑자기**, para o médico, Lucas a verdade **말해요**."
   },
   {
     "sentence_number": 14,
-    "content": "**친구****가** **와요** pela praça, **그리고** **줘요** **선물****을**."
+    "content": "**친구****가** pela praça **와요**, **그리고** **선물****을** **줘요**."
   },
   {
     "sentence_number": 15,
@@ -61,7 +61,7 @@
   },
   {
     "sentence_number": 16,
-    "content": "**어느 날** a turma inteira **놀라요** durante a reunião."
+    "content": "**어느 날**, durante a reunião, a turma inteira **놀라요**."
   },
   {
     "sentence_number": 17,
@@ -73,23 +73,23 @@
   },
   {
     "sentence_number": 19,
-    "content": "**갑자기** Lucas **웃어요** durante a reunião."
+    "content": "**갑자기**, durante a reunião, Lucas **웃어요**."
   },
   {
     "sentence_number": 20,
-    "content": "**그때** o professor **말해요** o resultado da prova."
+    "content": "**그때** o professor o resultado da prova **말해요**."
   },
   {
     "sentence_number": 21,
-    "content": "Lucas **놀라요** durante a prova."
+    "content": "Durante a prova, Lucas **놀라요**."
   },
   {
     "sentence_number": 22,
-    "content": "A turma **기다려요** pela loja, **왜냐하면** chove bastante."
+    "content": "A turma pela loja **기다려요**, **왜냐하면** chove bastante."
   },
   {
     "sentence_number": 23,
-    "content": "Sofia **말해요** que o laboratório atrasou."
+    "content": "Sofia **말해요**: o laboratório atrasou."
   },
   {
     "sentence_number": 24,
@@ -97,27 +97,27 @@
   },
   {
     "sentence_number": 25,
-    "content": "Sofia **기다려요** paciente, **왜냐하면** o médico atrasou."
+    "content": "Sofia paciente **기다려요**, **왜냐하면** o médico atrasou."
   },
   {
     "sentence_number": 26,
-    "content": "O **친구** de Mariana **울어요** durante o filme."
+    "content": "Durante o filme, o **친구** de Mariana **울어요**."
   },
   {
     "sentence_number": 27,
-    "content": "Lucas **봐요** o relatório inteiro."
+    "content": "Lucas o relatório inteiro **봐요**."
   },
   {
     "sentence_number": 28,
-    "content": "**갑자기** o bebê **울어요** durante o filme."
+    "content": "**갑자기**, durante o filme, o bebê **울어요**."
   },
   {
     "sentence_number": 29,
-    "content": "O **친구** de Sofia **기다려요** pela academia."
+    "content": "Pela academia, o **친구** de Sofia **기다려요**."
   },
   {
     "sentence_number": 30,
-    "content": "Lucas **기다려요** bastante, **하지만** o ônibus atrasa."
+    "content": "Lucas bastante **기다려요**, **하지만** o ônibus atrasa."
   },
   {
     "sentence_number": 31,
@@ -125,7 +125,7 @@
   },
   {
     "sentence_number": 32,
-    "content": "Mariana **와요** correndo pela rua."
+    "content": "Correndo pela rua, Mariana **와요**."
   },
   {
     "sentence_number": 33,
@@ -133,11 +133,11 @@
   },
   {
     "sentence_number": 34,
-    "content": "Mariana **봐요** as plantas do jardim."
+    "content": "Mariana as plantas do jardim **봐요**."
   },
   {
     "sentence_number": 35,
-    "content": "Sofia **열어요** o computador pela manhã."
+    "content": "Pela manhã, Sofia o computador **열어요**."
   },
   {
     "sentence_number": 36,
@@ -145,7 +145,7 @@
   },
   {
     "sentence_number": 37,
-    "content": "**그들** **와요** juntos para a praça."
+    "content": "Juntos, para a praça, **그들** **와요**."
   },
   {
     "sentence_number": 38,
@@ -153,43 +153,43 @@
   },
   {
     "sentence_number": 39,
-    "content": "Sofia **울어요** baixinho pela reunião."
+    "content": "Pela reunião, Sofia baixinho **울어요**."
   },
   {
     "sentence_number": 40,
-    "content": "**어느 날** o médico **말해요** algo que ninguém esperava."
+    "content": "**어느 날** o médico algo que ninguém esperava **말해요**."
   },
   {
     "sentence_number": 41,
-    "content": "Mariana **기다려요** o resultado, **하지만** o laboratório atrasa."
+    "content": "Mariana o resultado **기다려요**, **하지만** o laboratório atrasa."
   },
   {
     "sentence_number": 42,
-    "content": "Mariana **열어요** o armário, **그리고** **봐요** **상자****를**."
+    "content": "Mariana o armário **열어요**, **그리고** **상자****를** **봐요**."
   },
   {
     "sentence_number": 43,
-    "content": "Mariana **웃어요** bastante pela praça."
+    "content": "Pela praça, Mariana bastante **웃어요**."
   },
   {
     "sentence_number": 44,
-    "content": "**그때** Lucas **와요** correndo."
+    "content": "**그때**, correndo, Lucas **와요**."
   },
   {
     "sentence_number": 45,
-    "content": "Lucas **울어요** baixinho, **왜냐하면** o cachorro sumiu."
+    "content": "Lucas baixinho **울어요**, **왜냐하면** o cachorro sumiu."
   },
   {
     "sentence_number": 46,
-    "content": "**어느 날** o bebê **웃어요** pela primeira vez."
+    "content": "**어느 날**, pela primeira vez, o bebê **웃어요**."
   },
   {
     "sentence_number": 47,
-    "content": "Lucas **웃어요** quando **봐요** o cachorro."
+    "content": "Quando o cachorro **봐요**, Lucas **웃어요**."
   },
   {
     "sentence_number": 48,
-    "content": "Mariana **웃어요** bastante, **왜냐하면** o **선물** agradou."
+    "content": "Mariana bastante **웃어요**, **왜냐하면** o **선물** agradou."
   },
   {
     "sentence_number": 49,
@@ -201,15 +201,15 @@
   },
   {
     "sentence_number": 51,
-    "content": "Mariana **봐요** a **편지** devagar."
+    "content": "Devagar, Mariana a **편지** **봐요**."
   },
   {
     "sentence_number": 52,
-    "content": "O médico **와요** logo após o almoço."
+    "content": "Logo após o almoço, o médico **와요**."
   },
   {
     "sentence_number": 53,
-    "content": "**갑자기** **친구****가** **와요** pela rua."
+    "content": "**갑자기**, pela rua, **친구****가** **와요**."
   },
   {
     "sentence_number": 54,
@@ -229,11 +229,11 @@
   },
   {
     "sentence_number": 58,
-    "content": "Mariana **말해요** baixinho durante a reunião."
+    "content": "Durante a reunião, Mariana baixinho **말해요**."
   },
   {
     "sentence_number": 59,
-    "content": "**그때** o cachorro **기다려요** perto do portão."
+    "content": "**그때**, perto do portão, o cachorro **기다려요**."
   },
   {
     "sentence_number": 60,
@@ -241,7 +241,7 @@
   },
   {
     "sentence_number": 61,
-    "content": "A turma **봐요** o filme, **하지만** poucos entendem o final."
+    "content": "A turma o filme **봐요**, **하지만** poucos entendem o final."
   },
   {
     "sentence_number": 62,
@@ -253,19 +253,19 @@
   },
   {
     "sentence_number": 64,
-    "content": "O professor **말해요** o resultado pelo corredor."
+    "content": "Pelo corredor, o professor o resultado **말해요**."
   },
   {
     "sentence_number": 65,
-    "content": "O vizinho **놀라요** por causa do barulho."
+    "content": "Por causa do barulho, o vizinho **놀라요**."
   },
   {
     "sentence_number": 66,
-    "content": "O professor **봐요** a turma, **그리고** **말해요** o resultado."
+    "content": "O professor a turma **봐요**, **그리고** o resultado **말해요**."
   },
   {
     "sentence_number": 67,
-    "content": "O vizinho **줘요** as chaves para Sofia."
+    "content": "Para Sofia, o vizinho as chaves **줘요**."
   },
   {
     "sentence_number": 68,
@@ -273,7 +273,7 @@
   },
   {
     "sentence_number": 69,
-    "content": "Sofia **봐요** a **상자**, **그리고** **놀라요**."
+    "content": "Sofia a **상자** **봐요**, **그리고** **놀라요**."
   },
   {
     "sentence_number": 70,
@@ -281,71 +281,71 @@
   },
   {
     "sentence_number": 71,
-    "content": "Lucas **와요** para a reunião cedo."
+    "content": "Cedo, para a reunião, Lucas **와요**."
   },
   {
     "sentence_number": 72,
-    "content": "Mariana **열어요** o armário devagar."
+    "content": "Devagar, Mariana o armário **열어요**."
   },
   {
     "sentence_number": 73,
-    "content": "O **선물** parece simples, **하지만** Mariana **웃어요** feliz."
+    "content": "O **선물** parece simples, **하지만** Mariana feliz **웃어요**."
   },
   {
     "sentence_number": 74,
-    "content": "**어느 날** Sofia **기다려요** demais pelo ponto de ônibus."
+    "content": "**어느 날**, pelo ponto de ônibus, Sofia demais **기다려요**."
   },
   {
     "sentence_number": 75,
-    "content": "O **친구** de Lucas **일해요** pela padaria da esquina."
+    "content": "Pela padaria da esquina, o **친구** de Lucas **일해요**."
   },
   {
     "sentence_number": 76,
-    "content": "A **상자** chegou, **하지만** ninguém **열어요** ainda."
+    "content": "A **상자** chegou, **하지만** ninguém ainda **열어요**."
   },
   {
     "sentence_number": 77,
-    "content": "Sofia **기다려요** pelo jardim até o fim da reunião."
+    "content": "Pelo jardim, até o fim da reunião, Sofia **기다려요**."
   },
   {
     "sentence_number": 78,
-    "content": "O vizinho **봐요** o quintal pela manhã."
+    "content": "Pela manhã, o vizinho o quintal **봐요**."
   },
   {
     "sentence_number": 79,
-    "content": "**어느 날** Mariana **말해요** que o **선물** chegou."
+    "content": "**어느 날** Mariana **말해요**: o **선물** chegou."
   },
   {
     "sentence_number": 80,
-    "content": "O médico **말해요** devagar, **하지만** o paciente **놀라요** assim mesmo."
+    "content": "O médico devagar **말해요**, **하지만** o paciente assim mesmo **놀라요**."
   },
   {
     "sentence_number": 81,
-    "content": "O vizinho **말해요** baixo, **왜냐하면** o bebê acabou de adormecer."
+    "content": "O vizinho baixo **말해요**, **왜냐하면** o bebê acabou de adormecer."
   },
   {
     "sentence_number": 82,
-    "content": "A criança **울어요** pela escola."
+    "content": "Pela escola, a criança **울어요**."
   },
   {
     "sentence_number": 83,
-    "content": "Sofia **와요** de ônibus."
+    "content": "De ônibus, Sofia **와요**."
   },
   {
     "sentence_number": 84,
-    "content": "Lucas **열어요** a mochila pela academia."
+    "content": "Pela academia, Lucas a mochila **열어요**."
   },
   {
     "sentence_number": 85,
-    "content": "**어느 날** o cachorro **놀라요** por causa do trovão."
+    "content": "**어느 날**, por causa do trovão, o cachorro **놀라요**."
   },
   {
     "sentence_number": 86,
-    "content": "Mariana **기다려요** pela padaria, **왜냐하면** o **친구** atrasou."
+    "content": "Mariana pela padaria **기다려요**, **왜냐하면** o **친구** atrasou."
   },
   {
     "sentence_number": 87,
-    "content": "Lucas **봐요** a **상자** pela estante."
+    "content": "Pela estante, Lucas a **상자** **봐요**."
   },
   {
     "sentence_number": 88,
@@ -353,7 +353,7 @@
   },
   {
     "sentence_number": 89,
-    "content": "**갑자기** **친구****가** **울어요** pela escada."
+    "content": "**갑자기**, pela escada, **친구****가** **울어요**."
   },
   {
     "sentence_number": 90,
@@ -365,15 +365,15 @@
   },
   {
     "sentence_number": 92,
-    "content": "O paciente **말해요** apenas o essencial."
+    "content": "O paciente apenas o essencial **말해요**."
   },
   {
     "sentence_number": 93,
-    "content": "O bebê **울어요** quando o **친구** sai."
+    "content": "Quando o **친구** sai, o bebê **울어요**."
   },
   {
     "sentence_number": 94,
-    "content": "O vizinho **열어요** a loja cedo."
+    "content": "Cedo, o vizinho a loja **열어요**."
   },
   {
     "sentence_number": 95,
@@ -389,7 +389,7 @@
   },
   {
     "sentence_number": 98,
-    "content": "**어느 날** Lucas **봐요** algo estranho durante a viagem."
+    "content": "**어느 날**, durante a viagem, Lucas algo estranho **봐요**."
   },
   {
     "sentence_number": 99,
