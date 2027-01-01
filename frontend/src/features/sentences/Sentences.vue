@@ -11,6 +11,11 @@ import { onMounted, onUnmounted, ref } from 'vue'
 import { getWords } from '../../shared/api'
 import { formatWordByParticle, getParticle } from '../../shared/koreanParticles'
 import { escapeHtml } from '../../shared/text'
+import {
+  buildWordStyleMap,
+  lookupWordStyle as lookupInMap,
+  splitBoldParts,
+} from '../../shared/targetWordStyles'
 import TargetWordBalloon from '../../components/TargetWordBalloon.vue'
 
 // Same extraction pattern as features/texts/Texts.vue: the shell toggles
@@ -29,24 +34,10 @@ import TargetWordBalloon from '../../components/TargetWordBalloon.vue'
 // instead of all bolded words sharing the flat .sentence-item-content
 // strong { color: var(--accent) } fallback.
 
-// Content bolds elided French pronouns/articles on their own (e.g.
-// "**m'**appelle**" inside "je m'appelle") so each half of the contraction
-// stays independently clickable — but the elided surface form ("m'") never
-// matches the dictionary word it stands for ("me") in wordStyleMap, which is
-// keyed by exact surface spelling. This maps each elided form back to the
-// base word(s) to retry when the direct lookup misses, mirroring the
-// elisions domain/text_boundaries.py's French strategy already knows about.
-const FRENCH_ELISION_TO_BASE = {
-  "j'": ["je"],
-  "m'": ["me"],
-  "t'": ["te"],
-  "s'": ["se"],
-  "l'": ["le", "la"],
-  "n'": ["ne"],
-  "d'": ["de"],
-  "qu'": ["que"],
-  "c'": ["ce"],
-};
+// The style map, its surface-spelling lookup (including the French elision
+// fallback) and the **bold** split live in shared/targetWordStyles.ts —
+// pages/ReviewWordsPage.vue resolves phrase-structure words the exact same
+// way, against the same /words catalog.
 
 let currentTopic = null;
 let show;
@@ -64,12 +55,7 @@ onMounted(() => {
     if (wordStyleMapLang === lang) return;
     try {
       const data = await getWords(lang);
-      wordStyleMap = new Map(
-        data.words.map((w) => [
-          w.original.toLowerCase(),
-          { particleTypeId: w.particle_type, cue: w.cue, auxiliarSentence: w.auxiliar_sentence },
-        ])
-      );
+      wordStyleMap = buildWordStyleMap(data.words);
       wordStyleMapLang = lang;
     } catch {
       // Decorative only — a failed fetch just means bold spans render
@@ -80,12 +66,7 @@ onMounted(() => {
   }
 
   function lookupWordStyle(word) {
-    const lower = word.toLowerCase();
-    if (wordStyleMap.has(lower)) return wordStyleMap.get(lower);
-    for (const base of FRENCH_ELISION_TO_BASE[lower] || []) {
-      if (wordStyleMap.has(base)) return wordStyleMap.get(base);
-    }
-    return undefined;
+    return lookupInMap(wordStyleMap, word);
   }
 
   function handleListClick(event) {
@@ -121,9 +102,8 @@ onMounted(() => {
   }
 
   function renderSentenceContent(content) {
-    return content
-      .split(/\*\*(.+?)\*\*/g)
-      .map((part, i) => (i % 2 === 1 ? renderBoldSpan(part) : escapeHtml(part)))
+    return splitBoldParts(content)
+      .map((part) => (part.bold ? renderBoldSpan(part.text) : escapeHtml(part.text)))
       .join("");
   }
 

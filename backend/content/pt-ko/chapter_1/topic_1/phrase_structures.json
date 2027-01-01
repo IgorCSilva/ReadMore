@@ -1,0 +1,216 @@
+[
+  {
+    "structure_number": 1,
+    "description": "Expressão fixa: a saudação é a frase inteira.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**안녕하세요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**안녕히 가세요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**안녕히 계세요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 2,
+    "description": "Expressão fixa de cortesia, em par.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**고마워요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**천만에요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 3,
+    "description": "Apenas o sujeito.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**당신**"
+      }
+    ]
+  },
+  {
+    "structure_number": 4,
+    "description": "Sujeito com a partícula de tópico.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**당신****은**"
+      }
+    ]
+  },
+  {
+    "structure_number": 5,
+    "description": "Só o predicado — o coreano dispensa o sujeito.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**다** **좋아요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 6,
+    "description": "Sujeito, tópico e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****는** **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**당신****은** **좋아요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**저****는** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 4,
+        "content": "**당신****은** **잘** **지내요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 7,
+    "description": "Dois substantivos unidos pela partícula de adição.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****랑** **당신**"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**아침****이랑** **저녁**"
+      }
+    ]
+  },
+  {
+    "structure_number": 8,
+    "description": "Substantivos unidos, tópico e predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**저****랑** **당신****은** **잘** **지내요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**아침****이랑** **저녁****은** **좋아요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 9,
+    "description": "Substantivo e o verbo \"ser\".",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**아침****이에요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**오후****예요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**밤****이에요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 10,
+    "description": "Possuidor, substantivo e o verbo \"ser\".",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**제** **이름****이에요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**제** **아침****이에요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**제** **저녁****이에요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 11,
+    "description": "Pergunta de sim ou não sobre o predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**좋아요**?"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**잘** **지내요**?"
+      },
+      {
+        "sentence_number": 3,
+        "content": "**아침****이에요**?"
+      }
+    ]
+  },
+  {
+    "structure_number": 12,
+    "description": "Resposta curta: sim ou não, e o predicado.",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**네**, **좋아요**."
+      },
+      {
+        "sentence_number": 2,
+        "content": "**네**, **잘** **지내요**."
+      },
+      {
+        "sentence_number": 3,
+        "content": "**아니요**, **밤****이에요**."
+      }
+    ]
+  },
+  {
+    "structure_number": 13,
+    "description": "Pergunta com a palavra interrogativa \"como\".",
+    "phrases": [
+      {
+        "sentence_number": 1,
+        "content": "**어떻게** **지내요**?"
+      },
+      {
+        "sentence_number": 2,
+        "content": "**당신****은** **어떻게** **지내요**?"
+      }
+    ]
+  }
+]

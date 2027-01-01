@@ -1,7 +1,7 @@
 """HTTP-boundary DTOs for the /chapters endpoint."""
 from pydantic import BaseModel
 
-from backend.app.domain.entities import Chapter, Phrase, Sentence, Text, Topic
+from backend.app.domain.entities import Chapter, Phrase, PhraseStructure, Sentence, Text, Topic
 
 
 class TextDTO(BaseModel):
@@ -34,6 +34,24 @@ class PhraseDTO(BaseModel):
         return cls(id=phrase.id, sentence=phrase.sentence, word_ids=phrase.word_ids)
 
 
+class PhraseStructureDTO(BaseModel):
+    """phrases reuses SentenceDTO — a structure's phrases are
+    {sentence_number, content} rows with **bolded** markers, same shape as
+    mixed_sentences.json's, so they serialize identically."""
+
+    structure_number: int
+    description: str
+    phrases: list[SentenceDTO]
+
+    @classmethod
+    def from_entity(cls, structure: PhraseStructure) -> "PhraseStructureDTO":
+        return cls(
+            structure_number=structure.structure_number,
+            description=structure.description,
+            phrases=[SentenceDTO.from_entity(p) for p in structure.phrases],
+        )
+
+
 class TopicDTO(BaseModel):
     """exercises always serializes as a list (defaulting to []), unlike
     backend/server.py's raw passthrough which omits the key entirely for
@@ -48,6 +66,7 @@ class TopicDTO(BaseModel):
     texts: list[TextDTO]
     sentences: list[SentenceDTO]
     phrases: list[PhraseDTO]
+    phrase_structures: list[PhraseStructureDTO]
     status: str
     exercises: list[dict]
 
@@ -62,6 +81,9 @@ class TopicDTO(BaseModel):
             texts=[TextDTO.from_entity(t) for t in topic.texts],
             sentences=[SentenceDTO.from_entity(s) for s in topic.sentences],
             phrases=[PhraseDTO.from_entity(p) for p in topic.phrases],
+            phrase_structures=[
+                PhraseStructureDTO.from_entity(s) for s in topic.phrase_structures
+            ],
             status=topic.status,
             exercises=topic.exercises,
         )
