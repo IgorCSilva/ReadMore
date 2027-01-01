@@ -1,139 +1,267 @@
 <template>
   <div class="review-words-page">
     <div class="review-words-header">
-      <h1 class="review-words-title">Review Words</h1>
-      <label class="review-words-select-label">
-        Words/day
-        <select v-model.number="quantity" class="review-words-select">
-          <option v-for="option in QUANTITY_OPTIONS" :key="option" :value="option">{{ option }}</option>
-        </select>
-      </label>
+      <h1 class="review-words-title">Phrase Structures</h1>
     </div>
 
     <div class="review-words-loading" v-if="isLoading">
       <div class="review-words-spinner"></div>
     </div>
 
-    <p class="review-words-error" v-else-if="error">Couldn't load words ({{ error }}).</p>
+    <p class="review-words-error" v-else-if="error">Couldn't load phrase structures ({{ error }}).</p>
 
-    <p class="review-words-empty" v-else-if="!groups.length">No words to review yet.</p>
+    <p class="review-words-empty" v-else-if="!groups.length">No phrase structures yet.</p>
 
-    <div
-      class="review-words-day"
-      v-else
-      v-for="group in groups"
-      :key="group.date"
-      :id="`review-day-${group.date}`"
-    >
-      <div class="review-words-day-heading">{{ group.date }}</div>
-      <button
-        type="button"
-        class="review-words-word"
-        v-for="word in group.words"
-        :key="word.word_id"
-        @click="onWordClick($event, word)"
-      >{{ word.original }}</button>
-    </div>
+    <template v-else>
+      <section class="review-words-chapter" v-for="chapter in groups" :key="chapter.chapter_id">
+        <button
+          type="button"
+          class="review-words-chapter-header"
+          :aria-expanded="isChapterOpen(chapter.chapter_id)"
+          @click="toggleChapter(chapter.chapter_id)"
+        >
+          <span class="review-words-chapter-heading">{{ chapter.number }}. {{ chapter.title }}</span>
+          <span class="review-words-meta">{{ chapter.topics.length }} {{ chapter.topics.length === 1 ? 'topic' : 'topics' }}</span>
+          <span class="review-words-chevron" aria-hidden="true">{{ isChapterOpen(chapter.chapter_id) ? '▾' : '▸' }}</span>
+        </button>
+
+        <div class="review-words-chapter-body" v-if="isChapterOpen(chapter.chapter_id)">
+          <div class="review-words-topic" v-for="topic in chapter.topics" :key="topic.topic_id">
+            <button
+              type="button"
+              class="review-words-topic-header"
+              :aria-expanded="isTopicOpen(topic.topic_id)"
+              @click="toggleTopic(topic.topic_id)"
+            >
+              <span class="review-words-topic-heading">{{ topic.title }}</span>
+              <span class="review-words-meta">{{ topic.structures.length }} {{ topic.structures.length === 1 ? 'structure' : 'structures' }}</span>
+              <span class="review-words-chevron" aria-hidden="true">{{ isTopicOpen(topic.topic_id) ? '▾' : '▸' }}</span>
+            </button>
+
+            <div class="review-words-topic-body" v-if="isTopicOpen(topic.topic_id)">
+              <div
+                class="review-words-structure"
+                v-for="structure in topic.structures"
+                :key="structure.structure_number"
+              >
+                <div class="review-words-structure-description">{{ structure.description }}</div>
+
+                <p
+                  class="review-words-phrase"
+                  v-for="phrase in structure.phrases"
+                  :key="phrase.sentence_number"
+                ><template v-for="(part, index) in phrase.parts" :key="index"><button
+                    v-if="part.bold"
+                    type="button"
+                    class="review-words-target-word"
+                    @click="onWordClick($event, part.text)"
+                  ><strong :style="part.color ? { color: part.color } : undefined">{{ part.display }}</strong></button><span v-else>{{ part.text }}</span></template></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </template>
 
     <TargetWordBalloon ref="balloonRef" />
   </div>
 </template>
 
 <script setup lang="ts">
-import { computed, nextTick, onMounted, ref } from 'vue'
+// The /phrases-structures page. Replaces the date-chunked word list this
+// page used to be, back when it was /review-words — which is where the file
+// name and the review-words-* class prefix come from. Shows each topic's
+// phrase structures (content/<pair>/chapter_N/topic_N/
+// phrase_structures.json, authored by introduce_content/
+// 10_add_phrase_structures.md) grouped under their chapter, collapsible at
+// both levels — a sentence pattern per structure, its origin-language
+// description above a few target-language phrases.
+//
+// Every **bolded** word gets the same clickable treatment the /read page
+// gives its sentences (audio + information balloon, Korean particles
+// colored by particle_type) — the shared lookup lives in
+// shared/targetWordStyles.ts, which features/sentences/Sentences.vue uses
+// too. Unlike that component, rendering here is declarative rather than
+// innerHTML, so the bold spans are resolved up front in `groups` instead of
+// at render time.
+import { computed, onMounted, ref } from 'vue'
 import TargetWordBalloon from '../components/TargetWordBalloon.vue'
-import { getWords } from '../shared/api'
+import { getChapters, getWords } from '../shared/api'
+import { ensureUserEmail } from '../shared/currentUser'
+import { formatWordByParticle, getParticle } from '../shared/koreanParticles'
 import { getLangPair } from '../shared/languagePreference'
-import type { Word } from '../shared/types'
+import {
+  buildWordStyleMap,
+  lookupWordStyle,
+  splitBoldParts,
+  type TargetWordStyle,
+} from '../shared/targetWordStyles'
+import type { Chapter } from '../shared/types'
 
-// Values from 20 to 40, 5 by 5 — the select button's whole range.
-const QUANTITY_OPTIONS = [20, 25, 30, 35, 40]
-const DAYS_BEFORE = 3
-const DAYS_AFTER = 3
+// Read once per mount, same as every other page that needs the pair.
+const LANG = getLangPair()
 
-const quantity = ref(QUANTITY_OPTIONS[0])
 const isLoading = ref(true)
 const error = ref('')
-const words = ref<Word[]>([])
+const chapters = ref<Chapter[]>([])
+const wordStyles = ref(new Map<string, TargetWordStyle>())
 const balloonRef = ref<InstanceType<typeof TargetWordBalloon> | null>(null)
 
-function formatDate(date: Date): string {
-  const day = String(date.getDate()).padStart(2, '0')
-  const month = String(date.getMonth() + 1).padStart(2, '0')
-  return `${day}-${month}-${date.getFullYear()}`
+// Sets, not a single "expandedId" like ShadowingPage's text accordion:
+// chapters and topics here are a reference index to scan and compare
+// against, so opening one must not collapse another. Everything starts
+// closed so the page opens as a browsable outline rather than the whole
+// curriculum's phrases at once.
+const openChapters = ref(new Set<string>())
+const openTopics = ref(new Set<string>())
+
+function isChapterOpen(chapterId: string): boolean {
+  return openChapters.value.has(chapterId)
 }
 
-// Captured once at mount, not re-read per render — same "today" anchors both
-// the date range below and the auto-scroll target, so they can't drift apart
-// if the page happens to stay open across midnight.
-const TODAY = new Date()
-
-// 7 days ago through 3 days after today, oldest first — each slot is filled
-// by the next still-unassigned chunk of `words` below, in catalog order.
-function reviewDates(): string[] {
-  const dates: string[] = []
-  for (let offset = -DAYS_BEFORE; offset <= DAYS_AFTER; offset++) {
-    const date = new Date(TODAY)
-    date.setDate(date.getDate() + offset)
-    dates.push(formatDate(date))
-  }
-  return dates
+function isTopicOpen(topicId: string): boolean {
+  return openTopics.value.has(topicId)
 }
 
-interface ReviewGroup {
-  date: string
-  words: Word[]
+// The balloon is positioned against a word that collapsing removes from the
+// page, so leaving it open would strand it over unrelated content.
+function toggle(set: Set<string>, id: string): void {
+  balloonRef.value?.hide()
+  if (set.has(id)) set.delete(id)
+  else set.add(id)
 }
 
-// Chunks the full target-language word list sequentially across the date
-// range, `quantity` words per day — not a refetch, so changing the select
-// just re-slices the same already-loaded list.
-const groups = computed<ReviewGroup[]>(() => {
-  const result: ReviewGroup[] = []
-  reviewDates().forEach((date, index) => {
-    const start = index * quantity.value
-    const chunk = words.value.slice(start, start + quantity.value)
-    if (chunk.length) result.push({ date, words: chunk })
+function toggleChapter(chapterId: string): void {
+  toggle(openChapters.value, chapterId)
+}
+
+function toggleTopic(topicId: string): void {
+  toggle(openTopics.value, topicId)
+}
+
+interface RenderedPart {
+  text: string
+  bold: boolean
+  // Pre-resolved so the template stays free of lookups: `display` is the
+  // particle-formatted spelling, `color` its per-particle-type color (null
+  // for every non-particle word, in every language).
+  display: string
+  color: string | null
+}
+
+interface RenderedPhrase {
+  sentence_number: number
+  parts: RenderedPart[]
+}
+
+interface RenderedStructure {
+  structure_number: number
+  description: string
+  phrases: RenderedPhrase[]
+}
+
+interface RenderedTopic {
+  topic_id: string
+  title: string
+  structures: RenderedStructure[]
+}
+
+interface RenderedChapter {
+  chapter_id: string
+  number: number
+  title: string
+  topics: RenderedTopic[]
+}
+
+// Bare target code ("ko" out of "pt-ko") — what TargetWordBalloon wants for
+// the TTS lang and its speechSynthesis fallback.
+const targetLangCode = computed(() => {
+  return typeof LANG === 'string' ? LANG.split('-')[1] : undefined
+})
+
+function renderParts(content: string): RenderedPart[] {
+  return splitBoldParts(content).map((part) => {
+    if (!part.bold) return { ...part, display: part.text, color: null }
+    const particleTypeId = lookupWordStyle(wordStyles.value, part.text)?.particleTypeId
+    return {
+      ...part,
+      display: formatWordByParticle(part.text, particleTypeId),
+      color: particleTypeId ? getParticle(particleTypeId).color : null,
+    }
   })
+}
+
+// Chapters and topics with nothing authored yet are dropped rather than
+// rendered as empty headings — most topics have no phrase_structures.json,
+// so without this the page would be mostly titles.
+const groups = computed<RenderedChapter[]>(() => {
+  const result: RenderedChapter[] = []
+
+  for (const chapter of chapters.value) {
+    const topics: RenderedTopic[] = []
+
+    for (const topic of chapter.topics || []) {
+      const structures = (topic.phrase_structures || []).map((structure) => ({
+        structure_number: structure.structure_number,
+        description: structure.description,
+        phrases: (structure.phrases || []).map((phrase) => ({
+          sentence_number: phrase.sentence_number,
+          parts: renderParts(phrase.content),
+        })),
+      }))
+      if (structures.length) {
+        topics.push({ topic_id: topic.topic_id, title: topic.title, structures })
+      }
+    }
+
+    if (topics.length) {
+      result.push({
+        chapter_id: chapter.chapter_id,
+        number: chapter.number,
+        title: chapter.title,
+        topics,
+      })
+    }
+  }
+
   return result
 })
 
-// Bare target code ("es" out of "pt-es") — same extraction TargetWordBalloon's
-// callers (Sentences.vue) use, for the TTS lang and speechSynthesis fallback.
-const targetLangCode = computed(() => {
-  const pair = getLangPair()
-  return typeof pair === 'string' ? pair.split('-')[1] : undefined
-})
-
-function onWordClick(event: MouseEvent, word: Word): void {
+function onWordClick(event: MouseEvent, word: string): void {
   // Without this, the click bubbles to document and TargetWordBalloon's own
   // outside-click listener (added the moment it mounts) sees this same
   // opening click and immediately hides what showFor() just opened — same
   // reasoning as Sentences.vue's handleListClick.
   event.stopPropagation()
+  const info = lookupWordStyle(wordStyles.value, word)
   balloonRef.value?.showFor(event.currentTarget, {
-    word: word.original,
+    word,
     lang: targetLangCode.value || 'en',
-    cue: word.cue || '',
-    auxiliarSentence: word.auxiliar_sentence || '',
+    cue: info?.cue || '',
+    auxiliarSentence: info?.auxiliarSentence || '',
   })
 }
 
 onMounted(async () => {
   try {
-    const data = await getWords(getLangPair())
-    words.value = data.words || []
+    // /chapters is already filtered to the topics enabled for this user
+    // (see GetChapters), so this page shows structures for exactly the
+    // topics Home does. The catalog words are only decoration (particle
+    // colors, cue/auxiliar sentence in the balloon), so a failure there
+    // must not blank the page — hence the separate catch, same reasoning as
+    // Sentences.vue's ensureWordStyleMap.
+    const email = ensureUserEmail()
+    const [chaptersData, wordsData] = await Promise.all([
+      getChapters(email, LANG),
+      getWords(LANG).catch(() => ({ lang: LANG, words: [] })),
+    ])
+    chapters.value = chaptersData.chapters || []
+    wordStyles.value = buildWordStyleMap(wordsData.words || [])
   } catch (err) {
     error.value = err instanceof Error ? err.message : 'unknown error'
   } finally {
     isLoading.value = false
   }
-
-  // Waits for the v-for'd day sections to actually exist in the DOM —
-  // groups is derived from `words`, set just above, so the list only
-  // renders after this point.
-  await nextTick()
-  document.getElementById(`review-day-${formatDate(TODAY)}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 })
 </script>
 
@@ -158,23 +286,6 @@ onMounted(async () => {
 .review-words-title {
   margin: 0;
   font-size: 20px;
-}
-
-.review-words-select-label {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.review-words-select {
-  background: var(--card);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 6px 10px;
-  font-size: 14px;
 }
 
 .review-words-loading {
@@ -203,43 +314,122 @@ onMounted(async () => {
   text-align: center;
 }
 
-.review-words-day {
+.review-words-chapter {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 16px;
 }
 
-.review-words-day-heading {
+/* Both headers are plain full-width buttons rather than cards — the visual
+   grouping comes from the heading weight and the divider rule below, same
+   as the flat list this page replaced. */
+.review-words-chapter-header,
+.review-words-topic-header {
   display: flex;
   align-items: center;
   gap: 10px;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--text);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.review-words-chapter-heading {
   font-size: 14px;
   font-weight: 700;
   color: var(--muted);
 }
 
-.review-words-day-heading::after {
+/* Fills the gap between the heading and the topic count, so the chevrons of
+   every chapter line up down the right edge. */
+.review-words-chapter-header::after {
   content: '';
+  order: 1;
   flex: 1;
   height: 1px;
   background: var(--border);
 }
 
-.review-words-word {
-  width: 100%;
+.review-words-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 12px between structure cards, matching the spacing they had in the flat
+   (always-expanded) version of this list. */
+.review-words-topic-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-words-topic {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-words-topic-heading {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.review-words-meta,
+.review-words-chevron {
+  order: 2;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.review-words-chapter-header:hover .review-words-chapter-heading,
+.review-words-topic-header:hover .review-words-topic-heading {
+  color: var(--accent);
+}
+
+.review-words-structure {
   background: var(--card);
-  color: var(--text);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 10px 16px;
-  font-size: 16px;
-  font-family: inherit;
-  text-align: center;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.review-words-structure-description {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.review-words-phrase {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Inline so a phrase reads as one line of text, not a row of chips — the
+   button exists for the click target and keeps no visual box of its own. */
+.review-words-target-word {
+  display: inline;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
   cursor: pointer;
 }
 
-.review-words-word:hover {
-  border-color: var(--accent);
+.review-words-target-word strong {
   color: var(--accent);
+}
+
+.review-words-target-word:hover strong {
+  text-decoration: underline;
 }
 </style>

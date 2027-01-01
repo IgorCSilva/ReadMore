@@ -62,6 +62,25 @@ class Phrase:
 
 
 @dataclass
+class PhraseStructure:
+    """One sentence pattern for a topic: `description` names the slots of
+    information it carries, written in the pair's *origin* language (it's a
+    label the learner reads), illustrated by a few phrases in the target
+    language. The phrases reuse Sentence as-is — same {sentence_number,
+    content} shape and the same **bolded** marker convention, which is what
+    makes each taught word clickable in the UI.
+
+    Authored per topic by introduce_content/10_add_phrase_structures.md into
+    content/<pair>/chapter_N/topic_N/phrase_structures.json — the pair tree
+    rather than the target-only one precisely because `description` is
+    origin-language text, same reasoning as mixed_sentences.json."""
+
+    structure_number: int
+    description: str
+    phrases: list[Sentence] = field(default_factory=list)
+
+
+@dataclass
 class Topic:
     topic_id: str
     number: int
@@ -71,6 +90,7 @@ class Topic:
     texts: list[Text] = field(default_factory=list)
     sentences: list[Sentence] = field(default_factory=list)
     phrases: list[Phrase] = field(default_factory=list)
+    phrase_structures: list[PhraseStructure] = field(default_factory=list)
     status: str = "ready"
     exercises: list[dict] = field(default_factory=list)
 

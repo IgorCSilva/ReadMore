@@ -31,7 +31,7 @@ const router = createRouter({
     { path: '/home', name: 'home', component: HomePage, meta: { requiresAuth: true } },
     { path: '/library', name: 'library', component: LibraryPage, meta: { requiresAuth: true } },
     { path: '/notifications', name: 'notifications', component: NotificationsPage, meta: { requiresAuth: true } },
-    { path: '/review-words', name: 'review-words', component: ReviewWordsPage, meta: { requiresAuth: true } },
+    { path: '/phrases-structures', name: 'phrases-structures', component: ReviewWordsPage, meta: { requiresAuth: true } },
     { path: '/settings', name: 'settings', component: SettingsPage, meta: { requiresAuth: true } },
     { path: '/shadowing', name: 'shadowing', component: ShadowingPage, meta: { requiresAuth: true } },
     { path: '/stories', name: 'stories', component: StoriesPage, meta: { requiresAuth: true } },
@@ -42,7 +42,7 @@ const router = createRouter({
     { path: '/learning', name: 'learning', component: LearningPage, meta: { requiresAuth: true } },
     // Quizzes over a whole language pair's word catalog (not one topic),
     // via Quiz.vue's showCatalog() entry point — same persistent-page
-    // treatment as /shadowing, /stories, /review-words above.
+    // treatment as /shadowing, /stories, /phrases-structures above.
     { path: '/picture-quiz', name: 'picture-quiz', component: PictureQuizPage, meta: { requiresAuth: true } },
     // Same full-screen reader treatment as /stories/:level/:storyId above —
     // own exit topbar and playback-control bottombar, no Study button.

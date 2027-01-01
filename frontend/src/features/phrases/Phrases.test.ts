@@ -10,6 +10,7 @@ vi.mock('../../shared/api', async (importOriginal) => {
   return {
     ...actual,
     getUserWords: vi.fn(),
+    getWords: vi.fn(),
   }
 })
 
@@ -77,6 +78,10 @@ describe('Phrases', () => {
     localStorage.clear()
     resetUserWordsStoreForTests()
     vi.mocked(api.getUserWords).mockReset()
+    // Empty by default so every test below keeps resolving tagged word_ids
+    // against its own getUserWords list alone — the catalog is only a
+    // fallback for ids missing from it (see the enabled-topics test below).
+    vi.mocked(api.getWords).mockResolvedValue({ lang: 'pt-es', words: [] })
     vi.spyOn(Math, 'random').mockReturnValue(NO_SHUFFLE_RANDOM)
   })
 
@@ -380,6 +385,57 @@ describe('Phrases', () => {
       expect(display.text()).not.toContain('예요')
       expect(display.html().match(/phrase-blank/g)).toHaveLength(1)
       expect(display.text()).toContain('마리나') // untaught stem stays visible
+    } finally {
+      wrapper.unmount()
+    }
+  })
+
+  it('still splits off a Korean particle taught in a topic the user has not enabled', async () => {
+    // Regression test: a phrase tags word_ids from wherever each word was
+    // first taught, so chapter 1 topic 5's "한국 사람들은 밥을 많이 먹어요." tags
+    // the topic particle 은 — introduced back in topic 1. GET /data only
+    // returns words from topics currently enabled for the user, so with
+    // topic 1 not enabled, 은 was missing from that list and the tagged id
+    // resolved to nothing. It was then dropped from correctWords entirely:
+    // left unblanked, and — since Korean glues a particle onto its host
+    // with no space for tokenizeGapWords to split on — swallowed into a
+    // single image square reading "사람들은" instead of getting its own.
+    // filename cleared so every square renders as a text label, which is
+    // what this test reads to check the split — see the images-mode tests
+    // below for the picture/border rendering itself.
+    const EUN = { ...word('wd-0360', '은'), filename: '' }
+    const BAP = { ...word('wd-0175', '밥'), filename: '' }
+    const MANI = { ...word('wd-0822', '많이'), filename: '' }
+    const topic = {
+      word_ids: ['wd-0175', 'wd-0822'],
+      phrases: [
+        {
+          id: 'sent-ko-3',
+          sentence: '한국 사람들은 밥을 많이 먹어요.',
+          word_ids: ['wd-0360', 'wd-0175', 'wd-0822'],
+        },
+      ],
+    }
+    // 은 is absent here (its topic isn't enabled) but present in the catalog.
+    vi.mocked(api.getUserWords).mockResolvedValue({ lang: 'pt-ko', words: [BAP, MANI] })
+    vi.mocked(api.getWords).mockResolvedValue({ lang: 'pt-ko', words: [EUN, BAP, MANI] })
+
+    const wrapper = mount(Phrases, { attachTo: document.body })
+    try {
+      await wrapper.vm.show('test@example.com', 'pt-ko', topic)
+      await wrapper.find('#phrase-mode-btn').trigger('click')
+
+      const labels = wrapper
+        .findAll('.phrase-image-square')
+        .map((s) => s.find('.phrase-image-fallback-label').text())
+      // 은 is its own square, not glued onto 사람들; 을 and 먹어요 stay plain
+      // gap words, which is correct — the phrase never tagged them.
+      expect(labels).toEqual(['한국', '사람들', '은', '밥', '을', '많이', '먹어요'])
+
+      await wrapper.find('#phrase-toggle-btn').trigger('click') // images -> blanks
+      const display = wrapper.find('#phrase-sentence-display')
+      expect(display.html().match(/phrase-blank/g)).toHaveLength(3)
+      expect(display.text()).toBe('한국 사람들____ ____을 ____ 먹어요.')
     } finally {
       wrapper.unmount()
     }

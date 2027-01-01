@@ -63,6 +63,16 @@ export interface Phrase {
   word_ids: string[]
 }
 
+// One sentence pattern for a topic, as shown on /phrases-structures: `description`
+// is in the pair's origin language (the label above the phrases), while the
+// phrases themselves are pure target language and reuse Sentence's shape,
+// **bolded** markers included.
+export interface PhraseStructure {
+  structure_number: number
+  description: string
+  phrases: Sentence[]
+}
+
 export interface Topic {
   topic_id: string
   number: number
@@ -72,6 +82,11 @@ export interface Topic {
   texts: Text[]
   sentences: Sentence[]
   phrases: Phrase[]
+  // Optional for the same reason as Word.auxiliar_sentence above: the
+  // backend always serializes it (defaulting to []), but most topics have
+  // no phrase_structures.json authored yet and most test fixtures across
+  // the app predate the field.
+  phrase_structures?: PhraseStructure[]
   status: string
   // Left untyped on purpose, matching backend/app/domain/entities.py's
   // Topic.exercises (list[dict]) — modeling every exercise variant's shape

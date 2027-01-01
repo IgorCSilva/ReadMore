@@ -14,6 +14,9 @@ vi.mock('../shared/api', async (importOriginal) => {
     ...actual,
     getChapters: vi.fn(),
     getUserWords: vi.fn(),
+    // Phrases.vue resolves a phrase's tagged word_ids against the full
+    // catalog when one is missing from the user's own (enabled-topics) list.
+    getWords: vi.fn(),
   }
 })
 
@@ -87,6 +90,10 @@ describe('ListenIdentifyPage', () => {
   beforeEach(() => {
     localStorage.clear()
     resetUserWordsStoreForTests()
+    // Nothing here depends on the catalog fallback — WORDS already covers
+    // every tagged word_id — so an empty list keeps these tests resolving
+    // exactly as before.
+    vi.mocked(api.getWords).mockResolvedValue({ lang: 'pt-es', words: [] })
     vi.spyOn(Math, 'random').mockReturnValue(NO_SHUFFLE_RANDOM)
   })
 

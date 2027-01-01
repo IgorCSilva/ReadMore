@@ -31,7 +31,7 @@ import json
 from pathlib import Path
 
 from backend.app.application.ports.catalog_repository import CatalogRepository
-from backend.app.domain.entities import Chapter, Phrase, Sentence, Text, Topic, Word
+from backend.app.domain.entities import Chapter, Phrase, PhraseStructure, Sentence, Text, Topic, Word
 from backend.app.domain.exceptions import LanguageNotFoundError
 from backend.app.domain.value_objects import LanguagePair
 
@@ -74,11 +74,13 @@ class JsonCatalogRepository(CatalogRepository):
         title, description, status) plus word_ids.json, mixed_sentences.json
         (the origin-language sentences with **bolded** target words — not to
         be confused with content/<target>/.../sentences.json's standalone
-        target-language phrases, loaded separately by _load_phrases), and
-        exercises.json — all three are optional per topic (default to []),
-        same as _load_lang_words/_load_phrases treat a missing file
-        elsewhere in this class. texts.json is loaded separately, from the
-        target-only tree — see _load_texts."""
+        target-language phrases, loaded separately by _load_phrases),
+        phrase_structures.json (the per-topic sentence patterns shown on
+        /phrases-structures, origin-language description + target-language
+        phrases), and exercises.json — all of them optional per topic
+        (default to []), same as _load_lang_words/_load_phrases treat a
+        missing file elsewhere in this class. texts.json is loaded
+        separately, from the target-only tree — see _load_texts."""
         dir_path = self._content_dir / str(lang)
         if not dir_path.is_dir():
             raise LanguageNotFoundError(str(lang))
@@ -91,6 +93,7 @@ class JsonCatalogRepository(CatalogRepository):
                 topic = self._load_json(topic_dir / "info.json")
                 topic["word_ids"] = self._load_optional_json(topic_dir / "word_ids.json")
                 topic["sentences"] = self._load_optional_json(topic_dir / "mixed_sentences.json")
+                topic["phrase_structures"] = self._load_optional_json(topic_dir / "phrase_structures.json")
                 topic["exercises"] = self._load_optional_json(topic_dir / "exercises.json")
                 topics.append(topic)
             chapter["topics"] = topics
@@ -259,6 +262,10 @@ class JsonCatalogRepository(CatalogRepository):
                 JsonCatalogRepository._to_phrase(p, word_map)
                 for p in chapter_phrases.get(f"topic_{data['number']}", [])
             ],
+            phrase_structures=[
+                JsonCatalogRepository._to_phrase_structure(s)
+                for s in data.get("phrase_structures", [])
+            ],
             status=data.get("status", "ready"),
             exercises=data.get("exercises", []),
         )
@@ -277,6 +284,19 @@ class JsonCatalogRepository(CatalogRepository):
         return Sentence(
             sentence_number=data["sentence_number"],
             content=data["content"],
+        )
+
+    @staticmethod
+    def _to_phrase_structure(data: dict) -> PhraseStructure:
+        # Nested phrases are Sentences, not Phrases: they carry
+        # {sentence_number, content} with **bolded** markers, like
+        # mixed_sentences.json's rows, not {id, sentence, word_ids}.
+        return PhraseStructure(
+            structure_number=data["structure_number"],
+            description=data["description"],
+            phrases=[
+                JsonCatalogRepository._to_sentence(p) for p in data.get("phrases", [])
+            ],
         )
 
     @staticmethod
